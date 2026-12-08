@@ -27,15 +27,18 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
   `cm:remove_skill_point(char, key, true)` (3rd arg assumed = refund; vanilla passes false for the free
   background skill). Verified in-game 2026-12-07: Neferata 0 -> 19 points, expected 19, mounts and
   Army of Renown kept.
-- Free = `character_skill_level_details.unlocked_at_rank` <= rank (respect faction/subculture/campaign
-  scope) + `character_skill_nodes.points_on_creation` of the character's own subtype node sets (a
-  global max wrongly kept spells other lords start with). Never touched: background skills, indent >= 7,
-  skills vanilla campaign scripts grant (`scripted`), and modded (non-vanilla) skills on indent 0.
+- Free = `character_skills_to_level_reached_criterias` (engine upgrades the skill to level Y on reaching
+  rank X: mounts, Army of Renown, A Thousand Threads...) + `character_skill_nodes.points_on_creation` of
+  the character's own subtype node sets. NOT `character_skill_level_details.unlocked_at_rank`: that is
+  only the minimum rank to buy a level (Deathly Vigour, Court of the Veiled Queen, Queen Bee, Mentor
+  are bought). Check: Neferata rank 24 has exactly 23 bought levels = 23 points.
+  Never touched: background skills, indent >= 7, skills vanilla campaign scripts grant (`scripted`),
+  and modded (non-vanilla) skills on indent 0.
 - `tools/gen_skill_data.py` regenerates skill_data.lua from db.pack + vanilla scripts using the RPFM
   schema (`reference/schema_wh3.ron`, auto-downloaded). `tools/dbtable.py` decodes db tables.
   Rerun it after patches. Karak Eight Peaks' script is excluded (it grants normal purchasable skills).
-- Don't re-add "missing" auto-unlocks: Neferata's tree lists Queen Bee/Grave Ward as rank auto-unlocks,
-  the engine never granted them, and `cm:add_skill(..., true, true)` silently did nothing.
+- Don't re-add "missing" skills: `cm:add_skill(..., true, true)` on Queen Bee/Grave Ward silently did
+  nothing (they were never free anyway).
 - Confirmation uses the vanilla `ui/common ui/dialogue_box` pattern; the action goes through
   `CampaignUI.TriggerCampaignScriptEvent` -> `UITrigger` (MP safe). The used flag is a saved value
   `one_click_respec_used_<cqi>`.

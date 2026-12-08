@@ -6,9 +6,10 @@ Rerun after a game patch that adds lords or changes skill trees. Needs the RPFM 
 reference/schema_wh3.ron (downloaded from the rpfm-schemas repo if missing).
 
 The Lua module returns:
-  auto[skill]     = { {level, rank, faction, subculture, campaign}, ... }  levels that unlock
-                    for free at a rank (character_skill_level_details.unlocked_at_rank > 0);
-                    faction/subculture/campaign are "" when not restricted
+  auto[skill]     = { {level, rank}, ... }  the engine raises the skill to `level` for free when
+                    the character reaches `rank` (character_skills_to_level_reached_criterias:
+                    mounts, Army of Renown, ...). NOT character_skill_level_details.unlocked_at_rank,
+                    which is only the minimum rank to buy a level.
   creation[subtype][skill] = n   free points the skill gets when a character of that agent
                         subtype is created (character_skill_nodes.points_on_creation, via the
                         subtype's node sets; max over the subtype's sets)
@@ -35,7 +36,7 @@ SCHEMA_URL = "https://raw.githubusercontent.com/Frodo45127/rpfm-schemas/master/s
 OUT = os.path.join(ROOT, "src", "script", "one_click_respec", "skill_data.lua")
 DEFAULT_GAME_DIR = r"H:\SteamLibrary\steamapps\common\Total War WARHAMMER III"
 TABLES = [
-    "character_skill_level_details_tables",
+    "character_skills_to_level_reached_criterias_tables",
     "character_skill_nodes_tables",
     "character_skill_node_sets_tables",
     "character_skill_node_set_items_tables",
@@ -97,18 +98,11 @@ def main() -> int:
 
     tables = read_db_tables(os.path.join(args.game_dir, "data", "db.pack"), schema_text)
 
-    auto: dict[str, list[tuple[int, int, str, str, str]]] = {}
-    for row in tables["character_skill_level_details_tables"]:
-        if row["unlocked_at_rank"] > 0:
-            auto.setdefault(row["skill_key"], []).append(
-                (
-                    row["level"],
-                    row["unlocked_at_rank"],
-                    row["faction_key"],
-                    row["subculture_key"],
-                    row["campaign_key"],
-                )
-            )
+    auto: dict[str, list[tuple[int, int]]] = {}
+    for row in tables["character_skills_to_level_reached_criterias_tables"]:
+        auto.setdefault(row["character_skill"], []).append(
+            (row["upgrade_to_skill_level"], row["character_level"])
+        )
     nodes: dict[str, dict[str, Any]] = {}
     vanilla: set[str] = set()
     for row in tables["character_skill_nodes_tables"]:
@@ -133,10 +127,7 @@ def main() -> int:
         "local auto, creation, vanilla, scripted = {}, {}, {}, {}",
     ]
     for skill in sorted(auto):
-        entries = ", ".join(
-            f"{{{lvl}, {rank}, {lua_str(fac)}, {lua_str(sub)}, {lua_str(camp)}}}"
-            for lvl, rank, fac, sub, camp in sorted(auto[skill])
-        )
+        entries = ", ".join(f"{{{lvl}, {rank}}}" for lvl, rank in sorted(auto[skill]))
         lines.append(f"auto[{lua_str(skill)}] = {{{entries}}}")
     for subtype in sorted(creation):
         entries = ", ".join(f"[{lua_str(k)}] = {v}" for k, v in sorted(creation[subtype].items()))

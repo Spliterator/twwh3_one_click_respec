@@ -51,17 +51,15 @@ function faction:subculture() return "wh_main_sc_vmp_vampire_counts" end
 
 -- A Neferata-like rank 24 lord. Free: auto-unlocked mounts / Army of Renown / uniques, the innate
 -- trait, a creation-point skill, a script-granted skill, a hidden row, a modded top-row skill.
--- Bought: dark_pact (top row), battle_1, campaign_2, faction_locked (auto only for another
--- faction), modded_row (modded, not top row), other_lords_spell (free only for another subtype).
+-- Bought: dark_pact (top row), battle_1, campaign_2, faction_locked (a rank-gated purchase), modded_row (modded, not top row), other_lords_spell (free only for another subtype).
 -- zombie_dragon is missing (auto-unlock the engine never granted): the mod must leave it alone.
 SKILL_DATA = {
   auto = {
-    hellsteed = { {1, 9, "", "", ""} },
-    zombie_dragon = { {1, 17, "", "", ""} },
-    mentor = { {1, 29, "", "", ""} },
-    army_of_renown = { {1, 9, "", "", ""}, {2, 19, "", "", ""}, {3, 29, "", "", ""} },
-    unique_1 = { {1, 11, "", "", ""}, {1, 11, "", "wh_main_sc_vmp_vampire_counts", ""} },
-    faction_locked = { {1, 2, "wh_main_vmp_schwartzhafen", "", ""} },
+    hellsteed = { {1, 9} },
+    zombie_dragon = { {1, 17} },
+    mentor = { {1, 29} },
+    army_of_renown = { {3, 29}, {1, 9}, {2, 19} },
+    unique_1 = { {1, 11} },
   },
   creation = { wh_main_emp_lord = { creation_skill = 1 }, other_lord = { other_lords_spell = 1 } },
   vanilla = {},

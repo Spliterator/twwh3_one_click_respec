@@ -17,8 +17,8 @@ follows [Semantic Versioning](https://semver.org/).
   skill point a lord or hero has spent, after a confirmation prompt. Unlike the game's own
   "Reset all skill points", the character isn't wounded and it works on lords who can't be replaced.
 - Only skill points that were actually spent are refunded. Skills the character gets for free stay
-  unlocked: rank auto-unlocks (mounts, Army of Renown, lord uniques, Mentor), skills the lord starts
-  with, innate traits, and skills the campaign hands out (immortality, vampire lair mounts).
+  unlocked: skills the game grants on reaching a rank (mounts, Army of Renown, A Thousand
+  Threads...), skills the lord starts with, innate traits, and skills the campaign hands out (immortality, vampire lair mounts).
 - Free and unlimited by default. Optional Mod Configuration Tool settings bring back the original
   mod's limits: a gold cost and once per character. There's also a debug log
   (`one_click_respec_log.txt` in the game folder).

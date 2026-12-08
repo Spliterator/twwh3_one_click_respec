@@ -8,8 +8,8 @@
 -- How the reset works:
 --   1. Read the character's skill tree from the UI context (CcoCampaignCharacter.SkillList).
 --   2. Work out, per skill, how many levels the character got for free (script/one_click_respec/
---      skill_data.lua, generated from the game's db): levels that auto-unlock at a rank (mounts,
---      Army of Renown, lord uniques...), points the lord type starts with, background (innate) skills,
+--      skill_data.lua, generated from the game's db): levels the engine grants on reaching a rank
+--      (mounts, Army of Renown, ...), points the lord type starts with, background (innate) skills,
 --      skills vanilla scripts hand out (immortality, lair mounts...) and hidden rows (indent 7+).
 --   3. Remove only the purchased levels with cm:remove_skill_point(char, skill, true), which
 --      refunds the point. Free levels are never touched, so they stay unlocked.
@@ -128,28 +128,20 @@ end
 local skill_data = load_skill_data()
     or { auto = {}, creation = {}, vanilla = {}, scripted = {}, missing = true }
 
--- An auto-unlock row may be limited to a faction, subculture or campaign ("" = any).
-local function row_applies(row, character)
-    local faction = character:faction()
-    return (row[3] == "" or row[3] == faction:name())
-        and (row[4] == "" or row[4] == faction:subculture())
-        and (row[5] == "" or row[5] == cm:get_campaign_name())
-end
-
--- Number of distinct levels of this skill the character auto-unlocks by its current rank.
+-- The level the engine has raised this skill to for free by the character's current rank
+-- (rows are {level, rank}: "on reaching rank, upgrade the skill to level").
 local function auto_levels(character, key)
     local rows = skill_data.auto[key]
     if not rows then
         return 0
     end
-    local rank, levels, n = character:rank(), {}, 0
+    local rank, best = character:rank(), 0
     for _, row in ipairs(rows) do
-        if row[2] <= rank and not levels[row[1]] and row_applies(row, character) then
-            levels[row[1]] = true
-            n = n + 1
+        if row[2] <= rank and row[1] > best then
+            best = row[1]
         end
     end
-    return n
+    return best
 end
 
 -- How many levels of skill s are free for this character, or nil if the mod must not touch it.
