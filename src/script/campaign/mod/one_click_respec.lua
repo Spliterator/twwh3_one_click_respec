@@ -27,8 +27,8 @@ local USED_PREFIX = "one_click_respec_used_"
 local ICON = "ui/skins/default/icon_swap.png"
 
 local DEFAULTS = {
-    cost = 1000,
-    once_per_character = true,
+    cost = 0,
+    once_per_character = false,
     debug_log = false,
 }
 

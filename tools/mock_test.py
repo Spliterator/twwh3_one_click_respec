@@ -185,8 +185,9 @@ def main() -> int:
         script = f.read()
     g = None
     try:
-        print("default settings (1000 gold, once per character):")
+        print("MCT: 1000 gold, once per character:")
         lua = fresh(script)
+        lua.execute("set_mct({ cost = 1000, once_per_character = true })")
         g = lua.globals()
         lua.execute("open_panel()")
         b = lua.eval("find_button()")
@@ -230,9 +231,8 @@ def main() -> int:
         )
         check(lua.eval("level('top_row_unique')") == 1, "top-row skill not doubled")
 
-        print("free + unlimited via MCT:")
+        print("defaults: free and unlimited:")
         lua = fresh(script)
-        lua.execute("set_mct({ cost = 0, once_per_character = false, debug_log = false })")
         lua.execute("open_panel(); click('one_click_respec_button'); click('button_tick')")
         lua.execute("skills[3].level = 1; open_panel()")
         check(lua.eval("find_button()").state == "active", "still active after use when unlimited")

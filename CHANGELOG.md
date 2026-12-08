@@ -16,6 +16,7 @@ follows [Semantic Versioning](https://semver.org/).
   skill point a lord or hero has spent, after a confirmation prompt. Unlike the game's own
   "Reset all skill points", the character isn't wounded and it works on lords who can't be replaced.
 - Innate traits and the free top-row skills are kept.
-- Mod Configuration Tool settings: cost (default 1000 gold, 0 for free), once per character
-  (default on), and a debug log (`one_click_respec_log.txt` in the game folder).
+- Free and unlimited by default. Optional Mod Configuration Tool settings bring back the original
+  mod's limits: a gold cost and once per character. There's also a debug log
+  (`one_click_respec_log.txt` in the game folder).
 - Uses no database tables, so game patches that change table formats shouldn't break it.
