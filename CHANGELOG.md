@@ -12,6 +12,8 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-07
+
 ### Added
 - A respec button next to the skill points counter in the character skills panel. It refunds every
   skill point a lord or hero has spent, after a confirmation prompt. Unlike the game's own

@@ -43,8 +43,7 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
   `CampaignUI.TriggerCampaignScriptEvent` -> `UITrigger` (MP safe). The used flag is a saved value
   `one_click_respec_used_<cqi>`.
 
-## Not yet verified in-game
-Needs a live test (only when the user says the PC is free; recipe in the camera presets project's
-memory note): that `remove_skill_point(..., true)` refunds (debug log line "after respec ...: N points
-(expected N)") on more lords/heroes, including a modded lord, and that removal order doesn't leave
-orphaned child skills. Turn on Debug log in MCT and read `one_click_respec_log.txt`.
+## In-game status
+Verified 2026-12-07 on Neferata (rank 24): 23 points refunded, expected 23, mounts / A Thousand Threads /
+Army of Renown / Blood Harvest kept. Not yet tried: a modded lord, heroes, multiplayer. The debug log
+(MCT "Debug log" -> `one_click_respec_log.txt`) prints refunded vs expected points.
