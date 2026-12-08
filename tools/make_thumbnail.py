@@ -61,7 +61,7 @@ def main() -> None:
     f2 = font(30 * S)
     d.text((cx, W * 0.80), "RESPEC", font=f2, fill=GOLD, anchor="mm")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    img.resize((256, 256), Image.LANCZOS).save(OUT)
+    img.resize((256, 256), Image.Resampling.LANCZOS).save(OUT)
     print("wrote", OUT)
 
 
