@@ -1,0 +1,21 @@
+# Changelog
+
+Release steps:
+1. Run `tools/mock_test.py`; test in-game (see CLAUDE.md) when the PC is free.
+2. Bump `version` in `pyproject.toml`; move the Unreleased notes under `## [X.Y.Z] - YYYY-MM-DD`.
+3. `tools/deploy.py` (builds `dist/one_click_respec.pack` and copies it to the game's `data` folder).
+4. Commit as `<summary> (X.Y.Z)` and tag: `git tag -a vX.Y.Z -m "vX.Y.Z"`.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
+follows [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+- A respec button next to the skill points counter in the character skills panel. It refunds every
+  skill point a lord or hero has spent, after a confirmation prompt. Unlike the game's own
+  "Reset all skill points", the character isn't wounded and it works on lords who can't be replaced.
+- Innate traits and the free top-row skills are kept.
+- Mod Configuration Tool settings: cost (default 1000 gold, 0 for free), once per character
+  (default on), and a debug log (`one_click_respec_log.txt` in the game folder).
+- Uses no database tables, so game patches that change table formats shouldn't break it.
