@@ -12,11 +12,13 @@ from lupa import luajit21
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SCRIPT = os.path.join(ROOT, "src", "script", "campaign", "mod", "one_click_respec.lua")
 MCT_SCRIPT = os.path.join(ROOT, "src", "script", "mct", "settings", "one_click_respec.lua")
+DATA = os.path.join(ROOT, "src", "script", "one_click_respec", "skill_data.lua")
 
 MOCK = r"""
 local LOG = {}
 out = function(s) table.insert(LOG, s) end
 mock_log = LOG
+io.open = function() return nil end -- keep the debug log out of the project folder
 
 -- listeners / callbacks ---------------------------------------------------
 local listeners = {}
@@ -45,19 +47,53 @@ function faction:name() return self.name_ end
 function faction:command_queue_index() return self.cqi end
 function faction:treasury() return self.money end
 
--- skills: protected top row (indent 0), background, normal ones
-skills = {
-  { key = "top_row_unique", level = 1, indent = 0, bg = false },
-  { key = "innate_bg", level = 1, indent = 0, bg = true },
-  { key = "battle_1", level = 3, indent = 1, bg = false },
-  { key = "campaign_2", level = 2, indent = 3, bg = false },
-  { key = "unspent", level = 0, indent = 2, bg = false },
+function faction:subculture() return "wh_main_sc_vmp_vampire_counts" end
+
+-- A Neferata-like rank 24 lord. Free: auto-unlocked mounts / Army of Renown / uniques, the innate
+-- trait, a creation-point skill, a script-granted skill, a hidden row, a modded top-row skill.
+-- Bought: dark_pact (top row), battle_1, campaign_2, faction_locked (auto only for another
+-- faction), modded_row (modded, not top row). zombie_dragon was lost to the old version.
+SKILL_DATA = {
+  auto = {
+    hellsteed = { {1, 9, "", "", ""} },
+    zombie_dragon = { {1, 17, "", "", ""} },
+    mentor = { {1, 29, "", "", ""} },
+    army_of_renown = { {1, 9, "", "", ""}, {2, 19, "", "", ""}, {3, 29, "", "", ""} },
+    unique_1 = { {1, 11, "", "", ""}, {1, 11, "", "wh_main_sc_vmp_vampire_counts", ""} },
+    faction_locked = { {1, 2, "wh_main_vmp_schwartzhafen", "", ""} },
+  },
+  creation = { creation_skill = 1 },
+  vanilla = {},
+  scripted = { immortality = true },
 }
-reset_strips_protected = true
+skills = {
+  { key = "hellsteed", level = 1, indent = 0, bg = false },
+  { key = "zombie_dragon", level = 0, indent = 0, bg = false },
+  { key = "mentor", level = 0, indent = 0, bg = false },
+  { key = "army_of_renown", level = 2, indent = 0, bg = false },
+  { key = "dark_pact", level = 1, indent = 0, bg = false },
+  { key = "immortality", level = 1, indent = 0, bg = false },
+  { key = "creation_skill", level = 1, indent = 3, bg = false },
+  { key = "innate_bg", level = 1, indent = 6, bg = true },
+  { key = "hidden_row", level = 1, indent = 8, bg = false },
+  { key = "unique_1", level = 1, indent = 1, bg = false },
+  { key = "battle_1", level = 3, indent = 1, bg = false },
+  { key = "campaign_2", level = 2, indent = 5, bg = false },
+  { key = "faction_locked", level = 1, indent = 2, bg = false },
+  { key = "unspent", level = 0, indent = 2, bg = false },
+  { key = "modded_top", level = 1, indent = 0, bg = false },
+  { key = "modded_row", level = 2, indent = 2, bg = false },
+}
+for _, s in ipairs(skills) do
+  if not s.key:find("^modded") then SKILL_DATA.vanilla[s.key] = true end
+end
+package.preload["script/one_click_respec/skill_data"] = function() return SKILL_DATA end
+points = 3
+removed, added = {}, {}
 local char = { cqi = 42 }
 function char:command_queue_index() return self.cqi end
 function char:faction() return faction end
-function char:rank() return 12 end
+function char:rank() return 24 end
 function char:character_subtype_key() return "wh_main_emp_lord" end
 function char:is_null_interface() return false end
 function char:has_skill(k) for _, s in ipairs(skills) do if s.key == k then return s.level > 0 end end return false end
@@ -72,16 +108,24 @@ function cm:get_character_by_cqi(c) if c == 42 then return char end end
 function cm:char_lookup_str(c) return "character_cqi:" .. c:command_queue_index() end
 function cm:get_local_faction_name() return faction:name() end
 function cm:treasury_mod(fk, amt) assert(fk == faction:name()); faction.money = faction.money + amt end
-function cm:force_reset_skills(s)
+function cm:get_campaign_name() return "main_warhammer" end
+function cm:force_reset_skills() error("force_reset_skills must not be used") end
+local function find_skill(key) for _, sk in ipairs(skills) do if sk.key == key then return sk end end end
+function cm:remove_skill_point(s, key, refund)
   assert(s == "character_cqi:42")
-  for _, sk in ipairs(skills) do
-    if reset_strips_protected or not (sk.indent == 0 or sk.bg) then sk.level = 0 end
-  end
-  reset_count = (reset_count or 0) + 1
+  assert(refund == true, "remove_skill_point must refund")
+  local sk = assert(find_skill(key), key)
+  assert(sk.level > 0, "removing a level the skill doesn't have: " .. key)
+  sk.level = sk.level - 1
+  points = points + 1
+  removed[key] = (removed[key] or 0) + 1
+  respec_calls = (respec_calls or 0) + 1
 end
 function cm:add_skill(s, key, ign_req, ign_pts)
   assert(ign_req and ign_pts, "add_skill must ignore requirements and points")
-  for _, sk in ipairs(skills) do if sk.key == key then sk.level = sk.level + 1 end end
+  local sk = assert(find_skill(key), key)
+  sk.level = sk.level + 1
+  added[key] = (added[key] or 0) + 1
 end
 local panel_open = false
 function cm:get_campaign_ui_manager() return { is_panel_open = function() return panel_open end } end
@@ -90,6 +134,7 @@ cco = function(typ, id)
   assert(typ == "CcoCampaignCharacter" and id == 42)
   return { Call = function(_, expr)
     if expr == "SkillList.Size" then return #skills end
+    if expr == "SkillPointsAvailable" then return points end
     if expr == "ClearAllSkillChoices" then cleared = true return nil end
     local i, field = expr:match("^SkillList%.At%((%d+)%)%.(%w+)$")
     local s = skills[tonumber(i) + 1]
@@ -187,7 +232,7 @@ def main() -> int:
     try:
         print("MCT: 1000 gold, once per character:")
         lua = fresh(script)
-        lua.execute("set_mct({ cost = 1000, once_per_character = true })")
+        lua.execute("set_mct({ cost = 1000, once_per_character = true, debug_log = true })")
         g = lua.globals()
         lua.execute("open_panel()")
         b = lua.eval("find_button()")
@@ -206,48 +251,79 @@ def main() -> int:
         lua.execute("click('one_click_respec_button')")
         lua.execute("click('button_tick')")
         check(lua.eval("cleared") is True, "pending skill choices cleared")
-        check(lua.eval("reset_count") == 1, "force_reset_skills called once")
+        removed = dict(lua.eval("removed").items())
         check(
-            lua.eval("level('battle_1')") == 0 and lua.eval("level('campaign_2')") == 0,
-            "normal skills refunded",
+            removed == {"dark_pact": 1, "battle_1": 3, "campaign_2": 2, "faction_locked": 1, "modded_row": 2},
+            f"only purchased levels removed (got {removed})",
         )
-        check(lua.eval("level('top_row_unique')") == 1, "top-row skill restored")
-        check(lua.eval("level('innate_bg')") == 1, "background skill restored")
+        check(lua.eval("points") == 3 + 9, "9 points refunded")
+        for key, lvl in [
+            ("hellsteed", 1),
+            ("army_of_renown", 2),
+            ("unique_1", 1),
+            ("immortality", 1),
+            ("creation_skill", 1),
+            ("innate_bg", 1),
+            ("hidden_row", 1),
+            ("modded_top", 1),
+            ("mentor", 0),
+        ]:
+            check(lua.eval(f"level('{key}')") == lvl, f"{key} kept at level {lvl}")
+        added = dict(lua.eval("added").items())
+        check(added == {"zombie_dragon": 1}, f"missing auto-unlock zombie_dragon re-unlocked (got {added})")
         check(lua.eval("money()") == 4000, "1000 gold charged")
         check(lua.eval("used()") is True, "used flag saved")
         check(lua.eval("closed_panel") == "character_details_panel", "panel closed after respec")
+        lua.execute("run_callbacks()")
+        check(
+            any("after respec 42: 12 points (expected 12)" in line for line in g.mock_log.values()),
+            "debug check logs points after the respec",
+        )
 
         # put points back and reopen: limit should block
-        lua.execute("skills[3].level = 2")
+        lua.execute("skills[11].level = 2")
         lua.execute("open_panel()")
         check(lua.eval("find_button()").state == "inactive", "button inactive after use")
         lua.execute("CampaignUI.TriggerCampaignScriptEvent(7, 'one_click_respec:42')")
-        check(lua.eval("reset_count") == 1, "model side refuses a second respec")
-
-        print("protected skills kept by the engine are not added twice:")
-        lua = fresh(script)
-        lua.execute(
-            "reset_strips_protected = false; open_panel(); click('one_click_respec_button'); click('button_tick')"
-        )
-        check(lua.eval("level('top_row_unique')") == 1, "top-row skill not doubled")
+        check(lua.eval("level('battle_1')") == 2, "model side refuses a second respec")
 
         print("defaults: free and unlimited:")
         lua = fresh(script)
         lua.execute("open_panel(); click('one_click_respec_button'); click('button_tick')")
-        lua.execute("skills[3].level = 1; open_panel()")
+        lua.execute("skills[11].level = 1; open_panel()")
         check(lua.eval("find_button()").state == "active", "still active after use when unlimited")
         lua.execute("click('one_click_respec_button'); click('button_tick')")
-        check(lua.eval("reset_count") == 2 and lua.eval("money()") == 5000, "two free respecs")
+        check(lua.eval("level('battle_1')") == 0 and lua.eval("money()") == 5000, "two free respecs")
+        check(lua.eval("added").zombie_dragon == 1, "auto-unlock re-added only once")
 
-        print("can't afford / nothing spent:")
+        print("button state:")
         lua = fresh(script)
         lua.execute("set_mct({ cost = 9000 }); open_panel()")
         check(lua.eval("find_button()").state == "inactive", "inactive when too poor")
         lua = fresh(script)
         lua.execute(
-            "for _, s in ipairs(skills) do if s.indent > 0 then s.level = 0 end end; open_panel()"
+            "for _, s in ipairs(skills) do if s.key:find('^dark_pact') or s.key:find('^battle')"
+            " or s.key:find('^campaign') or s.key:find('^faction') or s.key == 'modded_row' then s.level = 0 end end;"
+            " find_skill_level = nil; skills[2].level = 1; open_panel()"
         )
-        check(lua.eval("find_button()").state == "inactive", "inactive with nothing to refund")
+        check(lua.eval("find_button()").state == "inactive", "inactive with nothing to refund or restore")
+        lua = fresh(script)
+        lua.execute(
+            "for _, s in ipairs(skills) do if s.key:find('^dark_pact') or s.key:find('^battle')"
+            " or s.key:find('^campaign') or s.key:find('^faction') or s.key == 'modded_row' then s.level = 0 end end;"
+            " open_panel()"
+        )
+        check(lua.eval("find_button()").state == "active", "active when only a lost auto-unlock needs restoring")
+
+        print("generated skill data loads:")
+        lua = luajit21.LuaRuntime()
+        data = lua.execute(open(DATA, encoding="utf-8").read())
+        check(
+            data.auto["wh3_main_skill_all_army_of_renown_legendary_lord"] is not None
+            and data.scripted["wh2_main_skill_all_immortality_lord"]
+            and data.vanilla["wh_main_skill_vmp_lord_battle_dark_pact"],
+            "skill_data.lua has Army of Renown, immortality and Dark Pact",
+        )
 
         print("MCT page registers without errors:")
         with open(MCT_SCRIPT, encoding="utf-8") as f:

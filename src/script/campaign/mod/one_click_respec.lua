@@ -1,17 +1,22 @@
 -- One Click Respec (campaign)
 --
 -- Adds a button next to the skill points counter in the character details panel. Clicking it
--- (and confirming) refunds every skill point the character has spent, for a gold cost and,
--- optionally, only once per character. Unlike the game's own "Reset all skill points" button,
--- the character is NOT wounded and the reset works on any lord or hero.
+-- (and confirming) refunds every skill point the character has spent. Unlike the game's own
+-- "Reset all skill points" button, the character is NOT wounded and it works on any lord or hero.
+-- A cost and a once-per-character limit can be switched on in MCT.
 --
 -- How the reset works:
---   1. Snapshot the character's skills from the UI context (CcoCampaignCharacter.SkillList).
---      Skills on the top row (indent 0), on special rows (indent 7+) and the innate background
---      skill are "protected": the game grants those for free, so they must survive the reset.
---   2. cm:force_reset_skills() refunds everything (script reset: no wound, unlike the CCO one).
---   3. Any protected skill the character lost is given back with cm:add_skill(..., ignore
---      requirements, ignore skill points), so it doesn't eat into the refunded points.
+--   1. Read the character's skill tree from the UI context (CcoCampaignCharacter.SkillList).
+--   2. Work out, per skill, how many levels the character got for free (script/one_click_respec/
+--      skill_data.lua, generated from the game's db): levels that auto-unlock at a rank (mounts,
+--      Army of Renown, lord uniques...), points given on creation, background (innate) skills,
+--      skills vanilla scripts hand out (immortality, lair mounts...) and hidden rows (indent 7+).
+--   3. Remove only the purchased levels with cm:remove_skill_point(char, skill, true), which
+--      refunds the point. Free levels are never touched, so they stay unlocked.
+--   4. Re-add any rank auto-unlock the character should have but is missing (for example one
+--      lost to an older version of this mod) with cm:add_skill(..., ignore requirements and points).
+--   Skills from mods that aren't in the vanilla data are refunded too, except on the top row
+--   (indent 0), which modded lords use for their free skills.
 --
 -- The click goes through CampaignUI.TriggerCampaignScriptEvent -> UITrigger so the model
 -- changes happen in a synchronised event (multiplayer safe), like vanilla's ritual dialogues.
@@ -105,8 +110,59 @@ end
 -- skills
 ---------------------------------------------------------------------------
 
-local function is_protected(skill)
-    return skill.background or skill.indent <= 0 or skill.indent >= 7
+local function load_skill_data()
+    local errs = {}
+    for _, path in ipairs({
+        "script/one_click_respec/skill_data",
+        "script.one_click_respec.skill_data",
+        "one_click_respec/skill_data",
+    }) do
+        local ok, res = pcall(require, path)
+        if ok and type(res) == "table" then
+            return res
+        end
+        table.insert(errs, path .. ": " .. tostring(res))
+    end
+    out("[one_click_respec] could not load skill data, only modded-lord rules apply: " .. table.concat(errs, " | "))
+    return nil
+end
+
+local skill_data = load_skill_data()
+    or { auto = {}, creation = {}, vanilla = {}, scripted = {}, missing = true }
+
+-- An auto-unlock row may be limited to a faction, subculture or campaign ("" = any).
+local function row_applies(row, character)
+    local faction = character:faction()
+    return (row[3] == "" or row[3] == faction:name())
+        and (row[4] == "" or row[4] == faction:subculture())
+        and (row[5] == "" or row[5] == cm:get_campaign_name())
+end
+
+-- Number of distinct levels of this skill the character auto-unlocks by its current rank.
+local function auto_levels(character, key)
+    local rows = skill_data.auto[key]
+    if not rows then
+        return 0
+    end
+    local rank, levels, n = character:rank(), {}, 0
+    for _, row in ipairs(rows) do
+        if row[2] <= rank and not levels[row[1]] and row_applies(row, character) then
+            levels[row[1]] = true
+            n = n + 1
+        end
+    end
+    return n
+end
+
+-- How many levels of skill s are free for this character, or nil if the mod must not touch it.
+local function free_levels(character, s)
+    if s.background or s.indent >= 7 or skill_data.scripted[s.key] then
+        return nil
+    end
+    if not skill_data.vanilla[s.key] and not skill_data.auto[s.key] and s.indent <= 0 then
+        return nil -- modded top-row skill: modded lords put their free skills there
+    end
+    return auto_levels(character, s.key) + (skill_data.creation[s.key] or 0)
 end
 
 -- Returns a list of { key, level, indent, background } for every skill in the character's tree,
@@ -137,14 +193,33 @@ local function skill_snapshot(character)
     return result
 end
 
-local function count_spent(snapshot)
-    local spent = 0
-    for _, s in ipairs(snapshot) do
-        if s.level > 0 and not is_protected(s) then
-            spent = spent + s.level
+local function skill_points(character)
+    local ok, v = pcall(function()
+        return cco("CcoCampaignCharacter", character:command_queue_index()):Call("SkillPointsAvailable")
+    end)
+    return ok and tonumber(v) or nil
+end
+
+-- What a respec would do: { remove = {{key, n}, ...}, add = {{key, n}, ...}, refund = total }.
+-- Removal runs from the end of the list backwards, so later tiers go before their parents.
+local function plan_respec(character, snapshot)
+    local plan = { remove = {}, add = {}, refund = 0 }
+    for i = #snapshot, 1, -1 do
+        local s = snapshot[i]
+        local free = free_levels(character, s)
+        if free then
+            if s.level > free then
+                table.insert(plan.remove, { key = s.key, n = s.level - free })
+                plan.refund = plan.refund + s.level - free
+            else
+                local missing = auto_levels(character, s.key) - s.level
+                if missing > 0 then
+                    table.insert(plan.add, { key = s.key, n = missing })
+                end
+            end
         end
     end
-    return spent
+    return plan
 end
 
 local function describe(snapshot)
@@ -162,26 +237,47 @@ end
 
 local function respec_character(character, snapshot)
     local char_str = cm:char_lookup_str(character)
+    local plan = plan_respec(character, snapshot)
+    local points_before = skill_points(character)
     log(
-        "respec %s (%s, rank %d): %s",
+        "respec %s (%s, rank %d, %s points): refunding %d. Skills: %s",
         tostring(character:command_queue_index()),
         character:character_subtype_key(),
         character:rank(),
-        snapshot and describe(snapshot) or "<no snapshot>"
+        tostring(points_before),
+        plan.refund,
+        describe(snapshot)
     )
 
-    cm:force_reset_skills(char_str)
-
-    if not snapshot then
-        return
-    end
-    for _, s in ipairs(snapshot) do
-        if s.level > 0 and is_protected(s) and not character:has_skill(s.key) then
-            log("  restoring protected skill %s x%d", s.key, s.level)
-            for _ = 1, s.level do
-                cm:add_skill(char_str, s.key, true, true)
-            end
+    for _, r in ipairs(plan.remove) do
+        log("  remove %s x%d", r.key, r.n)
+        for _ = 1, r.n do
+            cm:remove_skill_point(char_str, r.key, true)
         end
+    end
+    for _, a in ipairs(plan.add) do
+        log("  re-unlock %s x%d (auto-unlock the character was missing)", a.key, a.n)
+        for _ = 1, a.n do
+            cm:add_skill(char_str, a.key, true, true)
+        end
+    end
+
+    -- Skill changes are queued commands; check the result once they've gone through.
+    if read_setting("debug_log") then
+        local cqi = character:command_queue_index()
+        cm:callback(function()
+            local c = cm:get_character_by_cqi(cqi)
+            if c and not c:is_null_interface() then
+                local after = skill_points(c)
+                log(
+                    "after respec %s: %s points (expected %s). Skills: %s",
+                    tostring(cqi),
+                    tostring(after),
+                    points_before and tostring(points_before + plan.refund) or "?",
+                    describe(skill_snapshot(c) or {})
+                )
+            end
+        end, 1)
     end
 end
 
@@ -252,8 +348,23 @@ local function state_and_tooltip(character)
     if limited and was_used(character) then
         return "inactive", tt .. "\n\n[[col:red]]Already used on this character.[[/col]]"
     end
-    if snapshot and count_spent(snapshot) == 0 then
+    if not snapshot then
+        return "inactive", tt .. "\n\n[[col:red]]Couldn't read this character's skills. Close and reopen the panel.[[/col]]"
+    end
+    local plan = plan_respec(character, snapshot)
+    if plan.refund == 0 and #plan.add == 0 then
         return "inactive", tt .. "\n\n[[col:red]]No skill points to refund.[[/col]]"
+    end
+    if plan.refund > 0 then
+        tt = tt .. "\n\nRefunds " .. plan.refund .. " skill point" .. (plan.refund == 1 and "" or "s") .. "."
+    end
+    if #plan.add > 0 then
+        tt = tt
+            .. "\nAlso restores "
+            .. #plan.add
+            .. " skill"
+            .. (#plan.add == 1 and "" or "s")
+            .. " this character should have unlocked for free by its rank."
     end
     if cost > 0 and character:faction():treasury() < cost then
         return "inactive", tt .. "\n\n[[col:red]]Not enough money.[[/col]]"
@@ -352,7 +463,12 @@ local function on_trigger(context)
         return
     end
 
-    respec_character(character, skill_snapshot(character))
+    local snapshot = skill_snapshot(character)
+    if not snapshot then
+        log("respec refused for %s: couldn't read the skill list", tostring(cqi))
+        return
+    end
+    respec_character(character, snapshot)
     if cost > 0 then
         cm:treasury_mod(faction:name(), -cost)
     end
@@ -364,7 +480,13 @@ local function on_trigger(context)
 end
 
 local function init()
-    log("v%s loaded (cost %s, once per character %s)", VERSION, tostring(read_setting("cost")), tostring(read_setting("once_per_character")))
+    log(
+        "v%s loaded (cost %s, once per character %s, skill data %s)",
+        VERSION,
+        tostring(read_setting("cost")),
+        tostring(read_setting("once_per_character")),
+        skill_data.missing and "MISSING" or "ok"
+    )
 
     core:add_listener("one_click_respec_panel", "PanelOpenedCampaign", function(context)
         return context.string == "character_details_panel"

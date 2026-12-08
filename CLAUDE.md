@@ -19,9 +19,19 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 - Vanilla now has its own "Reset all skill points" button (`reset_buttons_holder > button_stats_reset_all`,
   CCO `ResetAllSkills`), which wounds the character for 3 turns and is blocked for irreplaceable lords.
   The script call `cm:force_reset_skills(char_str)` is a separate engine function.
-- The mod snapshots `CcoCampaignCharacter.SkillList` (Key/Level/Indent/IsBackgroundSkill), calls
-  `force_reset_skills`, then re-adds lost protected skills (indent 0, indent 7+, background) with
-  `cm:add_skill(char, key, true, true)`.
+- The engine's `force_reset_skills` wipes rank auto-unlocks (mounts, Army of Renown...) and never
+  re-grants them; skill commands are also queued, so `has_skill` right after still sees old state.
+  v0.1.0's first build used it and broke free unlocks (and inflated points). Don't go back to it.
+- Now: snapshot `CcoCampaignCharacter.SkillList` (Key/Level/Indent/IsBackgroundSkill), compute free
+  levels per skill from `src/script/one_click_respec/skill_data.lua`, remove only purchased levels with
+  `cm:remove_skill_point(char, key, true)` (3rd arg assumed = refund; vanilla passes false for the free
+  background skill), and `cm:add_skill(char, key, true, true)` any missing rank auto-unlocks.
+- Free = `character_skill_level_details.unlocked_at_rank` <= rank (respect faction/subculture/campaign
+  scope) + `character_skill_nodes.points_on_creation`. Never touched: background skills, indent >= 7,
+  skills vanilla campaign scripts grant (`scripted`), and modded (non-vanilla) skills on indent 0.
+- `tools/gen_skill_data.py` regenerates skill_data.lua from db.pack + vanilla scripts using the RPFM
+  schema (`reference/schema_wh3.ron`, auto-downloaded). `tools/dbtable.py` decodes db tables.
+  Rerun it after patches. Karak Eight Peaks' script is excluded (it grants normal purchasable skills).
 - Confirmation uses the vanilla `ui/common ui/dialogue_box` pattern; the action goes through
   `CampaignUI.TriggerCampaignScriptEvent` -> `UITrigger` (MP safe). The used flag is a saved value
   `one_click_respec_used_<cqi>`.
@@ -29,6 +39,6 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 
 ## Not yet verified in-game
 Needs a live test (only when the user says the PC is free; recipe in the camera presets project's
-memory note): button placement, that `force_reset_skills` doesn't wound, whether it strips top-row/
-background skills (log shows "restoring protected skill"), that the restored skills don't cost points,
-and the treasury deduction. Turn on Debug log in MCT and read `one_click_respec_log.txt`.
+memory note): that `remove_skill_point(..., true)` refunds (debug log line "after respec ...: N points
+(expected N)"), that removal order doesn't leave orphaned child skills, that mounts / Army of Renown
+stay unlocked, and that re-added auto-unlocks don't cost points. Turn on Debug log in MCT and read `one_click_respec_log.txt`.
