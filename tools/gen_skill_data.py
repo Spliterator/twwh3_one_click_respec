@@ -119,7 +119,7 @@ def main() -> int:
     ]
     for skill in sorted(auto):
         entries = ", ".join(
-            "{%d, %d, %s, %s, %s}" % (lvl, rank, lua_str(fac), lua_str(sub), lua_str(camp))
+            f"{{{lvl}, {rank}, {lua_str(fac)}, {lua_str(sub)}, {lua_str(camp)}}}"
             for lvl, rank, fac, sub, camp in sorted(auto[skill])
         )
         lines.append(f"auto[{lua_str(skill)}] = {{{entries}}}")
