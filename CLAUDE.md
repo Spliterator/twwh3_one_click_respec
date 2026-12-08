@@ -35,7 +35,6 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 - Confirmation uses the vanilla `ui/common ui/dialogue_box` pattern; the action goes through
   `CampaignUI.TriggerCampaignScriptEvent` -> `UITrigger` (MP safe). The used flag is a saved value
   `one_click_respec_used_<cqi>`.
-- `cm:remove_skill_point` now takes a 3rd argument (vanilla passes `false`); not used here.
 
 ## Not yet verified in-game
 Needs a live test (only when the user says the PC is free; recipe in the camera presets project's
