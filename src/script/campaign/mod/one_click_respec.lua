@@ -9,12 +9,10 @@
 --   1. Read the character's skill tree from the UI context (CcoCampaignCharacter.SkillList).
 --   2. Work out, per skill, how many levels the character got for free (script/one_click_respec/
 --      skill_data.lua, generated from the game's db): levels that auto-unlock at a rank (mounts,
---      Army of Renown, lord uniques...), points given on creation, background (innate) skills,
+--      Army of Renown, lord uniques...), points the lord type starts with, background (innate) skills,
 --      skills vanilla scripts hand out (immortality, lair mounts...) and hidden rows (indent 7+).
 --   3. Remove only the purchased levels with cm:remove_skill_point(char, skill, true), which
 --      refunds the point. Free levels are never touched, so they stay unlocked.
---   4. Re-add any rank auto-unlock the character should have but is missing (for example one
---      lost to an older version of this mod) with cm:add_skill(..., ignore requirements and points).
 --   Skills from mods that aren't in the vanilla data are refunded too, except on the top row
 --   (indent 0), which modded lords use for their free skills.
 --
@@ -162,7 +160,8 @@ local function free_levels(character, s)
     if not skill_data.vanilla[s.key] and not skill_data.auto[s.key] and s.indent <= 0 then
         return nil -- modded top-row skill: modded lords put their free skills there
     end
-    return auto_levels(character, s.key) + (skill_data.creation[s.key] or 0)
+    local creation = skill_data.creation[character:character_subtype_key()]
+    return auto_levels(character, s.key) + (creation and creation[s.key] or 0)
 end
 
 -- Returns a list of { key, level, indent, background } for every skill in the character's tree,
@@ -200,23 +199,16 @@ local function skill_points(character)
     return ok and tonumber(v) or nil
 end
 
--- What a respec would do: { remove = {{key, n}, ...}, add = {{key, n}, ...}, refund = total }.
+-- What a respec would do: { remove = {{key, n}, ...}, refund = total }.
 -- Removal runs from the end of the list backwards, so later tiers go before their parents.
 local function plan_respec(character, snapshot)
-    local plan = { remove = {}, add = {}, refund = 0 }
+    local plan = { remove = {}, refund = 0 }
     for i = #snapshot, 1, -1 do
         local s = snapshot[i]
         local free = free_levels(character, s)
-        if free then
-            if s.level > free then
-                table.insert(plan.remove, { key = s.key, n = s.level - free })
-                plan.refund = plan.refund + s.level - free
-            else
-                local missing = auto_levels(character, s.key) - s.level
-                if missing > 0 then
-                    table.insert(plan.add, { key = s.key, n = missing })
-                end
-            end
+        if free and s.level > free then
+            table.insert(plan.remove, { key = s.key, n = s.level - free })
+            plan.refund = plan.refund + s.level - free
         end
     end
     return plan
@@ -253,12 +245,6 @@ local function respec_character(character, snapshot)
         log("  remove %s x%d", r.key, r.n)
         for _ = 1, r.n do
             cm:remove_skill_point(char_str, r.key, true)
-        end
-    end
-    for _, a in ipairs(plan.add) do
-        log("  re-unlock %s x%d (auto-unlock the character was missing)", a.key, a.n)
-        for _ = 1, a.n do
-            cm:add_skill(char_str, a.key, true, true)
         end
     end
 
@@ -352,20 +338,10 @@ local function state_and_tooltip(character)
         return "inactive", tt .. "\n\n[[col:red]]Couldn't read this character's skills. Close and reopen the panel.[[/col]]"
     end
     local plan = plan_respec(character, snapshot)
-    if plan.refund == 0 and #plan.add == 0 then
+    if plan.refund == 0 then
         return "inactive", tt .. "\n\n[[col:red]]No skill points to refund.[[/col]]"
     end
-    if plan.refund > 0 then
-        tt = tt .. "\n\nRefunds " .. plan.refund .. " skill point" .. (plan.refund == 1 and "" or "s") .. "."
-    end
-    if #plan.add > 0 then
-        tt = tt
-            .. "\nAlso restores "
-            .. #plan.add
-            .. " skill"
-            .. (#plan.add == 1 and "" or "s")
-            .. " this character should have unlocked for free by its rank."
-    end
+    tt = tt .. "\n\nRefunds " .. plan.refund .. " skill point" .. (plan.refund == 1 and "" or "s") .. "."
     if cost > 0 and character:faction():treasury() < cost then
         return "inactive", tt .. "\n\n[[col:red]]Not enough money.[[/col]]"
     end

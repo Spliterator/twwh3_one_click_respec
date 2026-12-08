@@ -9,8 +9,9 @@ The Lua module returns:
   auto[skill]     = { {level, rank, faction, subculture, campaign}, ... }  levels that unlock
                     for free at a rank (character_skill_level_details.unlocked_at_rank > 0);
                     faction/subculture/campaign are "" when not restricted
-  creation[skill] = n   free points the skill gets when the character is created
-                        (character_skill_nodes.points_on_creation, max over nodes)
+  creation[subtype][skill] = n   free points the skill gets when a character of that agent
+                        subtype is created (character_skill_nodes.points_on_creation, via the
+                        subtype's node sets; max over the subtype's sets)
   vanilla[skill]  = true for every skill in a vanilla skill tree, so the mod can tell
                     modded skills apart
   scripted[skill] = true for skills vanilla campaign scripts hand out for free (immortality,
@@ -33,7 +34,12 @@ SCHEMA = os.path.join(ROOT, "reference", "schema_wh3.ron")
 SCHEMA_URL = "https://raw.githubusercontent.com/Frodo45127/rpfm-schemas/master/schema_wh3.ron"
 OUT = os.path.join(ROOT, "src", "script", "one_click_respec", "skill_data.lua")
 DEFAULT_GAME_DIR = r"H:\SteamLibrary\steamapps\common\Total War WARHAMMER III"
-TABLES = ["character_skill_level_details_tables", "character_skill_nodes_tables"]
+TABLES = [
+    "character_skill_level_details_tables",
+    "character_skill_nodes_tables",
+    "character_skill_node_sets_tables",
+    "character_skill_node_set_items_tables",
+]
 SCRIPT_PACKS = ["data_script.pack", "data.pack"]
 GRANT_CALL = re.compile(r"(add_skill|character_details_add_skill_point|force_add_skill)\s*\(")
 # Karak Eight Peaks gives its starting heroes ordinary purchasable skills; don't protect those.
@@ -103,13 +109,22 @@ def main() -> int:
                     row["campaign_key"],
                 )
             )
-    creation: dict[str, int] = {}
+    nodes: dict[str, dict[str, Any]] = {}
     vanilla: set[str] = set()
     for row in tables["character_skill_nodes_tables"]:
         key = row["character_skill_key"]
         vanilla.add(key)
-        if row["points_on_creation"] > 0:
-            creation[key] = max(creation.get(key, 0), row["points_on_creation"])
+        nodes[row["key"]] = row
+    set_subtype = {r["key"]: r["agent_subtype_key"] for r in tables["character_skill_node_sets_tables"]}
+    creation: dict[str, dict[str, int]] = {}
+    for item in tables["character_skill_node_set_items_tables"]:
+        node = nodes.get(item["item"])
+        subtype = set_subtype.get(item["set"])
+        if not node or not subtype or node["points_on_creation"] <= 0:
+            continue
+        per = creation.setdefault(subtype, {})
+        key = node["character_skill_key"]
+        per[key] = max(per.get(key, 0), node["points_on_creation"])
 
     scripted = scripted_skills(os.path.join(args.game_dir, "data"), vanilla)
 
@@ -123,8 +138,9 @@ def main() -> int:
             for lvl, rank, fac, sub, camp in sorted(auto[skill])
         )
         lines.append(f"auto[{lua_str(skill)}] = {{{entries}}}")
-    for skill in sorted(creation):
-        lines.append(f"creation[{lua_str(skill)}] = {creation[skill]}")
+    for subtype in sorted(creation):
+        entries = ", ".join(f"[{lua_str(k)}] = {v}" for k, v in sorted(creation[subtype].items()))
+        lines.append(f"creation[{lua_str(subtype)}] = {{{entries}}}")
     # one long table constructor is faster to load than thousands of assignments
     lines.append("for _, k in ipairs({")
     lines += [f"  {lua_str(k)}," for k in sorted(vanilla)]
@@ -139,7 +155,7 @@ def main() -> int:
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
     print(
-        f"wrote {OUT}: {len(auto)} auto-unlock skills, {len(creation)} creation skills, {len(vanilla)} vanilla skills"
+        f"wrote {OUT}: {len(auto)} auto-unlock skills, {len(creation)} subtypes with creation skills, {len(vanilla)} vanilla skills"
     )
     return 0
 

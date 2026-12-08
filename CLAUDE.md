@@ -25,13 +25,17 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 - Now: snapshot `CcoCampaignCharacter.SkillList` (Key/Level/Indent/IsBackgroundSkill), compute free
   levels per skill from `src/script/one_click_respec/skill_data.lua`, remove only purchased levels with
   `cm:remove_skill_point(char, key, true)` (3rd arg assumed = refund; vanilla passes false for the free
-  background skill), and `cm:add_skill(char, key, true, true)` any missing rank auto-unlocks.
+  background skill). Verified in-game 2026-12-07: Neferata 0 -> 19 points, expected 19, mounts and
+  Army of Renown kept.
 - Free = `character_skill_level_details.unlocked_at_rank` <= rank (respect faction/subculture/campaign
-  scope) + `character_skill_nodes.points_on_creation`. Never touched: background skills, indent >= 7,
+  scope) + `character_skill_nodes.points_on_creation` of the character's own subtype node sets (a
+  global max wrongly kept spells other lords start with). Never touched: background skills, indent >= 7,
   skills vanilla campaign scripts grant (`scripted`), and modded (non-vanilla) skills on indent 0.
 - `tools/gen_skill_data.py` regenerates skill_data.lua from db.pack + vanilla scripts using the RPFM
   schema (`reference/schema_wh3.ron`, auto-downloaded). `tools/dbtable.py` decodes db tables.
   Rerun it after patches. Karak Eight Peaks' script is excluded (it grants normal purchasable skills).
+- Don't re-add "missing" auto-unlocks: Neferata's tree lists Queen Bee/Grave Ward as rank auto-unlocks,
+  the engine never granted them, and `cm:add_skill(..., true, true)` silently did nothing.
 - Confirmation uses the vanilla `ui/common ui/dialogue_box` pattern; the action goes through
   `CampaignUI.TriggerCampaignScriptEvent` -> `UITrigger` (MP safe). The used flag is a saved value
   `one_click_respec_used_<cqi>`.
@@ -39,5 +43,5 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 ## Not yet verified in-game
 Needs a live test (only when the user says the PC is free; recipe in the camera presets project's
 memory note): that `remove_skill_point(..., true)` refunds (debug log line "after respec ...: N points
-(expected N)"), that removal order doesn't leave orphaned child skills, that mounts / Army of Renown
-stay unlocked, and that re-added auto-unlocks don't cost points. Turn on Debug log in MCT and read `one_click_respec_log.txt`.
+(expected N)") on more lords/heroes, including a modded lord, and that removal order doesn't leave
+orphaned child skills. Turn on Debug log in MCT and read `one_click_respec_log.txt`.

@@ -2191,567 +2191,531 @@ auto["wh_pro01_skill_dwf_lord_unique_grombrindal_dilemma"] = {{1, 9, "", "", ""}
 auto["wh_pro01_skill_grombrindal_flash_bang"] = {{1, 5, "", "", ""}}
 auto["wh_pro02_skill_vmp_lord_unique_isabella_barded_nightmare"] = {{1, 7, "", "", ""}}
 auto["wh_pro02_skill_vmp_lord_unique_isabella_hellsteed"] = {{1, 9, "", "", ""}}
-creation["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1
-creation["wh2_dlc09_skill_all_dummy_agent_actions_tmb_necrotect"] = 1
-creation["wh2_dlc09_skill_all_dummy_agent_actions_tmb_necrotect_ritual"] = 1
-creation["wh2_dlc09_skill_all_dummy_agent_actions_tmb_tomb_prince"] = 1
-creation["wh2_dlc09_skill_innate_skv_tretch_craventail"] = 1
-creation["wh2_dlc09_skill_innate_tmb_arkhan"] = 1
-creation["wh2_dlc09_skill_innate_tmb_dynasty_alkhazzar_ii"] = 1
-creation["wh2_dlc09_skill_innate_tmb_dynasty_lahmizzash"] = 1
-creation["wh2_dlc09_skill_innate_tmb_dynasty_rakhash"] = 1
-creation["wh2_dlc09_skill_innate_tmb_dynasty_setep"] = 1
-creation["wh2_dlc09_skill_innate_tmb_dynasty_thutep"] = 1
-creation["wh2_dlc09_skill_innate_tmb_dynasty_wakhaf"] = 1
-creation["wh2_dlc09_skill_innate_tmb_khalida"] = 1
-creation["wh2_dlc09_skill_innate_tmb_khatep"] = 1
-creation["wh2_dlc09_skill_innate_tmb_settra"] = 1
-creation["wh2_dlc09_skill_tmb_arkhan_hidden"] = 1
-creation["wh2_dlc09_skill_tmb_dummy_immortality"] = 1
-creation["wh2_dlc09_skill_tmb_hidden_king_title"] = 1
-creation["wh2_dlc09_skill_tmb_hidden_prince_title"] = 1
-creation["wh2_dlc09_skill_tmb_khalida_hidden"] = 1
-creation["wh2_dlc09_skill_tmb_khatep_hidden"] = 1
-creation["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1
-creation["wh2_dlc09_skill_tmb_settra_hidden"] = 1
-creation["wh2_dlc10_skill_all_dummy_agent_actions_hef_handmaiden"] = 1
-creation["wh2_dlc10_skill_all_dummy_agent_actions_hef_shadow_walker"] = 1
-creation["wh2_dlc10_skill_hef_alith_anar_hidden"] = 1
-creation["wh2_dlc10_skill_hef_magic_alarielle_dummy_earth_blood_phas_protection"] = 1
-creation["wh2_dlc10_skill_innate_def_hellebron"] = 1
-creation["wh2_dlc10_skill_innate_hef_alarielle"] = 1
-creation["wh2_dlc10_skill_innate_hef_alith_anar"] = 1
-creation["wh2_dlc11_skill_all_dummy_agent_actions_cst_damned_paladin"] = 1
-creation["wh2_dlc11_skill_all_dummy_agent_actions_cst_fleet_captain"] = 1
-creation["wh2_dlc11_skill_all_dummy_agent_actions_cst_gunnery_wight"] = 1
-creation["wh2_dlc11_skill_all_dummy_agent_actions_cst_mourngul"] = 1
-creation["wh2_dlc11_skill_all_magic_deep_dummy_spiteful_shot"] = 1
-creation["wh2_dlc11_skill_all_magic_deep_dummy_spiteful_shot_tidecall"] = 1
-creation["wh2_dlc11_skill_brt_champion_unique_paladin_damned_barded_warhorse"] = 1
-creation["wh2_dlc11_skill_cst_cylostra_unique_0"] = 1
-creation["wh2_dlc11_skill_cst_innate_admiral_tech_01"] = 1
-creation["wh2_dlc11_skill_cst_innate_admiral_tech_02"] = 1
-creation["wh2_dlc11_skill_cst_innate_admiral_tech_03"] = 1
-creation["wh2_dlc11_skill_cst_innate_admiral_tech_04"] = 1
-creation["wh2_dlc11_skill_innate_cst_aranessa"] = 1
-creation["wh2_dlc11_skill_innate_cst_cylostra"] = 1
-creation["wh2_dlc11_skill_innate_cst_harkon"] = 1
-creation["wh2_dlc11_skill_innate_cst_noctilus"] = 1
-creation["wh2_dlc11_skill_innate_def_lokhir"] = 1
-creation["wh2_dlc11_skill_magic_dummy_nocitlus"] = 1
-creation["wh2_dlc11_skill_vmp_magic_vampires_dummy_invocation_of_nehek_enfeebling_foe"] = 1
-creation["wh2_dlc11_skill_vmp_magic_vampires_dummy_invocation_of_nehek_spirit_leech"] = 1
-creation["wh2_dlc12_skill_all_dummy_agent_actions_lzd_lord_kroak"] = 1
-creation["wh2_dlc12_skill_brt_hidden_skill_all_bretonnian_vows_king_louen"] = 1
-creation["wh2_dlc12_skill_brt_hidden_skill_bretonnian_knights_vow_alberic"] = 1
-creation["wh2_dlc12_skill_innate_lzd_tehenhauin"] = 1
-creation["wh2_dlc12_skill_innate_lzd_tiktaqto"] = 1
-creation["wh2_dlc12_skill_innate_skv_ikit_claw"] = 1
-creation["wh2_dlc12_skill_lzd_kroak_supreme_shield_of_the_old_ones"] = 1
-creation["wh2_dlc12_skill_lzd_tiktaqto_unique_drop_sphere_of_tepok"] = 1
-creation["wh2_dlc12_skill_lzd_tlaqua_mount_skink_chief_terradon"] = 1
-creation["wh2_dlc12_skill_lzd_tlaqua_mount_skink_priest_beasts_terradon"] = 1
-creation["wh2_dlc12_skill_lzd_tlaqua_mount_skink_priest_heavens_terradon"] = 1
-creation["wh2_dlc12_skill_magic_ruin_dummy_ikit"] = 1
-creation["wh2_dlc13_lord_trait_emp_wulfhart"] = 1
-creation["wh2_dlc13_lord_trait_lzd_gorrok"] = 1
-creation["wh2_dlc13_lord_trait_lzd_nakai"] = 1
-creation["wh2_dlc13_skill_all_dummy_agent_actions_hunter_hertwig"] = 1
-creation["wh2_dlc13_skill_all_dummy_agent_actions_hunter_jorek"] = 1
-creation["wh2_dlc13_skill_all_dummy_agent_actions_hunter_kalara"] = 1
-creation["wh2_dlc13_skill_all_dummy_agent_actions_hunter_rodrik"] = 1
-creation["wh2_dlc13_skill_gor_rok_dummy"] = 1
-creation["wh2_dlc13_skill_huntsmarshal_dummy"] = 1
-creation["wh2_dlc13_skill_innate_emp_hertwig"] = 1
-creation["wh2_dlc13_skill_innate_emp_jorek"] = 1
-creation["wh2_dlc13_skill_innate_emp_kalara"] = 1
-creation["wh2_dlc13_skill_innate_emp_rodrik"] = 1
-creation["wh2_dlc13_skill_wulfhart_dummy"] = 1
-creation["wh2_dlc14_skill_all_dummy_agent_actions_def_master"] = 1
-creation["wh2_dlc14_skill_all_dummy_agent_actions_skv_eshin_sorcerer"] = 1
-creation["wh2_dlc14_skill_all_magic_stealth_dummy_warp_stars"] = 1
-creation["wh2_dlc14_skill_brt_henri_le_massif_barded_warhorse"] = 1
-creation["wh2_dlc14_skill_brt_repanse_barded_warhorse"] = 1
-creation["wh2_dlc14_skill_innate_brt_henri_le_massif"] = 1
-creation["wh2_dlc14_skill_innate_brt_repanse"] = 1
-creation["wh2_dlc14_skill_innate_def_malus"] = 1
-creation["wh2_dlc14_skill_innate_skv_snikch"] = 1
-creation["wh2_dlc15_skill_all_dummy_agent_actions_grn_river_troll_hag"] = 1
-creation["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1
-creation["wh2_dlc15_skill_hef_imrik_mount_dragon_prince_steed"] = 1
-creation["wh2_dlc15_skill_innate_hef_eltharion"] = 1
-creation["wh2_dlc15_skill_innate_hef_imrik"] = 1
-creation["wh2_dlc16_skill_all_dummy_agent_actions_skv_chieftain"] = 1
-creation["wh2_dlc16_skill_all_dummy_agent_actions_skv_packmaster"] = 1
-creation["wh2_dlc16_skill_all_dummy_agent_actions_wef_ariel"] = 1
-creation["wh2_dlc16_skill_innate_skv_throt"] = 1
-creation["wh2_dlc16_skill_innate_wef_drycha"] = 1
-creation["wh2_dlc16_skill_innate_wef_sisters_of_twilight"] = 1
-creation["wh2_dlc16_skill_magic_ariel_dummy"] = 1
-creation["wh2_dlc16_skill_magic_power_of_darkness_flock_of_doom_dummy"] = 1
-creation["wh2_dlc16_skill_wef_coeddil_innate"] = 1
-creation["wh2_dlc16_skill_wef_dummy_agent_actions_wef_coeddil"] = 1
-creation["wh2_dlc16_skv_ghoritch_innate"] = 1
-creation["wh2_dlc16_wef_ariel_innate"] = 1
-creation["wh2_dlc16_wef_dummy_agent_actions_ghoritch"] = 1
-creation["wh2_dlc17_lord_trait_lzd_oxyotl"] = 1
-creation["wh2_dlc17_skill_all_dummy_agent_actions_bst_wargor"] = 1
-creation["wh2_dlc17_skill_all_dummy_agent_actions_lzd_skink_oracle"] = 1
-creation["wh2_dlc17_skill_dwf_runelord_starting_runes_hidden"] = 1
-creation["wh2_dlc17_skill_dwf_runesmith_starting_runes_hidden"] = 1
-creation["wh2_dlc17_skill_dwf_unique_ghost_thane_innate"] = 1
-creation["wh2_dlc17_skill_innate_dwf_thorek_ironbrow"] = 1
-creation["wh2_dlc25_skill_innate_dwf_malakai"] = 1
-creation["wh2_dlc25_skill_innate_nur_tamurkhan"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_brt_damsel"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_brt_green_knight"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_brt_paladin"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_bst_bray_shaman"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_bst_gorebull"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_chs_exalted_hero"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_chs_sorcerer"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_def_death_hag"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_def_death_hag_sla"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_def_khainite_assassin"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_def_sorceress"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_dwf_master_engineer"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_dwf_runesmith"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_dwf_thane"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_emp_captain"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_emp_warrior_priest"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_emp_witch_hunter"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_grn_goblin_big_boss"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_grn_shaman"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_hef_loremaster_of_hoeth"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_hef_noble"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_lzd_saurus_scar_veteran"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_lzd_skink_chief"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_lzd_skink_priest"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_skv_assassin"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_skv_plague_priest"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_skv_plague_priest_ritual"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_skv_warlock_engineer"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_skv_warlock_engineer_ritual"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_vmp_banshee"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_vmp_necromancer"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_vmp_vampire"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_vmp_wight_king"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_wef_branchwraith"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_wef_spellsinger"] = 1
-creation["wh2_main_skill_all_dummy_agent_actions_wef_waystalker"] = 1
-creation["wh2_main_skill_all_immortality_hero"] = 1
-creation["wh2_main_skill_all_immortality_lord"] = 1
-creation["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1
-creation["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1
-creation["wh2_main_skill_all_magic_heavens_dummy_harmonic_convergence_wind_blast"] = 1
-creation["wh2_main_skill_all_magic_high_dummy_apotheosis"] = 1
-creation["wh2_main_skill_all_magic_high_dummy_apotheosis_soulquench"] = 1
-creation["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1
-creation["wh2_main_skill_all_magic_plague_dummy_pestilent_breath"] = 1
-creation["wh2_main_skill_all_magic_plague_dummy_pestilent_breath_bless_with_filth"] = 1
-creation["wh2_main_skill_all_magic_ruin_01_warp_lightning_warlock"] = 1
-creation["wh2_main_skill_all_magic_ruin_dummy_warp_lightning_howling_warpgale"] = 1
-creation["wh2_main_skill_all_magic_wild_dummy_viletide_bray_scream"] = 1
-creation["wh2_main_skill_def_black_ark_bonus"] = 1
-creation["wh2_main_skill_def_black_ark_cannot_steal"] = 1
-creation["wh2_main_skill_grn_magic_big_waaagh_dummy_gaze_of_mork_brain_busta"] = 1
-creation["wh2_main_skill_grn_magic_little_waaagh_dummy_sneaky_stabbin_vindicative_glare"] = 1
-creation["wh2_main_skill_innate_def_malekith"] = 1
-creation["wh2_main_skill_innate_def_morathi"] = 1
-creation["wh2_main_skill_innate_grn_oglok"] = 1
-creation["wh2_main_skill_innate_grn_raknik"] = 1
-creation["wh2_main_skill_innate_hef_alastar_the_white_lion"] = 1
-creation["wh2_main_skill_innate_hef_teclis_preeminent_mage"] = 1
-creation["wh2_main_skill_innate_hef_tyrion_great_warrior"] = 1
-creation["wh2_main_skill_innate_lzd_kroq_gar"] = 1
-creation["wh2_main_skill_innate_lzd_mazdamundi_venerated"] = 1
-creation["wh2_main_skill_innate_skv_queek"] = 1
-creation["wh2_main_skill_innate_skv_skrolk_plaguelord"] = 1
-creation["wh2_main_skill_lzd_skink_priest_arcane_vassal"] = 1
-creation["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1
-creation["wh2_main_skill_magic_dark_chillwind_dummy"] = 1
-creation["wh2_main_skill_magic_dark_chillwind_power_of_darkness_dummy"] = 1
-creation["wh2_main_skill_magic_dark_flock_of_doom_teclis_dummy"] = 2
-creation["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1
-creation["wh2_main_skill_magic_shadow_enfeebling_foe_lord"] = 1
-creation["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1
-creation["wh2_main_skill_magic_shadow_mystifying_miasma_power_of_darkness_dummy"] = 1
-creation["wh2_main_skill_magic_shadow_okkams_mindrazor_lord"] = 1
-creation["wh2_main_skill_magic_shadow_penumbral_pendulum_lord"] = 1
-creation["wh2_main_skill_magic_shadow_pit_of_shades_lord"] = 1
-creation["wh2_main_skill_magic_shadow_the_withering_lord"] = 1
-creation["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1
-creation["wh2_pro08_skill_all_dummy_agent_actions_neu_felix"] = 1
-creation["wh2_pro09_skill_all_dummy_agent_actions_grn_black_orc_big_boss"] = 1
-creation["wh2_twa02_skill_all_dummy_agent_actions_wef_glade_captain"] = 1
-creation["wh2_twa03_skill_def_innate_blessed_dread"] = 1
-creation["wh3_cp1_skill_all_dummy_agent_actions_cth_clawspeaker"] = 1
-creation["wh3_cp1_skill_all_dummy_agent_actions_cth_taoyan"] = 1
-creation["wh3_cp1_skill_innate_cth_bhashiva"] = 1
-creation["wh3_cp1_skill_innate_cth_taoyan"] = 1
-creation["wh3_dlc20_skill_all_dummy_agent_actions_chs_sorcerer_msla"] = 1
-creation["wh3_dlc20_skill_all_dummy_agent_actions_chs_sorcerer_mtze"] = 1
-creation["wh3_dlc20_skill_authority_kho_hero"] = 1
-creation["wh3_dlc20_skill_authority_kho_lord"] = 3
-creation["wh3_dlc20_skill_authority_nur_hero"] = 1
-creation["wh3_dlc20_skill_authority_nur_lord"] = 3
-creation["wh3_dlc20_skill_authority_sla_hero"] = 1
-creation["wh3_dlc20_skill_authority_sla_lord"] = 3
-creation["wh3_dlc20_skill_authority_tze_hero"] = 1
-creation["wh3_dlc20_skill_authority_tze_lord"] = 3
-creation["wh3_dlc20_skill_authority_und_hero"] = 1
-creation["wh3_dlc20_skill_authority_und_hero_wizard"] = 1
-creation["wh3_dlc20_skill_authority_und_lord"] = 3
-creation["wh3_dlc20_skill_authority_und_lord_wizard"] = 1
-creation["wh3_dlc20_skill_innate_chs_azazel"] = 1
-creation["wh3_dlc20_skill_innate_chs_festus"] = 1
-creation["wh3_dlc20_skill_innate_chs_valkia"] = 1
-creation["wh3_dlc20_skill_innate_chs_vilitch"] = 1
-creation["wh3_dlc20_skill_magic_nurgle_death_miasma_of_pestilence_spirit_leech"] = 1
-creation["wh3_dlc20_skill_magic_searing_doom_spirit_leech"] = 1
-creation["wh3_dlc20_skill_magic_slaanesh_shadows_lash_of_slaanesh_enfeebling_foe"] = 1
-creation["wh3_dlc20_skill_magic_tzeentch_metal_blue_fire_plague_of_rust"] = 1
-creation["wh3_dlc23_ability_lesser_hunger_dummy"] = 1
-creation["wh3_dlc23_skill_all_dummy_agent_actions_chd_bull_centaur_taurruk"] = 1
-creation["wh3_dlc23_skill_all_dummy_agent_actions_chd_daemonsmith_sorcerer"] = 1
-creation["wh3_dlc23_skill_all_dummy_agent_actions_chd_gorduz_backstabber"] = 1
-creation["wh3_dlc23_skill_all_dummy_agent_actions_chd_infernal_castellan"] = 1
-creation["wh3_dlc23_skill_all_dummy_agent_actions_ksl_ulrika"] = 1
-creation["wh3_dlc23_skill_chd_astragoth_background_scaling"] = 1
-creation["wh3_dlc23_skill_chd_drazhoath_background_scaling"] = 1
-creation["wh3_dlc23_skill_chd_magic_astragoth_dummy_burning_wrath_cascading_fire_cloak"] = 1
-creation["wh3_dlc23_skill_chd_magic_hashut_dummy_burning_wrath"] = 1
-creation["wh3_dlc23_skill_chd_magic_hashut_dummy_burning_wrath_dark_subjugation"] = 1
-creation["wh3_dlc23_skill_chd_zhatan_background_scaling"] = 1
-creation["wh3_dlc23_skill_innate_chd_drazhoath"] = 1
-creation["wh3_dlc23_skill_innate_chd_gorduz"] = 1
-creation["wh3_dlc23_skill_innate_chd_zhatan"] = 1
-creation["wh3_dlc23_skill_innate_ksl_ulrika"] = 1
-creation["wh3_dlc23_skill_innate_ksl_ulrika_dwf"] = 1
-creation["wh3_dlc23_skill_innate_ksl_ulrika_vmp"] = 1
-creation["wh3_dlc24_skill_all_dummy_agent_actions_cth_gate_master"] = 1
-creation["wh3_dlc24_skill_all_dummy_agent_actions_cth_saytang"] = 1
-creation["wh3_dlc24_skill_all_dummy_agent_actions_ksl_golden_knight"] = 1
-creation["wh3_dlc24_skill_all_dummy_agent_actions_ksl_hag_witch"] = 1
-creation["wh3_dlc24_skill_all_dummy_agent_actions_tze_aekold_helbrass"] = 1
-creation["wh3_dlc24_skill_all_dummy_agent_actions_tze_cultist"] = 1
-creation["wh3_dlc24_skill_all_dummy_agent_actions_tze_the_blue_scribes"] = 1
-creation["wh3_dlc24_skill_all_dummy_agent_actions_tze_the_changeling_cultist_special"] = 1
-creation["wh3_dlc24_skill_cth_yuan_bo_magic_dummy"] = 1
-creation["wh3_dlc24_skill_innate_chs_sarthorael_the_everwatcher"] = 1
-creation["wh3_dlc24_skill_innate_cth_saytang_0"] = 1
-creation["wh3_dlc24_skill_innate_cth_yuan_bo"] = 1
-creation["wh3_dlc24_skill_innate_ksl_golden_knight"] = 1
-creation["wh3_dlc24_skill_innate_ksl_mother_ostankya"] = 1
-creation["wh3_dlc24_skill_innate_tze_the_changeling"] = 1
-creation["wh3_dlc24_skill_ksl_magic_hag_dummy_cursed_cauldron"] = 1
-creation["wh3_dlc24_skill_ksl_magic_hag_dummy_cursed_cauldron_the_forbidden_fens"] = 1
-creation["wh3_dlc24_skill_tze_aekold_trait"] = 1
-creation["wh3_dlc24_skill_tze_blue_scribes_magic_1"] = 1
-creation["wh3_dlc24_skill_tze_blue_scribes_trait"] = 1
-creation["wh3_dlc24_skill_tze_changeling_magic_dummy"] = 1
-creation["wh3_dlc25_nur_kayzk_rot_beast"] = 1
-creation["wh3_dlc25_skill_all_dummy_agent_actions_chs_sorcerer_mnur"] = 1
-creation["wh3_dlc25_skill_all_dummy_agent_actions_dragon_slayer"] = 1
-creation["wh3_dlc25_skill_all_dummy_agent_actions_emp_master_engineer"] = 1
-creation["wh3_dlc25_skill_all_dummy_agent_actions_emp_theodore_bruckner"] = 1
-creation["wh3_dlc25_skill_all_dummy_agent_actions_garagrim"] = 1
-creation["wh3_dlc25_skill_all_dummy_agent_actions_neu_gotrek"] = 1
-creation["wh3_dlc25_skill_all_dummy_agent_actions_nur_bray_shaman_chieftain"] = 1
-creation["wh3_dlc25_skill_emp_master_engineer_self_master_of_ballistics_innate"] = 1
-creation["wh3_dlc25_skill_innate_chd_kayzk"] = 1
-creation["wh3_dlc25_skill_magic_gold_wizard_searing_doom_hidden"] = 1
-creation["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1
-creation["wh3_dlc25_skill_nur_dummy_immortality_chieftains"] = 1
-creation["wh3_dlc26_main_skill_innate_snagla"] = 1
-creation["wh3_dlc26_skill_all_dummy_agent_actions_grn_night_goblin_big_boss"] = 1
-creation["wh3_dlc26_skill_all_dummy_agent_actions_grn_snagla_grobspit"] = 1
-creation["wh3_dlc26_skill_all_dummy_agent_actions_kho_scyla_anfingrimm"] = 1
-creation["wh3_dlc26_skill_all_dummy_agent_actions_kho_skarr_bloodwrath"] = 1
-creation["wh3_dlc26_skill_all_dummy_agent_actions_ogr_bragg_the_gutsman"] = 1
-creation["wh3_dlc26_skill_all_dummy_agent_actions_ogr_bruiser"] = 1
-creation["wh3_dlc26_skill_all_immorality_lord_hidden"] = 1
-creation["wh3_dlc26_skill_grn_azhag_unique_scrap"] = 1
-creation["wh3_dlc26_skill_grn_azhag_waaagh_units"] = 1
-creation["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1
-creation["wh3_dlc26_skill_grn_gorbad_unique_scrap"] = 1
-creation["wh3_dlc26_skill_grn_gorbad_waaagh_units"] = 1
-creation["wh3_dlc26_skill_grn_grimgor_unique_scrap"] = 1
-creation["wh3_dlc26_skill_grn_grimgor_waaagh_units"] = 1
-creation["wh3_dlc26_skill_grn_grom_unique_scrap"] = 1
-creation["wh3_dlc26_skill_grn_grom_waaagh_units"] = 1
-creation["wh3_dlc26_skill_grn_skarsnik_unique_scrap"] = 1
-creation["wh3_dlc26_skill_grn_skarsnik_waaagh_units"] = 1
-creation["wh3_dlc26_skill_grn_wurrzag_unique_scrap"] = 1
-creation["wh3_dlc26_skill_grn_wurrzag_waaagh_units"] = 1
-creation["wh3_dlc26_skill_innate_grn_gorbad"] = 1
-creation["wh3_dlc26_skill_innate_kho_arbaal"] = 1
-creation["wh3_dlc26_skill_innate_kho_scyla"] = 1
-creation["wh3_dlc26_skill_innate_kho_scyla_norsca"] = 1
-creation["wh3_dlc26_skill_innate_kho_skarr"] = 1
-creation["wh3_dlc26_skill_innate_kho_skulltaker"] = 1
-creation["wh3_dlc26_skill_innate_ogr_golgfag"] = 1
-creation["wh3_dlc26_skill_kho_lord_scaling_movement"] = 1
-creation["wh3_dlc26_skill_ogr_paymaster_hidden_dummy"] = 1
-creation["wh3_dlc26_skill_ogr_tyrant_camp_hidden_dummy"] = 1
-creation["wh3_dlc27_skill_all_dummy_actions_hef_caradryan"] = 1
-creation["wh3_dlc27_skill_all_dummy_actions_hef_mist_mage"] = 1
-creation["wh3_dlc27_skill_all_dummy_agent_actions_nor_beorg_bearstruck"] = 1
-creation["wh3_dlc27_skill_all_dummy_agent_actions_nor_fimir_noble"] = 1
-creation["wh3_dlc27_skill_all_dummy_agent_actions_sla_druchii_anointed"] = 1
-creation["wh3_dlc27_skill_all_dummy_agent_actions_sla_exalted_hero"] = 1
-creation["wh3_dlc27_skill_all_dummy_agent_actions_sla_styrkaar"] = 1
-creation["wh3_dlc27_skill_all_magic_mists_mathlanns_spite_dummy"] = 1
-creation["wh3_dlc27_skill_innate_hef_aislinn"] = 1
-creation["wh3_dlc27_skill_innate_hef_caradryan_servant_of_the_creator_god"] = 1
-creation["wh3_dlc27_skill_innate_hef_dragonship_admiral_1"] = 1
-creation["wh3_dlc27_skill_innate_hef_dragonship_admiral_2"] = 1
-creation["wh3_dlc27_skill_innate_hef_dragonship_admiral_3"] = 1
-creation["wh3_dlc27_skill_innate_hef_dragonship_admiral_4"] = 1
-creation["wh3_dlc27_skill_innate_hef_dragonship_admiral_5"] = 1
-creation["wh3_dlc27_skill_innate_nor_sayl"] = 1
-creation["wh3_dlc27_skill_innate_sla_dechala"] = 1
-creation["wh3_dlc27_skill_innate_sla_styrkaar"] = 1
-creation["wh3_dlc27_skill_innate_sla_the_masque"] = 1
-creation["wh3_dlc27_skill_magic_fire_cascading_fire_cloak_teclis_dummy"] = 1
-creation["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_alarielle"] = 1
-creation["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1
-creation["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_eltharion"] = 1
-creation["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_loremaster"] = 1
-creation["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1
-creation["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mist_mage"] = 1
-creation["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_teclis"] = 1
-creation["wh3_dlc27_skill_nor_beorg_bearstruck_innate"] = 1
-creation["wh3_dlc27_skill_nor_magic_sayl_dummy_enfeebling_foe_wind_blast"] = 1
-creation["wh3_dlc27_skill_sla_dechala_unique_7"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_emp_emil_valgeir"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nag_banshee"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nag_fleet_captain"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nag_gunnery_wight"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nag_lahmian_vampire"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nag_mourngul"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nag_necromancer"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nag_tomb_herald"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_nef_handmaiden"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_skv_skreech_verminking"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_tmb_tomb_herald"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_vmp_dignitary"] = 1
-creation["wh3_dlc29_skill_all_dummy_agent_actions_vmp_lahmian_vampire"] = 1
-creation["wh3_dlc29_skill_chs_dummy_agent_actions_bloab"] = 1
-creation["wh3_dlc29_skill_chs_dummy_agent_actions_gutrot"] = 1
-creation["wh3_dlc29_skill_chs_dummy_agent_actions_morbidex"] = 1
-creation["wh3_dlc29_skill_chs_dummy_agent_actions_orghotts"] = 1
-creation["wh3_dlc29_skill_dummy_agent_actions_vmp_mourngul"] = 1
-creation["wh3_dlc29_skill_emp_dignitary_agent_actions_priest_of_ulric"] = 1
-creation["wh3_dlc29_skill_emp_dignitary_unique_priest_of_ulric_fury_of_ulric"] = 1
-creation["wh3_dlc29_skill_emp_lord_unique_boris_hates_beastmen"] = 1
-creation["wh3_dlc29_skill_innate_chs_bloab_rotspawned"] = 1
-creation["wh3_dlc29_skill_innate_chs_gutrot_spume"] = 1
-creation["wh3_dlc29_skill_innate_chs_morbidex_twiceborn"] = 1
-creation["wh3_dlc29_skill_innate_chs_orghotts_daemonspew"] = 1
-creation["wh3_dlc29_skill_innate_chs_styrkaar"] = 1
-creation["wh3_dlc29_skill_innate_nag_nagash"] = 1
-creation["wh3_dlc29_skill_innate_nor_styrkaar"] = 1
-creation["wh3_dlc29_skill_innate_skv_schemer_assassin_1"] = 1
-creation["wh3_dlc29_skill_innate_skv_schemer_grey_seer_1"] = 1
-creation["wh3_dlc29_skill_innate_skv_schemer_warlock_1"] = 1
-creation["wh3_dlc29_skill_innate_skv_schemer_warlord_1"] = 1
-creation["wh3_dlc29_skill_innate_skv_skreech"] = 1
-creation["wh3_dlc29_skill_innate_skv_thanquol"] = 1
-creation["wh3_dlc29_skill_innate_vmp_dieter"] = 1
-creation["wh3_dlc29_skill_innate_vmp_krell"] = 1
-creation["wh3_dlc29_skill_innate_vmp_neferata"] = 1
-creation["wh3_dlc29_skill_innate_vmp_red_duke"] = 1
-creation["wh3_dlc29_skill_innate_vmp_walach"] = 1
-creation["wh3_dlc29_skill_innate_woc_glottkin"] = 1
-creation["wh3_dlc29_skill_magic_skreech_verminking_dummy"] = 1
-creation["wh3_dlc29_skill_magic_verminlord_corruptor_dummy"] = 1
-creation["wh3_dlc29_skill_magic_verminlord_deceiver_dummy"] = 1
-creation["wh3_dlc29_skill_magic_verminlord_warbringer_dummy"] = 1
-creation["wh3_dlc29_skill_magic_verminlord_warpseer_dummy"] = 1
-creation["wh3_dlc29_skill_nag_dummy_agent_actions_dieter"] = 1
-creation["wh3_dlc29_skill_nag_dummy_agent_actions_dieter_no_steal_tech"] = 1
-creation["wh3_dlc29_skill_nag_dummy_agent_actions_krell"] = 1
-creation["wh3_dlc29_skill_nag_dummy_agent_actions_walach"] = 1
-creation["wh3_dlc29_skill_nag_magic_undeath_dummy_morkharn_breath_of_darkness"] = 1
-creation["wh3_dlc29_skill_skv_hidden_tokens_military_schemer_assassin"] = 1
-creation["wh3_dlc29_skill_skv_hidden_tokens_military_schemer_grey_seer"] = 1
-creation["wh3_dlc29_skill_skv_hidden_tokens_military_schemer_warlock"] = 1
-creation["wh3_dlc29_skill_skv_hidden_tokens_military_schemer_warlord"] = 1
-creation["wh3_dlc29_skill_skv_magic_thanquol_dummy_warp_lightning_bless_with_filth"] = 1
-creation["wh3_dlc29_skill_undeath_magic_lord_dummy"] = 1
-creation["wh3_dlc29_skill_vmp_lord_unique_necromancer_raising_dead_nag"] = 1
-creation["wh3_dlc29_skill_vmp_magic_neferata_dummy_invocation_of_nehek_spirit_leech"] = 1
-creation["wh3_dlc29_skill_vmp_neferata_misc_0"] = 1
-creation["wh3_dlc29_skill_vmp_red_duke_unique_2"] = 1
-creation["wh3_dlc29_skill_vmp_strigoi_bloodline_misc_0"] = 1
-creation["wh3_main_ie_skill_innate_nor_azrik"] = 1
-creation["wh3_main_ie_skill_innate_nor_burplesmirk"] = 1
-creation["wh3_main_ie_skill_innate_nor_kihar"] = 1
-creation["wh3_main_ie_skill_innate_nor_killmaim"] = 1
-creation["wh3_main_lord_abilities_the_dark_master"] = 1
-creation["wh3_main_lord_passive_lord_of_torment"] = 1
-creation["wh3_main_lord_passive_whispers_in_the_darkness"] = 1
-creation["wh3_main_pro_skill_all_dummy_agent_actions_ksl_frost_maiden"] = 1
-creation["wh3_main_pro_skill_all_dummy_agent_actions_ksl_patriarch"] = 1
-creation["wh3_main_pro_skill_ksl_unique_yuri_ursuns_roar_1"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_cth_alchemist"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_cth_astromancer"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_kho_bloodreaper"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_kho_cult_magus"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_kho_cultist"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_ksl_frost_maiden"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_ksl_patriarch"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_nur_cult_magus"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_nur_cultist"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_nur_plague_cultist_ritual"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_nur_plagueridden"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_ogr_butcher"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_ogr_firebelly"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_ogr_hunter"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_pro_kho_cultist"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_pro_tze_cultist"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_sla_alluress"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_sla_cult_magus"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_sla_cultist"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_tze_cult_magus"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_tze_cultist"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_tze_iridescent_horror"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_vmp_isabella"] = 1
-creation["wh3_main_skill_all_dummy_agent_actions_vmp_vlad"] = 1
-creation["wh3_main_skill_cth_lord_magistrate_self_strategist"] = 1
-creation["wh3_main_skill_cth_magic_miao_ying_dummy_earth_blood_storm_of_shadows"] = 1
-creation["wh3_main_skill_cth_magic_yang_dummy_dragons_breath_jade_shield"] = 1
-creation["wh3_main_skill_cth_magic_yin_dummy_cloak_of_jet_storm_of_shadows"] = 1
-creation["wh3_main_skill_cth_magic_zhao_ming_dummy_plague_of_rust_dragons_breath"] = 1
-creation["wh3_main_skill_innate_cth_miao_ying"] = 1
-creation["wh3_main_skill_innate_cth_zhao_ming"] = 1
-creation["wh3_main_skill_innate_dae_belakor"] = 1
-creation["wh3_main_skill_innate_dae_daemon_prince"] = 1
-creation["wh3_main_skill_innate_kho_skarbrand"] = 1
-creation["wh3_main_skill_innate_ksl_boris"] = 1
-creation["wh3_main_skill_innate_ksl_katarin"] = 1
-creation["wh3_main_skill_innate_ksl_kostaltyn"] = 1
-creation["wh3_main_skill_innate_nur_kugath"] = 1
-creation["wh3_main_skill_innate_ogr_greasus"] = 1
-creation["wh3_main_skill_innate_ogr_skrag"] = 1
-creation["wh3_main_skill_innate_sla_nkari"] = 1
-creation["wh3_main_skill_innate_tze_kairos"] = 1
-creation["wh3_main_skill_kho_generic_hates_slaanesh"] = 1
-creation["wh3_main_skill_kho_skarbrand_hidden_rage_embodied"] = 1
-creation["wh3_main_skill_ksl_magic_ice_dummy_ice_maidens_kiss"] = 1
-creation["wh3_main_skill_ksl_magic_ice_dummy_ice_maidens_kiss_ice_sheet"] = 1
-creation["wh3_main_skill_ksl_magic_tempest_dummy_hailstorm"] = 1
-creation["wh3_main_skill_ksl_magic_tempest_dummy_hailstorm_gust_of_true_flight"] = 1
-creation["wh3_main_skill_node_ksl_ataman_technical"] = 1
-creation["wh3_main_skill_node_ksl_ataman_technical_visible"] = 1
-creation["wh3_main_skill_nur_generic_hates_dwarfs"] = 1
-creation["wh3_main_skill_nur_generic_hates_tzeentch"] = 1
-creation["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence"] = 1
-creation["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1
-creation["wh3_main_skill_ogr_magic_great_maw_dummy_bullgorger"] = 1
-creation["wh3_main_skill_ogr_magic_great_maw_dummy_bullgorger_braingobbler"] = 1
-creation["wh3_main_skill_sla_all_combat_speed"] = 1
-creation["wh3_main_skill_sla_generic_hates_khorne"] = 1
-creation["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh"] = 1
-creation["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh_acquiescence"] = 1
-creation["wh3_main_skill_sla_nkari_self_03"] = 1
-creation["wh3_main_skill_tze_generic_hates_nurgle"] = 1
-creation["wh3_main_skill_tze_kairos_magic_core_1"] = 1
-creation["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_of_tzeentch"] = 1
-creation["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_pink_fire_of_tzeentch"] = 1
-creation["wh3_pro11_skill_all_dummy_agent_actions_chs_harald_hammerstorm"] = 1
-creation["wh3_pro12_skill_all_dummy_agent_actions_kho_karanak"] = 1
-creation["wh3_pro12_skill_innate_karanak"] = 1
-creation["wh3_pro12_skill_kho_karanak_unique_01"] = 1
-creation["wh_dlc03_skill_all_magic_wild_dummy_viletide"] = 1
-creation["wh_dlc03_skill_innate_bst_khazrak_the_one_eye"] = 1
-creation["wh_dlc03_skill_innate_bst_malagor"] = 1
-creation["wh_dlc03_skill_innate_bst_morghur_shadowgave"] = 1
-creation["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1
-creation["wh_dlc04_skill_innate_emp_volkmar_the_grim"] = 1
-creation["wh_dlc04_skill_innate_vmp_helman_ghorst"] = 1
-creation["wh_dlc04_skill_innate_vmp_vlad_von_carstein"] = 1
-creation["wh_dlc04_skill_vmp_lord_unique_helman_ghorst_corpse_cart"] = 1
-creation["wh_dlc04_skill_vmp_magic_strigoi_dummy_invocation_of_nehek"] = 1
-creation["wh_dlc05_skill_innate_wef_durthu"] = 1
-creation["wh_dlc05_skill_innate_wef_orion"] = 1
-creation["wh_dlc05_skill_magic_life_wizard_awakening_of_the_wood_dummy"] = 1
-creation["wh_dlc05_skill_magic_shadow_mystifying_miasma"] = 1
-creation["wh_dlc05_skill_magic_shadow_mystifying_miasma_branchwraith_dummy"] = 1
-creation["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1
-creation["wh_dlc05_skill_magic_shadow_smoke_and_mirrors"] = 1
-creation["wh_dlc05_skill_wef_orion_unique_hawks_talon"] = 1
-creation["wh_dlc05_skill_wef_orion_unique_hounds_of_orion"] = 1
-creation["wh_dlc06_skill_innate_dwf_belegar"] = 1
-creation["wh_dlc06_skill_innate_grn_skarsnik"] = 1
-creation["wh_dlc06_skill_innate_grn_wurrzag"] = 1
-creation["wh_dlc07_skill_agent_cap_increase"] = 1
-creation["wh_dlc07_skill_brt_alberic_unique_general_barded_warhorse"] = 1
-creation["wh_dlc07_skill_brt_grail_vow"] = 1
-creation["wh_dlc07_skill_brt_grail_vow_unique_fay"] = 1
-creation["wh_dlc07_skill_brt_innate_fay_enchantress"] = 1
-creation["wh_dlc07_skill_brt_knight_vow"] = 1
-creation["wh_dlc07_skill_brt_lord_dummy_fay_guardians"] = 1
-creation["wh_dlc07_skill_brt_questing_vow"] = 1
-creation["wh_dlc08_skill_ability_dummy_deathblow"] = 1
-creation["wh_dlc08_skill_all_dummy_agent_actions_nor_fimir_balefiend"] = 1
-creation["wh_dlc08_skill_all_dummy_agent_actions_nor_shaman_sorcerer"] = 1
-creation["wh_dlc08_skill_all_dummy_agent_actions_nor_skin_wolf_werekin"] = 1
-creation["wh_dlc08_skill_innate_nor_wulfrik"] = 1
-creation["wh_dlc08_skill_nor_chieftain_enable_rage"] = 1
-creation["wh_dlc08_skill_nor_throgg_self_copious_vomit"] = 1
-creation["wh_dlc08_skill_nor_wulfrik_self_seafang"] = 1
-creation["wh_dlc08_skill_quest_favored_by_the_god"] = 1
-creation["wh_dlc08_skill_vmp_lord_unique_necromancer_leading_dead"] = 1
-creation["wh_dlc08_skill_vmp_lord_unique_necromancer_raising_dead"] = 1
-creation["wh_main_skill_all_all_self_blade_shield"] = 1
-creation["wh_main_skill_all_all_self_deadly_blade"] = 1
-creation["wh_main_skill_all_all_self_deadly_onslaught"] = 1
-creation["wh_main_skill_all_all_self_devastating_charge"] = 1
-creation["wh_main_skill_all_all_self_hard_to_hit"] = 1
-creation["wh_main_skill_all_all_self_indomitable"] = 1
-creation["wh_main_skill_all_all_self_scarred_veteran"] = 1
-creation["wh_main_skill_all_all_self_thick-skinned"] = 1
-creation["wh_main_skill_all_all_self_wound-maker"] = 1
-creation["wh_main_skill_all_magic_all_07_earthing"] = 1
-creation["wh_main_skill_all_magic_all_08_power_drain"] = 1
-creation["wh_main_skill_all_magic_all_11_arcane_conduit"] = 1
-creation["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1
-creation["wh_main_skill_all_magic_fire_dummy_fireball"] = 1
-creation["wh_main_skill_all_magic_heavens_dummy_harmonic_convergence"] = 1
-creation["wh_main_skill_all_magic_light_dummy_shems_burning_gaze"] = 1
-creation["wh_main_skill_all_magic_light_dummy_shems_burning_gaze_phas_protection"] = 1
-creation["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1
-creation["wh_main_skill_brt_champion_unique_paladin_barded_warhorse"] = 1
-creation["wh_main_skill_brt_lord_unique_general_barded_warhorse"] = 1
-creation["wh_main_skill_brt_lord_unique_louen_barded_warhorse"] = 1
-creation["wh_main_skill_emp_dignitary_unique_volkmar_hammer_of_sigmar"] = 1
-creation["wh_main_skill_emp_dignitary_unique_warrior_priest_hammer_of_sigmar"] = 1
-creation["wh_main_skill_grn_magic_big_waaagh_dummy_gaze_of_mork"] = 1
-creation["wh_main_skill_grn_magic_little_waaagh_dummy_sneaky_stabbin"] = 1
-creation["wh_main_skill_innate_brt_alberic"] = 1
-creation["wh_main_skill_innate_brt_louen_leoncouer"] = 1
-creation["wh_main_skill_innate_chs_archaon_the_everchosen"] = 1
-creation["wh_main_skill_innate_chs_kholek_suneater"] = 1
-creation["wh_main_skill_innate_chs_prince_sigvald_the_magnificent"] = 1
-creation["wh_main_skill_innate_dwf_thorgrim_grudgebearer"] = 1
-creation["wh_main_skill_innate_dwf_ungrim_ironfist"] = 1
-creation["wh_main_skill_innate_emp_balthasar_gelt"] = 1
-creation["wh_main_skill_innate_emp_karl_franz"] = 1
-creation["wh_main_skill_innate_grn_azhag_the_slaughterer"] = 1
-creation["wh_main_skill_innate_grn_grimgor_ironhide"] = 1
-creation["wh_main_skill_innate_vmp_heinrich_kemmler"] = 1
-creation["wh_main_skill_innate_vmp_mannfred_von_carstein"] = 1
-creation["wh_main_skill_vmp_all_unique_master_of_the_dead"] = 1
-creation["wh_main_skill_vmp_all_unique_master_of_the_dead_helman"] = 1
-creation["wh_main_skill_vmp_all_unique_master_of_the_dead_lore_of_undeath"] = 1
-creation["wh_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek"] = 1
-creation["wh_pro01_skill_innate_dwf_grombrindal"] = 1
-creation["wh_pro02_skill_innate_vmp_isabella"] = 1
+creation["wh2_dlc09_skv_tretch_craventail"] = {["wh2_dlc09_skill_innate_skv_tretch_craventail"] = 1}
+creation["wh2_dlc09_tmb_arkhan"] = {["wh2_dlc09_skill_innate_tmb_arkhan"] = 1, ["wh2_dlc09_skill_tmb_arkhan_hidden"] = 1, ["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh2_dlc09_tmb_khalida"] = {["wh2_dlc09_skill_innate_tmb_khalida"] = 1, ["wh2_dlc09_skill_tmb_khalida_hidden"] = 1}
+creation["wh2_dlc09_tmb_khatep"] = {["wh2_dlc09_skill_innate_tmb_khatep"] = 1, ["wh2_dlc09_skill_tmb_khatep_hidden"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1}
+creation["wh2_dlc09_tmb_liche_priest_death"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh2_dlc09_tmb_liche_priest_light"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1, ["wh_main_skill_all_magic_light_dummy_shems_burning_gaze"] = 1}
+creation["wh2_dlc09_tmb_liche_priest_nehekhara"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1}
+creation["wh2_dlc09_tmb_liche_priest_shadow"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh2_dlc09_tmb_necrotect"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_necrotect"] = 1}
+creation["wh2_dlc09_tmb_necrotect_ritual"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_necrotect_ritual"] = 1}
+creation["wh2_dlc09_tmb_settra"] = {["wh2_dlc09_skill_innate_tmb_settra"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1, ["wh2_dlc09_skill_tmb_settra_hidden"] = 1}
+creation["wh2_dlc09_tmb_tomb_king"] = {["wh2_dlc09_skill_tmb_hidden_king_title"] = 1}
+creation["wh2_dlc09_tmb_tomb_king_alkhazzar_ii"] = {["wh2_dlc09_skill_innate_tmb_dynasty_alkhazzar_ii"] = 1, ["wh2_dlc09_skill_tmb_dummy_immortality"] = 1}
+creation["wh2_dlc09_tmb_tomb_king_lahmizzash"] = {["wh2_dlc09_skill_innate_tmb_dynasty_lahmizzash"] = 1, ["wh2_dlc09_skill_tmb_dummy_immortality"] = 1}
+creation["wh2_dlc09_tmb_tomb_king_rakhash"] = {["wh2_dlc09_skill_innate_tmb_dynasty_rakhash"] = 1, ["wh2_dlc09_skill_tmb_dummy_immortality"] = 1}
+creation["wh2_dlc09_tmb_tomb_king_setep"] = {["wh2_dlc09_skill_innate_tmb_dynasty_setep"] = 1, ["wh2_dlc09_skill_tmb_dummy_immortality"] = 1}
+creation["wh2_dlc09_tmb_tomb_king_thutep"] = {["wh2_dlc09_skill_innate_tmb_dynasty_thutep"] = 1, ["wh2_dlc09_skill_tmb_dummy_immortality"] = 1}
+creation["wh2_dlc09_tmb_tomb_king_wakhaf"] = {["wh2_dlc09_skill_innate_tmb_dynasty_wakhaf"] = 1, ["wh2_dlc09_skill_tmb_dummy_immortality"] = 1}
+creation["wh2_dlc09_tmb_tomb_prince"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_tomb_prince"] = 1, ["wh2_dlc09_skill_tmb_hidden_prince_title"] = 1}
+creation["wh2_dlc10_def_crone_hellebron"] = {["wh2_dlc10_skill_innate_def_hellebron"] = 1}
+creation["wh2_dlc10_def_sorceress_beasts"] = {["wh2_main_skill_all_dummy_agent_actions_def_sorceress"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh2_dlc10_def_sorceress_death"] = {["wh2_main_skill_all_dummy_agent_actions_def_sorceress"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh2_dlc10_def_supreme_sorceress_beasts"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1}
+creation["wh2_dlc10_def_supreme_sorceress_dark"] = {["wh2_main_skill_magic_dark_chillwind_power_of_darkness_dummy"] = 1}
+creation["wh2_dlc10_def_supreme_sorceress_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh2_dlc10_def_supreme_sorceress_fire"] = {["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1}
+creation["wh2_dlc10_def_supreme_sorceress_shadow"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1}
+creation["wh2_dlc10_hef_alarielle"] = {["wh2_dlc10_skill_hef_magic_alarielle_dummy_earth_blood_phas_protection"] = 1, ["wh2_dlc10_skill_innate_hef_alarielle"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_alarielle"] = 1}
+creation["wh2_dlc10_hef_alith_anar"] = {["wh2_dlc10_skill_hef_alith_anar_hidden"] = 1, ["wh2_dlc10_skill_innate_hef_alith_anar"] = 1}
+creation["wh2_dlc10_hef_handmaiden"] = {["wh2_dlc10_skill_all_dummy_agent_actions_hef_handmaiden"] = 1}
+creation["wh2_dlc10_hef_mage_heavens"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1, ["wh_main_skill_all_magic_heavens_dummy_harmonic_convergence"] = 1}
+creation["wh2_dlc10_hef_mage_shadows"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh2_dlc10_hef_shadow_walker"] = {["wh2_dlc10_skill_all_dummy_agent_actions_hef_shadow_walker"] = 1}
+creation["wh2_dlc11_cst_admiral_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh2_dlc11_cst_admiral_deep"] = {["wh2_dlc11_skill_all_magic_deep_dummy_spiteful_shot_tidecall"] = 1}
+creation["wh2_dlc11_cst_admiral_fem_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh2_dlc11_cst_admiral_fem_deep"] = {["wh2_dlc11_skill_all_magic_deep_dummy_spiteful_shot_tidecall"] = 1}
+creation["wh2_dlc11_cst_admiral_fem_vampires"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1}
+creation["wh2_dlc11_cst_admiral_tech_01"] = {["wh2_dlc11_skill_cst_innate_admiral_tech_01"] = 1, ["wh2_main_skill_all_immortality_lord"] = 1, ["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1}
+creation["wh2_dlc11_cst_admiral_tech_02"] = {["wh2_dlc11_skill_all_magic_deep_dummy_spiteful_shot_tidecall"] = 1, ["wh2_dlc11_skill_cst_innate_admiral_tech_02"] = 1, ["wh2_main_skill_all_immortality_lord"] = 1}
+creation["wh2_dlc11_cst_admiral_tech_03"] = {["wh2_dlc11_skill_cst_innate_admiral_tech_03"] = 1, ["wh2_main_skill_all_immortality_lord"] = 1, ["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh2_dlc11_cst_admiral_tech_04"] = {["wh2_dlc11_skill_all_magic_deep_dummy_spiteful_shot_tidecall"] = 1, ["wh2_dlc11_skill_cst_innate_admiral_tech_04"] = 1, ["wh2_main_skill_all_immortality_lord"] = 1}
+creation["wh2_dlc11_cst_admiral_vampires"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1}
+creation["wh2_dlc11_cst_aranessa"] = {["wh2_dlc11_skill_innate_cst_aranessa"] = 1}
+creation["wh2_dlc11_cst_cylostra"] = {["wh2_dlc11_skill_all_magic_deep_dummy_spiteful_shot_tidecall"] = 1, ["wh2_dlc11_skill_cst_cylostra_unique_0"] = 1, ["wh2_dlc11_skill_innate_cst_cylostra"] = 1}
+creation["wh2_dlc11_cst_fleet_captain_death"] = {["wh2_dlc11_skill_all_dummy_agent_actions_cst_fleet_captain"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_fleet_captain"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh2_dlc11_cst_fleet_captain_deep"] = {["wh2_dlc11_skill_all_dummy_agent_actions_cst_fleet_captain"] = 1, ["wh2_dlc11_skill_all_magic_deep_dummy_spiteful_shot"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_fleet_captain"] = 1}
+creation["wh2_dlc11_cst_fleet_captain_vampires"] = {["wh2_dlc11_skill_all_dummy_agent_actions_cst_fleet_captain"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_fleet_captain"] = 1, ["wh_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek"] = 1}
+creation["wh2_dlc11_cst_ghost_paladin"] = {["wh2_dlc11_skill_all_dummy_agent_actions_cst_damned_paladin"] = 1, ["wh2_dlc11_skill_brt_champion_unique_paladin_damned_barded_warhorse"] = 1, ["wh2_main_skill_all_immortality_hero"] = 1}
+creation["wh2_dlc11_cst_gunnery_wight"] = {["wh2_dlc11_skill_all_dummy_agent_actions_cst_gunnery_wight"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_gunnery_wight"] = 1}
+creation["wh2_dlc11_cst_harkon"] = {["wh2_dlc11_skill_innate_cst_harkon"] = 1}
+creation["wh2_dlc11_cst_mourngul"] = {["wh2_dlc11_skill_all_dummy_agent_actions_cst_mourngul"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_mourngul"] = 1, ["wh3_dlc29_skill_dummy_agent_actions_vmp_mourngul"] = 1}
+creation["wh2_dlc11_cst_noctilus"] = {["wh2_dlc11_skill_innate_cst_noctilus"] = 1, ["wh2_dlc11_skill_magic_dummy_nocitlus"] = 1}
+creation["wh2_dlc11_def_lokhir"] = {["wh2_dlc11_skill_innate_def_lokhir"] = 1}
+creation["wh2_dlc11_vmp_bloodline_blood_dragon"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1}
+creation["wh2_dlc11_vmp_bloodline_lahmian"] = {["wh2_dlc11_skill_vmp_magic_vampires_dummy_invocation_of_nehek_enfeebling_foe"] = 1, ["wh2_main_skill_all_immortality_lord"] = 1}
+creation["wh2_dlc11_vmp_bloodline_necrarch"] = {["wh2_dlc11_skill_vmp_magic_vampires_dummy_invocation_of_nehek_spirit_leech"] = 1, ["wh2_main_skill_all_immortality_lord"] = 1}
+creation["wh2_dlc11_vmp_bloodline_strigoi"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc29_skill_vmp_strigoi_bloodline_misc_0"] = 1, ["wh_dlc04_skill_vmp_magic_strigoi_dummy_invocation_of_nehek"] = 1}
+creation["wh2_dlc11_vmp_bloodline_von_carstein"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1}
+creation["wh2_dlc12_lzd_lord_kroak"] = {["wh2_dlc12_skill_all_dummy_agent_actions_lzd_lord_kroak"] = 1, ["wh2_dlc12_skill_lzd_kroak_supreme_shield_of_the_old_ones"] = 1}
+creation["wh2_dlc12_lzd_red_crested_skink_chief_legendary"] = {["wh2_main_skill_all_immortality_lord"] = 1}
+creation["wh2_dlc12_lzd_tehenhauin"] = {["wh2_dlc12_skill_innate_lzd_tehenhauin"] = 1, ["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1}
+creation["wh2_dlc12_lzd_tiktaqto"] = {["wh2_dlc12_skill_innate_lzd_tiktaqto"] = 1, ["wh2_dlc12_skill_lzd_tiktaqto_unique_drop_sphere_of_tepok"] = 1}
+creation["wh2_dlc12_lzd_tlaqua_skink_chief"] = {["wh2_dlc12_skill_lzd_tlaqua_mount_skink_chief_terradon"] = 1, ["wh2_main_skill_all_dummy_agent_actions_lzd_skink_chief"] = 1}
+creation["wh2_dlc12_lzd_tlaqua_skink_priest_beasts"] = {["wh2_dlc12_skill_lzd_tlaqua_mount_skink_priest_beasts_terradon"] = 1, ["wh2_main_skill_all_dummy_agent_actions_lzd_skink_priest"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh2_dlc12_lzd_tlaqua_skink_priest_heavens"] = {["wh2_dlc12_skill_lzd_tlaqua_mount_skink_priest_heavens_terradon"] = 1, ["wh2_main_skill_all_dummy_agent_actions_lzd_skink_priest"] = 1, ["wh_main_skill_all_magic_heavens_dummy_harmonic_convergence"] = 1}
+creation["wh2_dlc12_skv_ikit_claw"] = {["wh2_dlc12_skill_innate_skv_ikit_claw"] = 1, ["wh2_dlc12_skill_magic_ruin_dummy_ikit"] = 1}
+creation["wh2_dlc12_skv_warlock_master"] = {["wh2_main_skill_all_magic_ruin_dummy_warp_lightning_howling_warpgale"] = 1}
+creation["wh2_dlc13_emp_cha_huntsmarshal"] = {["wh2_dlc13_skill_huntsmarshal_dummy"] = 1}
+creation["wh2_dlc13_emp_cha_markus_wulfhart"] = {["wh2_dlc13_lord_trait_emp_wulfhart"] = 1, ["wh2_dlc13_skill_wulfhart_dummy"] = 1}
+creation["wh2_dlc13_emp_hunter_doctor_hertwig_van_hal"] = {["wh2_dlc13_skill_all_dummy_agent_actions_hunter_hertwig"] = 1, ["wh2_dlc13_skill_innate_emp_hertwig"] = 1}
+creation["wh2_dlc13_emp_hunter_jorek_grimm"] = {["wh2_dlc13_skill_all_dummy_agent_actions_hunter_jorek"] = 1, ["wh2_dlc13_skill_innate_emp_jorek"] = 1}
+creation["wh2_dlc13_emp_hunter_kalara_of_wydrioth"] = {["wh2_dlc13_skill_all_dummy_agent_actions_hunter_kalara"] = 1, ["wh2_dlc13_skill_innate_emp_kalara"] = 1}
+creation["wh2_dlc13_emp_hunter_rodrik_l_anguille"] = {["wh2_dlc13_skill_all_dummy_agent_actions_hunter_rodrik"] = 1, ["wh2_dlc13_skill_innate_emp_rodrik"] = 1}
+creation["wh2_dlc13_lzd_gor_rok"] = {["wh2_dlc13_lord_trait_lzd_gorrok"] = 1, ["wh2_dlc13_skill_gor_rok_dummy"] = 1}
+creation["wh2_dlc13_lzd_nakai"] = {["wh2_dlc13_lord_trait_lzd_nakai"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_beasts"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_beasts_horde"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_death_horde"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_fire"] = {["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_fire_horde"] = {["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_heavens"] = {["wh2_main_skill_all_magic_heavens_dummy_harmonic_convergence_wind_blast"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_heavens_horde"] = {["wh2_main_skill_all_magic_heavens_dummy_harmonic_convergence_wind_blast"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_high"] = {["wh2_main_skill_all_magic_high_dummy_apotheosis_soulquench"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_high_horde"] = {["wh2_main_skill_all_magic_high_dummy_apotheosis_soulquench"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_life"] = {["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_life_horde"] = {["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_metal"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_metal_horde"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_shadows"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1}
+creation["wh2_dlc13_lzd_slann_mage_priest_shadows_horde"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1}
+creation["wh2_dlc14_brt_henri_le_massif"] = {["wh2_dlc14_skill_brt_henri_le_massif_barded_warhorse"] = 1, ["wh2_dlc14_skill_innate_brt_henri_le_massif"] = 1, ["wh2_main_skill_all_dummy_agent_actions_brt_paladin"] = 1}
+creation["wh2_dlc14_brt_repanse"] = {["wh2_dlc14_skill_brt_repanse_barded_warhorse"] = 1, ["wh2_dlc14_skill_innate_brt_repanse"] = 1}
+creation["wh2_dlc14_def_malus_darkblade"] = {["wh2_dlc14_skill_innate_def_malus"] = 1}
+creation["wh2_dlc14_def_master"] = {["wh2_dlc14_skill_all_dummy_agent_actions_def_master"] = 1}
+creation["wh2_dlc14_skv_deathmaster_snikch"] = {["wh2_dlc14_skill_innate_skv_snikch"] = 1}
+creation["wh2_dlc14_skv_eshin_sorcerer"] = {["wh2_dlc14_skill_all_dummy_agent_actions_skv_eshin_sorcerer"] = 1, ["wh2_dlc14_skill_all_magic_stealth_dummy_warp_stars"] = 1}
+creation["wh2_dlc15_grn_goblin_great_shaman_raknik"] = {["wh2_main_skill_grn_magic_little_waaagh_dummy_sneaky_stabbin_vindicative_glare"] = 1, ["wh2_main_skill_innate_grn_raknik"] = 1, ["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1}
+creation["wh2_dlc15_grn_grom_the_paunch"] = {["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1, ["wh3_dlc26_skill_grn_grom_unique_scrap"] = 1, ["wh3_dlc26_skill_grn_grom_waaagh_units"] = 1}
+creation["wh2_dlc15_grn_orc_warboss_oglok"] = {["wh2_main_skill_innate_grn_oglok"] = 1, ["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1}
+creation["wh2_dlc15_grn_river_troll_hag"] = {["wh2_dlc15_skill_all_dummy_agent_actions_grn_river_troll_hag"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh2_dlc15_hef_archmage_beasts"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1}
+creation["wh2_dlc15_hef_archmage_death"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1}
+creation["wh2_dlc15_hef_archmage_fire"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1}
+creation["wh2_dlc15_hef_archmage_heavens"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh2_main_skill_all_magic_heavens_dummy_harmonic_convergence_wind_blast"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1}
+creation["wh2_dlc15_hef_archmage_high"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh2_main_skill_all_magic_high_dummy_apotheosis_soulquench"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1}
+creation["wh2_dlc15_hef_archmage_life"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1}
+creation["wh2_dlc15_hef_archmage_light"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1, ["wh_main_skill_all_magic_light_dummy_shems_burning_gaze_phas_protection"] = 1}
+creation["wh2_dlc15_hef_archmage_metal"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1}
+creation["wh2_dlc15_hef_archmage_shadows"] = {["wh2_dlc15_skill_hef_archmage_innate_conduit"] = 1, ["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_archmage"] = 1}
+creation["wh2_dlc15_hef_eltharion"] = {["wh2_dlc15_skill_innate_hef_eltharion"] = 1, ["wh2_main_skill_all_magic_high_dummy_apotheosis_soulquench"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_eltharion"] = 1}
+creation["wh2_dlc15_hef_imrik"] = {["wh2_dlc15_skill_hef_imrik_mount_dragon_prince_steed"] = 1, ["wh2_dlc15_skill_innate_hef_imrik"] = 1}
+creation["wh2_dlc15_hef_mage_beasts"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh2_dlc15_hef_mage_death"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh2_dlc15_hef_mage_fire"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh2_dlc15_hef_mage_metal"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1, ["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1}
+creation["wh2_dlc16_skv_chieftain"] = {["wh2_dlc16_skill_all_dummy_agent_actions_skv_chieftain"] = 1}
+creation["wh2_dlc16_skv_ghoritch"] = {["wh2_dlc16_skv_ghoritch_innate"] = 1, ["wh2_dlc16_wef_dummy_agent_actions_ghoritch"] = 1}
+creation["wh2_dlc16_skv_packmaster"] = {["wh2_dlc16_skill_all_dummy_agent_actions_skv_packmaster"] = 1}
+creation["wh2_dlc16_skv_throt_the_unclean"] = {["wh2_dlc16_skill_innate_skv_throt"] = 1}
+creation["wh2_dlc16_wef_ariel"] = {["wh2_dlc16_skill_all_dummy_agent_actions_wef_ariel"] = 1, ["wh2_dlc16_skill_magic_ariel_dummy"] = 1, ["wh2_dlc16_wef_ariel_innate"] = 1}
+creation["wh2_dlc16_wef_coeddil"] = {["wh2_dlc16_skill_magic_power_of_darkness_flock_of_doom_dummy"] = 1, ["wh2_dlc16_skill_wef_coeddil_innate"] = 1, ["wh2_dlc16_skill_wef_dummy_agent_actions_wef_coeddil"] = 1}
+creation["wh2_dlc16_wef_drycha"] = {["wh2_dlc16_skill_innate_wef_drycha"] = 1, ["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1}
+creation["wh2_dlc16_wef_malicious_ancient_treeman_beasts"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1}
+creation["wh2_dlc16_wef_malicious_ancient_treeman_life"] = {["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1}
+creation["wh2_dlc16_wef_malicious_ancient_treeman_shadows"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1}
+creation["wh2_dlc16_wef_malicious_branchwraith_beasts"] = {["wh2_main_skill_all_dummy_agent_actions_wef_branchwraith"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh2_dlc16_wef_malicious_branchwraith_life"] = {["wh2_main_skill_all_dummy_agent_actions_wef_branchwraith"] = 1, ["wh_dlc05_skill_magic_life_wizard_awakening_of_the_wood_dummy"] = 1}
+creation["wh2_dlc16_wef_malicious_branchwraith_shadows"] = {["wh2_main_skill_all_dummy_agent_actions_wef_branchwraith"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh2_dlc16_wef_sisters_of_twilight"] = {["wh2_dlc16_skill_innate_wef_sisters_of_twilight"] = 1}
+creation["wh2_dlc16_wef_spellweaver_beasts"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1}
+creation["wh2_dlc16_wef_spellweaver_dark"] = {["wh2_main_skill_magic_dark_chillwind_power_of_darkness_dummy"] = 1}
+creation["wh2_dlc16_wef_spellweaver_high"] = {["wh2_main_skill_all_magic_high_dummy_apotheosis_soulquench"] = 1}
+creation["wh2_dlc16_wef_spellweaver_life"] = {["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1}
+creation["wh2_dlc16_wef_spellweaver_shadows"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1}
+creation["wh2_dlc17_bst_wargor"] = {["wh2_dlc17_skill_all_dummy_agent_actions_bst_wargor"] = 1}
+creation["wh2_dlc17_dwf_thane_ghost_artifact"] = {["wh2_dlc17_skill_dwf_unique_ghost_thane_innate"] = 1, ["wh2_main_skill_all_dummy_agent_actions_dwf_thane"] = 1, ["wh2_main_skill_all_immortality_hero"] = 1}
+creation["wh2_dlc17_dwf_thorek"] = {["wh2_dlc17_skill_dwf_runelord_starting_runes_hidden"] = 1, ["wh2_dlc17_skill_innate_dwf_thorek_ironbrow"] = 1}
+creation["wh2_dlc17_lzd_oxyotl"] = {["wh2_dlc17_lord_trait_lzd_oxyotl"] = 1}
+creation["wh2_dlc17_lzd_skink_oracle_troglodon"] = {["wh2_dlc17_skill_all_dummy_agent_actions_lzd_skink_oracle"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh2_dlc17_vmp_kevon_lloydstein"] = {["wh2_main_skill_all_dummy_agent_actions_vmp_wight_king"] = 1}
+creation["wh2_main_def_black_ark"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh2_main_skill_def_black_ark_bonus"] = 1, ["wh2_main_skill_def_black_ark_cannot_steal"] = 1}
+creation["wh2_main_def_black_ark_blessed_dread"] = {["wh2_main_skill_def_black_ark_bonus"] = 1, ["wh2_main_skill_def_black_ark_cannot_steal"] = 1, ["wh2_twa03_skill_def_innate_blessed_dread"] = 1}
+creation["wh2_main_def_death_hag"] = {["wh2_main_skill_all_dummy_agent_actions_def_death_hag"] = 1, ["wh2_main_skill_all_dummy_agent_actions_def_death_hag_sla"] = 1}
+creation["wh2_main_def_khainite_assassin"] = {["wh2_main_skill_all_dummy_agent_actions_def_khainite_assassin"] = 1}
+creation["wh2_main_def_malekith"] = {["wh2_main_skill_innate_def_malekith"] = 1, ["wh2_main_skill_magic_dark_chillwind_power_of_darkness_dummy"] = 1}
+creation["wh2_main_def_morathi"] = {["wh2_main_skill_innate_def_morathi"] = 1, ["wh2_main_skill_magic_shadow_mystifying_miasma_power_of_darkness_dummy"] = 1}
+creation["wh2_main_def_sorceress_dark"] = {["wh2_main_skill_all_dummy_agent_actions_def_sorceress"] = 1, ["wh2_main_skill_magic_dark_chillwind_dummy"] = 1}
+creation["wh2_main_def_sorceress_fire"] = {["wh2_main_skill_all_dummy_agent_actions_def_sorceress"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh2_main_def_sorceress_shadow"] = {["wh2_main_skill_all_dummy_agent_actions_def_sorceress"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh2_main_hef_loremaster_of_hoeth"] = {["wh2_main_skill_all_dummy_agent_actions_hef_loremaster_of_hoeth"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_loremaster"] = 1, ["wh_main_skill_all_magic_light_dummy_shems_burning_gaze"] = 1}
+creation["wh2_main_hef_mage_high"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh2_main_skill_all_magic_high_dummy_apotheosis"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1}
+creation["wh2_main_hef_mage_life"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1, ["wh_dlc05_skill_magic_life_wizard_awakening_of_the_wood_dummy"] = 1}
+creation["wh2_main_hef_mage_light"] = {["wh2_main_skill_all_dummy_agent_actions_hef_mage"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mage"] = 1, ["wh_main_skill_all_magic_light_dummy_shems_burning_gaze"] = 1}
+creation["wh2_main_hef_noble"] = {["wh2_main_skill_all_dummy_agent_actions_hef_noble"] = 1}
+creation["wh2_main_hef_prince_alastar"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh2_main_skill_innate_hef_alastar_the_white_lion"] = 1}
+creation["wh2_main_hef_teclis"] = {["wh2_main_skill_innate_hef_teclis_preeminent_mage"] = 1, ["wh2_main_skill_magic_dark_flock_of_doom_teclis_dummy"] = 1, ["wh3_dlc27_skill_magic_fire_cascading_fire_cloak_teclis_dummy"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_teclis"] = 1}
+creation["wh2_main_hef_tyrion"] = {["wh2_main_skill_innate_hef_tyrion_great_warrior"] = 1}
+creation["wh2_main_lzd_kroq_gar"] = {["wh2_main_skill_innate_lzd_kroq_gar"] = 1}
+creation["wh2_main_lzd_lord_mazdamundi"] = {["wh2_main_skill_all_magic_high_dummy_apotheosis_soulquench"] = 1, ["wh2_main_skill_innate_lzd_mazdamundi_venerated"] = 1}
+creation["wh2_main_lzd_saurus_scar_veteran"] = {["wh2_main_skill_all_dummy_agent_actions_lzd_saurus_scar_veteran"] = 1}
+creation["wh2_main_lzd_skink_chief"] = {["wh2_main_skill_all_dummy_agent_actions_lzd_skink_chief"] = 1}
+creation["wh2_main_lzd_skink_priest_beasts"] = {["wh2_main_skill_all_dummy_agent_actions_lzd_skink_priest"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh2_main_lzd_skink_priest_heavens"] = {["wh2_main_skill_all_dummy_agent_actions_lzd_skink_priest"] = 1, ["wh_main_skill_all_magic_heavens_dummy_harmonic_convergence"] = 1}
+creation["wh2_main_lzd_slann_mage_priest"] = {["wh_main_skill_all_magic_light_dummy_shems_burning_gaze_phas_protection"] = 1}
+creation["wh2_main_lzd_slann_mage_priest_horde"] = {["wh_main_skill_all_magic_light_dummy_shems_burning_gaze_phas_protection"] = 1}
+creation["wh2_main_skv_assassin"] = {["wh2_main_skill_all_dummy_agent_actions_skv_assassin"] = 1}
+creation["wh2_main_skv_grey_seer_plague"] = {["wh2_main_skill_all_magic_plague_dummy_pestilent_breath_bless_with_filth"] = 1}
+creation["wh2_main_skv_grey_seer_ruin"] = {["wh2_main_skill_all_magic_ruin_dummy_warp_lightning_howling_warpgale"] = 1}
+creation["wh2_main_skv_lord_skrolk"] = {["wh2_main_skill_all_magic_plague_dummy_pestilent_breath_bless_with_filth"] = 1, ["wh2_main_skill_innate_skv_skrolk_plaguelord"] = 1}
+creation["wh2_main_skv_plague_priest"] = {["wh2_main_skill_all_dummy_agent_actions_skv_plague_priest"] = 1, ["wh2_main_skill_all_magic_plague_dummy_pestilent_breath"] = 1}
+creation["wh2_main_skv_plague_priest_ritual"] = {["wh2_main_skill_all_dummy_agent_actions_skv_plague_priest_ritual"] = 1}
+creation["wh2_main_skv_queek_headtaker"] = {["wh2_main_skill_innate_skv_queek"] = 1}
+creation["wh2_main_skv_warlock_engineer"] = {["wh2_main_skill_all_dummy_agent_actions_skv_warlock_engineer"] = 1, ["wh2_main_skill_all_magic_ruin_01_warp_lightning_warlock"] = 1}
+creation["wh2_main_skv_warlock_engineer_ritual"] = {["wh2_main_skill_all_dummy_agent_actions_skv_warlock_engineer_ritual"] = 1}
+creation["wh2_pro07_emp_amethyst_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh2_pro08_neu_felix"] = {["wh2_pro08_skill_all_dummy_agent_actions_neu_felix"] = 1}
+creation["wh2_pro08_neu_gotrek"] = {["wh3_dlc25_skill_all_dummy_agent_actions_neu_gotrek"] = 1, ["wh_dlc08_skill_ability_dummy_deathblow"] = 1}
+creation["wh2_pro09_grn_black_orc_big_boss"] = {["wh2_pro09_skill_all_dummy_agent_actions_grn_black_orc_big_boss"] = 1, ["wh_main_skill_all_all_self_deadly_onslaught"] = 1}
+creation["wh2_twa02_wef_glade_captain"] = {["wh2_twa02_skill_all_dummy_agent_actions_wef_glade_captain"] = 1}
+creation["wh2_twa04_bst_great_bray_shaman_beasts"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1}
+creation["wh2_twa04_bst_great_bray_shaman_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh2_twa04_bst_great_bray_shaman_shadows"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1}
+creation["wh2_twa04_bst_great_bray_shaman_wild"] = {["wh2_main_skill_all_magic_wild_dummy_viletide_bray_scream"] = 1}
+creation["wh3_cp1_cth_bhashiva"] = {["wh3_cp1_skill_innate_cth_bhashiva"] = 1}
+creation["wh3_cp1_cth_cha_taoyan"] = {["wh3_cp1_skill_all_dummy_agent_actions_cth_taoyan"] = 1, ["wh3_cp1_skill_innate_cth_taoyan"] = 1}
+creation["wh3_cp1_cth_clawspeaker_beasts"] = {["wh3_cp1_skill_all_dummy_agent_actions_cth_clawspeaker"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh3_cp1_cth_clawspeaker_life"] = {["wh3_cp1_skill_all_dummy_agent_actions_cth_clawspeaker"] = 1, ["wh_dlc05_skill_magic_life_wizard_awakening_of_the_wood_dummy"] = 1}
+creation["wh3_cp1_cth_clawspeaker_shadows"] = {["wh3_cp1_skill_all_dummy_agent_actions_cth_clawspeaker"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh3_dlc20_chs_daemon_prince_khorne"] = {["wh3_dlc20_skill_authority_kho_lord"] = 3}
+creation["wh3_dlc20_chs_daemon_prince_nurgle"] = {["wh3_dlc20_skill_authority_nur_lord"] = 3, ["wh3_dlc20_skill_magic_nurgle_death_miasma_of_pestilence_spirit_leech"] = 1}
+creation["wh3_dlc20_chs_daemon_prince_slaanesh"] = {["wh3_dlc20_skill_authority_sla_lord"] = 3, ["wh3_dlc20_skill_magic_slaanesh_shadows_lash_of_slaanesh_enfeebling_foe"] = 1}
+creation["wh3_dlc20_chs_daemon_prince_tzeentch"] = {["wh3_dlc20_skill_authority_tze_lord"] = 3, ["wh3_dlc20_skill_magic_tzeentch_metal_blue_fire_plague_of_rust"] = 1}
+creation["wh3_dlc20_chs_daemon_prince_undivided"] = {["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1, ["wh3_dlc20_skill_authority_und_lord"] = 3}
+creation["wh3_dlc20_chs_exalted_hero_mkho"] = {["wh2_main_skill_all_dummy_agent_actions_chs_exalted_hero"] = 1, ["wh3_dlc20_skill_authority_kho_hero"] = 1}
+creation["wh3_dlc20_chs_exalted_hero_mnur"] = {["wh2_main_skill_all_dummy_agent_actions_chs_exalted_hero"] = 1, ["wh3_dlc20_skill_authority_nur_hero"] = 1}
+creation["wh3_dlc20_chs_lord_mkho"] = {["wh3_dlc20_skill_authority_kho_lord"] = 1, ["wh3_dlc26_skill_kho_lord_scaling_movement"] = 1}
+creation["wh3_dlc20_chs_lord_msla"] = {["wh3_dlc20_skill_authority_sla_lord"] = 1}
+creation["wh3_dlc20_chs_sorcerer_lord_death_mnur"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1, ["wh3_dlc20_skill_authority_nur_lord"] = 1}
+creation["wh3_dlc20_chs_sorcerer_lord_metal_mtze"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh3_dlc20_skill_authority_tze_lord"] = 1}
+creation["wh3_dlc20_chs_sorcerer_lord_nurgle_mnur"] = {["wh3_dlc20_skill_authority_nur_lord"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_dlc20_chs_sorcerer_lord_tzeentch_mtze"] = {["wh3_dlc20_skill_authority_tze_lord"] = 1, ["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_pink_fire_of_tzeentch"] = 1}
+creation["wh3_dlc20_chs_sorcerer_metal_mtze"] = {["wh3_dlc20_skill_all_dummy_agent_actions_chs_sorcerer_mtze"] = 1, ["wh3_dlc20_skill_authority_tze_hero"] = 1, ["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1}
+creation["wh3_dlc20_chs_sorcerer_shadows_msla"] = {["wh3_dlc20_skill_all_dummy_agent_actions_chs_sorcerer_msla"] = 1, ["wh3_dlc20_skill_authority_sla_hero"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh3_dlc20_chs_sorcerer_slaanesh_msla"] = {["wh3_dlc20_skill_all_dummy_agent_actions_chs_sorcerer_msla"] = 1, ["wh3_dlc20_skill_authority_sla_hero"] = 1, ["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh"] = 1}
+creation["wh3_dlc20_chs_sorcerer_tzeentch_mtze"] = {["wh3_dlc20_skill_all_dummy_agent_actions_chs_sorcerer_mtze"] = 1, ["wh3_dlc20_skill_authority_tze_hero"] = 1, ["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_of_tzeentch"] = 1}
+creation["wh3_dlc20_kho_valkia"] = {["wh3_dlc20_skill_authority_kho_lord"] = 2, ["wh3_dlc20_skill_innate_chs_valkia"] = 1}
+creation["wh3_dlc20_nur_festus"] = {["wh3_dlc20_skill_authority_nur_lord"] = 2, ["wh3_dlc20_skill_innate_chs_festus"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_dlc20_sla_azazel"] = {["wh3_dlc20_skill_authority_sla_lord"] = 2, ["wh3_dlc20_skill_innate_chs_azazel"] = 1, ["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh_acquiescence"] = 1}
+creation["wh3_dlc20_tze_vilitch"] = {["wh3_dlc20_skill_authority_tze_lord"] = 2, ["wh3_dlc20_skill_innate_chs_vilitch"] = 1, ["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_pink_fire_of_tzeentch"] = 1}
+creation["wh3_dlc23_chd_astragoth"] = {["wh3_dlc23_skill_chd_astragoth_background_scaling"] = 1, ["wh3_dlc23_skill_chd_magic_astragoth_dummy_burning_wrath_cascading_fire_cloak"] = 1}
+creation["wh3_dlc23_chd_bull_centaur_taurruk"] = {["wh3_dlc23_skill_all_dummy_agent_actions_chd_bull_centaur_taurruk"] = 1}
+creation["wh3_dlc23_chd_daemonsmith_sorcerer_death"] = {["wh3_dlc23_skill_all_dummy_agent_actions_chd_daemonsmith_sorcerer"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh3_dlc23_chd_daemonsmith_sorcerer_fire"] = {["wh3_dlc23_skill_all_dummy_agent_actions_chd_daemonsmith_sorcerer"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh3_dlc23_chd_daemonsmith_sorcerer_hashut"] = {["wh3_dlc23_skill_all_dummy_agent_actions_chd_daemonsmith_sorcerer"] = 1, ["wh3_dlc23_skill_chd_magic_hashut_dummy_burning_wrath"] = 1}
+creation["wh3_dlc23_chd_daemonsmith_sorcerer_metal"] = {["wh3_dlc23_skill_all_dummy_agent_actions_chd_daemonsmith_sorcerer"] = 1, ["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1}
+creation["wh3_dlc23_chd_drazhoath"] = {["wh3_dlc23_skill_chd_drazhoath_background_scaling"] = 1, ["wh3_dlc23_skill_chd_magic_hashut_dummy_burning_wrath_dark_subjugation"] = 1, ["wh3_dlc23_skill_innate_chd_drazhoath"] = 1}
+creation["wh3_dlc23_chd_gorduz_backstabber"] = {["wh3_dlc23_skill_all_dummy_agent_actions_chd_gorduz_backstabber"] = 1, ["wh3_dlc23_skill_innate_chd_gorduz"] = 1}
+creation["wh3_dlc23_chd_infernal_castellan"] = {["wh3_dlc23_skill_all_dummy_agent_actions_chd_infernal_castellan"] = 1}
+creation["wh3_dlc23_chd_sorcerer_prophet_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh3_dlc23_chd_sorcerer_prophet_fire"] = {["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1}
+creation["wh3_dlc23_chd_sorcerer_prophet_hashut"] = {["wh3_dlc23_skill_chd_magic_hashut_dummy_burning_wrath_dark_subjugation"] = 1}
+creation["wh3_dlc23_chd_sorcerer_prophet_metal"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1}
+creation["wh3_dlc23_chd_zhatan"] = {["wh3_dlc23_skill_chd_zhatan_background_scaling"] = 1, ["wh3_dlc23_skill_innate_chd_zhatan"] = 1}
+creation["wh3_dlc23_neu_ulrika"] = {["wh3_dlc23_ability_lesser_hunger_dummy"] = 1, ["wh3_dlc23_skill_all_dummy_agent_actions_ksl_ulrika"] = 1, ["wh3_dlc23_skill_innate_ksl_ulrika"] = 1, ["wh3_dlc23_skill_innate_ksl_ulrika_dwf"] = 1, ["wh3_dlc23_skill_innate_ksl_ulrika_vmp"] = 1}
+creation["wh3_dlc24_chs_exalted_hero_mtze"] = {["wh2_main_skill_all_dummy_agent_actions_chs_exalted_hero"] = 1, ["wh3_dlc20_skill_authority_tze_hero"] = 1}
+creation["wh3_dlc24_chs_lord_mtze"] = {["wh3_dlc20_skill_authority_tze_lord"] = 1}
+creation["wh3_dlc24_cth_gate_master"] = {["wh3_dlc24_skill_all_dummy_agent_actions_cth_gate_master"] = 1}
+creation["wh3_dlc24_cth_saytang_the_watcher"] = {["wh3_dlc24_skill_all_dummy_agent_actions_cth_saytang"] = 1, ["wh3_dlc24_skill_innate_cth_saytang_0"] = 1}
+creation["wh3_dlc24_cth_yuan_bo"] = {["wh3_dlc24_skill_cth_yuan_bo_magic_dummy"] = 1, ["wh3_dlc24_skill_innate_cth_yuan_bo"] = 1}
+creation["wh3_dlc24_ksl_hag_witch_beasts"] = {["wh3_dlc24_skill_all_dummy_agent_actions_ksl_hag_witch"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh3_dlc24_ksl_hag_witch_death"] = {["wh3_dlc24_skill_all_dummy_agent_actions_ksl_hag_witch"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh3_dlc24_ksl_hag_witch_hag"] = {["wh3_dlc24_skill_all_dummy_agent_actions_ksl_hag_witch"] = 1, ["wh3_dlc24_skill_ksl_magic_hag_dummy_cursed_cauldron"] = 1}
+creation["wh3_dlc24_ksl_hag_witch_shadows"] = {["wh3_dlc24_skill_all_dummy_agent_actions_ksl_hag_witch"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh3_dlc24_ksl_mother_ostankya"] = {["wh3_dlc24_skill_innate_ksl_mother_ostankya"] = 1, ["wh3_dlc24_skill_ksl_magic_hag_dummy_cursed_cauldron_the_forbidden_fens"] = 1}
+creation["wh3_dlc24_ksl_the_golden_knight"] = {["wh3_dlc24_skill_all_dummy_agent_actions_ksl_golden_knight"] = 1, ["wh3_dlc24_skill_innate_ksl_golden_knight"] = 1}
+creation["wh3_dlc24_tze_aekold_helbrass"] = {["wh3_dlc24_skill_all_dummy_agent_actions_tze_aekold_helbrass"] = 1, ["wh3_dlc24_skill_tze_aekold_trait"] = 1}
+creation["wh3_dlc24_tze_blue_scribes"] = {["wh3_dlc24_skill_all_dummy_agent_actions_tze_the_blue_scribes"] = 1, ["wh3_dlc24_skill_tze_blue_scribes_magic_1"] = 1, ["wh3_dlc24_skill_tze_blue_scribes_trait"] = 1}
+creation["wh3_dlc24_tze_exalted_lord_of_change_metal_locked_army"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1}
+creation["wh3_dlc24_tze_exalted_lord_of_change_tzeentch_locked_army"] = {["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_pink_fire_of_tzeentch"] = 1}
+creation["wh3_dlc24_tze_the_changeling"] = {["wh3_dlc20_skill_authority_tze_lord"] = 3, ["wh3_dlc24_skill_innate_tze_the_changeling"] = 1, ["wh3_dlc24_skill_tze_changeling_magic_dummy"] = 1}
+creation["wh3_dlc24_tze_the_changeling_cultist_special"] = {["wh3_dlc24_skill_all_dummy_agent_actions_tze_the_changeling_cultist_special"] = 1}
+creation["wh3_dlc25_chs_lord_mnur"] = {["wh3_dlc20_skill_authority_nur_lord"] = 1}
+creation["wh3_dlc25_chs_sorcerer_death_mnur"] = {["wh3_dlc20_skill_authority_nur_hero"] = 1, ["wh3_dlc25_skill_all_dummy_agent_actions_chs_sorcerer_mnur"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh3_dlc25_chs_sorcerer_nurgle_mnur"] = {["wh3_dlc20_skill_authority_nur_hero"] = 1, ["wh3_dlc25_skill_all_dummy_agent_actions_chs_sorcerer_mnur"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence"] = 1}
+creation["wh3_dlc25_dwf_daemon_slayer"] = {["wh_dlc08_skill_ability_dummy_deathblow"] = 1}
+creation["wh3_dlc25_dwf_dragon_slayer"] = {["wh3_dlc25_skill_all_dummy_agent_actions_dragon_slayer"] = 1, ["wh_dlc08_skill_ability_dummy_deathblow"] = 1}
+creation["wh3_dlc25_dwf_garagrim_ironfist"] = {["wh3_dlc25_skill_all_dummy_agent_actions_garagrim"] = 1, ["wh_dlc08_skill_ability_dummy_deathblow"] = 1}
+creation["wh3_dlc25_dwf_malakai_makaisson"] = {["wh2_dlc25_skill_innate_dwf_malakai"] = 1, ["wh_dlc08_skill_ability_dummy_deathblow"] = 1}
+creation["wh3_dlc25_emp_elspeth_von_draken"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh3_dlc25_emp_engineer"] = {["wh3_dlc25_skill_all_dummy_agent_actions_emp_master_engineer"] = 1}
+creation["wh3_dlc25_emp_gold_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh3_dlc25_skill_magic_gold_wizard_searing_doom_hidden"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1}
+creation["wh3_dlc25_emp_master_engineer"] = {["wh3_dlc25_skill_emp_master_engineer_self_master_of_ballistics_innate"] = 1}
+creation["wh3_dlc25_emp_theodore_bruckner"] = {["wh3_dlc25_skill_all_dummy_agent_actions_emp_theodore_bruckner"] = 1}
+creation["wh3_dlc25_neu_gotrek_hero"] = {["wh3_dlc25_skill_all_dummy_agent_actions_neu_gotrek"] = 1, ["wh_dlc08_skill_ability_dummy_deathblow"] = 1}
+creation["wh3_dlc25_nur_bray_shaman_wild_chieftain"] = {["wh3_dlc25_skill_all_dummy_agent_actions_nur_bray_shaman_chieftain"] = 1, ["wh3_dlc25_skill_nur_dummy_immortality_chieftains"] = 1, ["wh_dlc03_skill_all_magic_wild_dummy_viletide"] = 1}
+creation["wh3_dlc25_nur_castellan_chieftain"] = {["wh3_dlc23_skill_all_dummy_agent_actions_chd_infernal_castellan"] = 1, ["wh3_dlc25_skill_nur_dummy_immortality_chieftains"] = 1}
+creation["wh3_dlc25_nur_epidemius"] = {["wh3_dlc20_skill_authority_nur_lord"] = 3, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1}
+creation["wh3_dlc25_nur_exalted_hero_chieftain"] = {["wh2_main_skill_all_dummy_agent_actions_chs_exalted_hero"] = 1, ["wh3_dlc25_skill_nur_dummy_immortality_chieftains"] = 1}
+creation["wh3_dlc25_nur_fimir_balefiend_shadow_chieftain"] = {["wh3_dlc25_skill_nur_dummy_immortality_chieftains"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1, ["wh_dlc08_skill_all_dummy_agent_actions_nor_fimir_balefiend"] = 1}
+creation["wh3_dlc25_nur_kayzk_the_befouled"] = {["wh2_main_skill_all_dummy_agent_actions_chs_exalted_hero"] = 1, ["wh3_dlc25_nur_kayzk_rot_beast"] = 1, ["wh3_dlc25_skill_innate_chd_kayzk"] = 1, ["wh3_dlc25_skill_nur_dummy_immortality_chieftains"] = 1}
+creation["wh3_dlc25_nur_skin_wolf_werekin_chieftain"] = {["wh3_dlc25_skill_nur_dummy_immortality_chieftains"] = 1, ["wh_dlc08_skill_all_dummy_agent_actions_nor_skin_wolf_werekin"] = 1}
+creation["wh3_dlc25_nur_tamurkhan"] = {["wh2_dlc25_skill_innate_nur_tamurkhan"] = 1, ["wh3_dlc20_skill_authority_nur_lord"] = 3, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1}
+creation["wh3_dlc26_grn_gorbad_ironclaw"] = {["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1, ["wh3_dlc26_skill_grn_gorbad_unique_scrap"] = 1, ["wh3_dlc26_skill_grn_gorbad_waaagh_units"] = 1, ["wh3_dlc26_skill_innate_grn_gorbad"] = 1}
+creation["wh3_dlc26_grn_night_goblin_big_boss"] = {["wh3_dlc26_skill_all_dummy_agent_actions_grn_night_goblin_big_boss"] = 1}
+creation["wh3_dlc26_grn_savage_orc_great_shaman"] = {["wh2_main_skill_grn_magic_big_waaagh_dummy_gaze_of_mork_brain_busta"] = 1, ["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1}
+creation["wh3_dlc26_grn_snagla_grobpsit"] = {["wh3_dlc26_main_skill_innate_snagla"] = 1, ["wh3_dlc26_skill_all_dummy_agent_actions_grn_snagla_grobspit"] = 1}
+creation["wh3_dlc26_kho_arbaal_the_undefeated"] = {["wh3_dlc20_skill_authority_kho_lord"] = 3, ["wh3_dlc26_skill_innate_kho_arbaal"] = 1, ["wh3_dlc26_skill_kho_lord_scaling_movement"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_dlc26_kho_bloodspeaker"] = {["wh3_dlc20_skill_authority_kho_lord"] = 1, ["wh3_dlc26_skill_kho_lord_scaling_movement"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_dlc26_kho_scyla_anfingrimm"] = {["wh3_dlc26_skill_all_dummy_agent_actions_kho_scyla_anfingrimm"] = 1, ["wh3_dlc26_skill_innate_kho_scyla"] = 1, ["wh3_dlc26_skill_innate_kho_scyla_norsca"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_dlc26_kho_skarr_bloodwrath"] = {["wh3_dlc26_skill_all_dummy_agent_actions_kho_skarr_bloodwrath"] = 1, ["wh3_dlc26_skill_innate_kho_skarr"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_dlc26_kho_skulltaker"] = {["wh3_dlc20_skill_authority_kho_lord"] = 3, ["wh3_dlc26_skill_innate_kho_skulltaker"] = 1, ["wh3_dlc26_skill_kho_lord_scaling_movement"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_dlc26_ogr_bragg_the_gutsman"] = {["wh3_dlc26_skill_all_dummy_agent_actions_ogr_bragg_the_gutsman"] = 1}
+creation["wh3_dlc26_ogr_bruiser"] = {["wh3_dlc26_skill_all_dummy_agent_actions_ogr_bruiser"] = 1}
+creation["wh3_dlc26_ogr_cha_butcher_death"] = {["wh3_main_skill_all_dummy_agent_actions_ogr_butcher"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh3_dlc26_ogr_cha_butcher_heavens"] = {["wh3_main_skill_all_dummy_agent_actions_ogr_butcher"] = 1, ["wh_main_skill_all_magic_heavens_dummy_harmonic_convergence"] = 1}
+creation["wh3_dlc26_ogr_cha_slaughtermaster_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh3_dlc26_ogr_cha_slaughtermaster_heavens"] = {["wh2_main_skill_all_magic_heavens_dummy_harmonic_convergence_wind_blast"] = 1}
+creation["wh3_dlc26_ogr_golgfag_maneater"] = {["wh3_dlc26_skill_innate_ogr_golgfag"] = 1}
+creation["wh3_dlc26_ogr_paymaster"] = {["wh3_dlc26_skill_ogr_paymaster_hidden_dummy"] = 1}
+creation["wh3_dlc27_chs_exalted_hero_msla"] = {["wh3_dlc20_skill_authority_sla_hero"] = 1, ["wh3_dlc27_skill_all_dummy_agent_actions_sla_exalted_hero"] = 1}
+creation["wh3_dlc27_chs_sorcerer_lord_shadows_msla"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1, ["wh3_dlc20_skill_authority_sla_lord"] = 1}
+creation["wh3_dlc27_chs_sorcerer_lord_slaanesh_msla"] = {["wh3_dlc20_skill_authority_sla_lord"] = 1, ["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh_acquiescence"] = 1}
+creation["wh3_dlc27_hef_aislinn"] = {["wh3_dlc27_skill_innate_hef_aislinn"] = 1}
+creation["wh3_dlc27_hef_caradryan"] = {["wh3_dlc27_skill_all_dummy_actions_hef_caradryan"] = 1, ["wh3_dlc27_skill_innate_hef_caradryan_servant_of_the_creator_god"] = 1}
+creation["wh3_dlc27_hef_dragonship_captain_01"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc27_skill_innate_hef_dragonship_admiral_1"] = 1}
+creation["wh3_dlc27_hef_dragonship_captain_02"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc27_skill_innate_hef_dragonship_admiral_2"] = 1}
+creation["wh3_dlc27_hef_dragonship_captain_03"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc27_skill_innate_hef_dragonship_admiral_3"] = 1}
+creation["wh3_dlc27_hef_dragonship_captain_04"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc27_skill_innate_hef_dragonship_admiral_4"] = 1}
+creation["wh3_dlc27_hef_dragonship_captain_05"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc27_skill_innate_hef_dragonship_admiral_5"] = 1}
+creation["wh3_dlc27_hef_mist_mage"] = {["wh3_dlc27_skill_all_dummy_actions_hef_mist_mage"] = 1, ["wh3_dlc27_skill_all_magic_mists_mathlanns_spite_dummy"] = 1, ["wh3_dlc27_skill_node_hef_unique_scrolls_of_power_mist_mage"] = 1}
+creation["wh3_dlc27_nor_beorg_bearstruck"] = {["wh3_dlc27_skill_all_dummy_agent_actions_nor_beorg_bearstruck"] = 1, ["wh3_dlc27_skill_nor_beorg_bearstruck_innate"] = 1, ["wh_dlc08_skill_nor_chieftain_enable_rage"] = 1}
+creation["wh3_dlc27_nor_fimir_noble"] = {["wh3_dlc27_skill_all_dummy_agent_actions_nor_fimir_noble"] = 1}
+creation["wh3_dlc27_nor_great_shaman_sorcerer_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1, ["wh_dlc08_skill_nor_chieftain_enable_rage"] = 1}
+creation["wh3_dlc27_nor_great_shaman_sorcerer_fire"] = {["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1, ["wh_dlc08_skill_nor_chieftain_enable_rage"] = 1}
+creation["wh3_dlc27_nor_great_shaman_sorcerer_metal"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh_dlc08_skill_nor_chieftain_enable_rage"] = 1}
+creation["wh3_dlc27_nor_sayl_the_faithless"] = {["wh3_dlc27_skill_innate_nor_sayl"] = 1, ["wh3_dlc27_skill_nor_magic_sayl_dummy_enfeebling_foe_wind_blast"] = 1}
+creation["wh3_dlc27_sla_dechala"] = {["wh3_dlc20_skill_authority_sla_lord"] = 3, ["wh3_dlc27_skill_innate_sla_dechala"] = 1, ["wh3_dlc27_skill_sla_dechala_unique_7"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1}
+creation["wh3_dlc27_sla_druchii_anointed"] = {["wh3_dlc27_skill_all_dummy_agent_actions_sla_druchii_anointed"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1, ["wh3_main_skill_sla_nkari_self_03"] = 1}
+creation["wh3_dlc27_sla_masque_of_slaanesh"] = {["wh3_dlc20_skill_authority_sla_lord"] = 3, ["wh3_dlc27_skill_innate_sla_the_masque"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1, ["wh3_main_skill_sla_nkari_self_03"] = 1}
+creation["wh3_dlc27_sla_styrkaar_the_sortsvinaer"] = {["wh3_dlc27_skill_all_dummy_agent_actions_sla_styrkaar"] = 1, ["wh3_dlc27_skill_innate_sla_styrkaar"] = 1, ["wh3_dlc29_skill_innate_chs_styrkaar"] = 1, ["wh3_dlc29_skill_innate_nor_styrkaar"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1}
+creation["wh3_dlc29_chs_bloab"] = {["wh3_dlc20_skill_authority_nur_hero"] = 1, ["wh3_dlc29_skill_chs_dummy_agent_actions_bloab"] = 1, ["wh3_dlc29_skill_innate_chs_bloab_rotspawned"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_dlc29_chs_bloab_lord"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc20_skill_authority_nur_lord"] = 1, ["wh3_dlc29_skill_innate_chs_bloab_rotspawned"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_dlc29_chs_glottkin"] = {["wh3_dlc20_skill_authority_nur_lord"] = 1, ["wh3_dlc29_skill_innate_woc_glottkin"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_dlc29_chs_gutrot_spume"] = {["wh3_dlc20_skill_authority_nur_hero"] = 1, ["wh3_dlc29_skill_chs_dummy_agent_actions_gutrot"] = 1, ["wh3_dlc29_skill_innate_chs_gutrot_spume"] = 1}
+creation["wh3_dlc29_chs_morbidex"] = {["wh3_dlc20_skill_authority_nur_hero"] = 1, ["wh3_dlc29_skill_chs_dummy_agent_actions_morbidex"] = 1, ["wh3_dlc29_skill_innate_chs_morbidex_twiceborn"] = 1}
+creation["wh3_dlc29_chs_morbidex_lord"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc20_skill_authority_nur_lord"] = 1, ["wh3_dlc29_skill_innate_chs_morbidex_twiceborn"] = 1}
+creation["wh3_dlc29_chs_orghotts"] = {["wh3_dlc20_skill_authority_nur_hero"] = 1, ["wh3_dlc29_skill_chs_dummy_agent_actions_orghotts"] = 1, ["wh3_dlc29_skill_innate_chs_orghotts_daemonspew"] = 1}
+creation["wh3_dlc29_chs_orghotts_lord"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_dlc20_skill_authority_nur_lord"] = 1, ["wh3_dlc29_skill_innate_chs_orghotts_daemonspew"] = 1}
+creation["wh3_dlc29_cst_vampire_fleet_admiral_female_undeath"] = {["wh3_dlc29_skill_undeath_magic_lord_dummy"] = 1}
+creation["wh3_dlc29_cst_vampire_fleet_admiral_undeath"] = {["wh3_dlc29_skill_undeath_magic_lord_dummy"] = 1}
+creation["wh3_dlc29_cst_vampire_fleet_captain_undeath"] = {["wh2_dlc11_skill_all_dummy_agent_actions_cst_fleet_captain"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_fleet_captain"] = 1, ["wh3_dlc29_skill_nag_magic_undeath_dummy_morkharn_breath_of_darkness"] = 1}
+creation["wh3_dlc29_emp_cha_emil_valgeir"] = {["wh3_dlc29_skill_all_dummy_agent_actions_emp_emil_valgeir"] = 1, ["wh3_dlc29_skill_emp_dignitary_unique_priest_of_ulric_fury_of_ulric"] = 1}
+creation["wh3_dlc29_emp_cha_priest_of_ulric"] = {["wh3_dlc29_skill_emp_dignitary_agent_actions_priest_of_ulric"] = 1, ["wh3_dlc29_skill_emp_dignitary_unique_priest_of_ulric_fury_of_ulric"] = 1}
+creation["wh3_dlc29_episode_dark_fortress"] = {["wh3_dlc20_skill_authority_und_lord"] = 3}
+creation["wh3_dlc29_nag_nagash"] = {["wh3_dlc29_skill_innate_nag_nagash"] = 1, ["wh3_dlc29_skill_undeath_magic_lord_dummy"] = 1}
+creation["wh3_dlc29_skv_schemer_grey_seer"] = {["wh2_main_skill_all_magic_ruin_dummy_warp_lightning_howling_warpgale"] = 1, ["wh3_dlc29_skill_innate_skv_schemer_grey_seer_1"] = 1, ["wh3_dlc29_skill_skv_hidden_tokens_military_schemer_grey_seer"] = 1}
+creation["wh3_dlc29_skv_schemer_master_assassin"] = {["wh3_dlc29_skill_innate_skv_schemer_assassin_1"] = 1, ["wh3_dlc29_skill_skv_hidden_tokens_military_schemer_assassin"] = 1}
+creation["wh3_dlc29_skv_schemer_warlock_master"] = {["wh2_main_skill_all_magic_ruin_dummy_warp_lightning_howling_warpgale"] = 1, ["wh3_dlc29_skill_innate_skv_schemer_warlock_1"] = 1, ["wh3_dlc29_skill_skv_hidden_tokens_military_schemer_warlock"] = 1}
+creation["wh3_dlc29_skv_schemer_warlord"] = {["wh3_dlc29_skill_innate_skv_schemer_warlord_1"] = 1, ["wh3_dlc29_skill_skv_hidden_tokens_military_schemer_warlord"] = 1}
+creation["wh3_dlc29_skv_skreech_verminking"] = {["wh2_main_skill_all_immortality_hero"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_skv_skreech_verminking"] = 1, ["wh3_dlc29_skill_innate_skv_skreech"] = 1, ["wh3_dlc29_skill_magic_skreech_verminking_dummy"] = 1}
+creation["wh3_dlc29_skv_thanquol"] = {["wh3_dlc29_skill_innate_skv_thanquol"] = 1, ["wh3_dlc29_skill_skv_magic_thanquol_dummy_warp_lightning_bless_with_filth"] = 1}
+creation["wh3_dlc29_skv_verminlord_corruptor"] = {["wh2_main_skill_all_magic_plague_dummy_pestilent_breath_bless_with_filth"] = 1, ["wh3_dlc29_skill_magic_verminlord_corruptor_dummy"] = 1}
+creation["wh3_dlc29_skv_verminlord_deceiver"] = {["wh3_dlc29_skill_magic_verminlord_deceiver_dummy"] = 1}
+creation["wh3_dlc29_skv_verminlord_warbringer"] = {["wh3_dlc29_skill_magic_verminlord_warbringer_dummy"] = 1}
+creation["wh3_dlc29_skv_verminlord_warpseer"] = {["wh3_dlc29_skill_magic_verminlord_warpseer_dummy"] = 1}
+creation["wh3_dlc29_tmb_liche_high_priest_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
+creation["wh3_dlc29_tmb_liche_high_priest_light"] = {["wh_main_skill_all_magic_light_dummy_shems_burning_gaze"] = 1}
+creation["wh3_dlc29_tmb_liche_high_priest_nehekhara"] = {["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1}
+creation["wh3_dlc29_tmb_liche_high_priest_shadow"] = {["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh3_dlc29_tmb_liche_high_priest_undeath"] = {["wh3_dlc29_skill_undeath_magic_lord_dummy"] = 1}
+creation["wh3_dlc29_tmb_liche_priest_undeath"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_nag_magic_undeath_dummy_morkharn_breath_of_darkness"] = 1}
+creation["wh3_dlc29_tmb_tomb_herald"] = {["wh3_dlc29_skill_all_dummy_agent_actions_nag_tomb_herald"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_tmb_tomb_herald"] = 1}
+creation["wh3_dlc29_vmp_dieter_helsnicht"] = {["wh3_dlc29_skill_innate_vmp_dieter"] = 1, ["wh3_dlc29_skill_nag_dummy_agent_actions_dieter"] = 1, ["wh3_dlc29_skill_nag_dummy_agent_actions_dieter_no_steal_tech"] = 1, ["wh3_dlc29_skill_nag_magic_undeath_dummy_morkharn_breath_of_darkness"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_leading_dead"] = 1, ["wh_main_skill_vmp_all_unique_master_of_the_dead"] = 1}
+creation["wh3_dlc29_vmp_handmaiden"] = {["wh3_dlc29_skill_all_dummy_agent_actions_nef_handmaiden"] = 1}
+creation["wh3_dlc29_vmp_handmaiden_imentet"] = {["wh3_dlc29_skill_all_dummy_agent_actions_nef_handmaiden"] = 1}
+creation["wh3_dlc29_vmp_krell"] = {["wh3_dlc29_skill_innate_vmp_krell"] = 1, ["wh3_dlc29_skill_nag_dummy_agent_actions_krell"] = 1, ["wh3_main_skill_nur_generic_hates_dwarfs"] = 1}
+creation["wh3_dlc29_vmp_lahmian_vampire"] = {["wh3_dlc29_skill_all_dummy_agent_actions_nag_lahmian_vampire"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_vmp_lahmian_vampire"] = 1, ["wh_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek"] = 1}
+creation["wh3_dlc29_vmp_master_necromancer_undeath"] = {["wh3_dlc29_skill_undeath_magic_lord_dummy"] = 1, ["wh3_dlc29_skill_vmp_lord_unique_necromancer_raising_dead_nag"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_leading_dead"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_raising_dead"] = 1, ["wh_main_skill_vmp_all_unique_master_of_the_dead_lore_of_undeath"] = 1}
+creation["wh3_dlc29_vmp_necromancer_undeath"] = {["wh2_main_skill_all_dummy_agent_actions_vmp_necromancer"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_necromancer"] = 1, ["wh3_dlc29_skill_nag_magic_undeath_dummy_morkharn_breath_of_darkness"] = 1, ["wh_main_skill_vmp_all_unique_master_of_the_dead_lore_of_undeath"] = 1}
+creation["wh3_dlc29_vmp_neferata"] = {["wh3_dlc29_skill_innate_vmp_neferata"] = 1, ["wh3_dlc29_skill_vmp_magic_neferata_dummy_invocation_of_nehek_spirit_leech"] = 1, ["wh3_dlc29_skill_vmp_neferata_misc_0"] = 1}
+creation["wh3_dlc29_vmp_walach_harkon"] = {["wh3_dlc29_skill_innate_vmp_walach"] = 1, ["wh3_dlc29_skill_nag_dummy_agent_actions_walach"] = 1, ["wh_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek"] = 1}
+creation["wh3_main_cth_alchemist"] = {["wh3_main_skill_all_dummy_agent_actions_cth_alchemist"] = 1, ["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1}
+creation["wh3_main_cth_astromancer"] = {["wh3_main_skill_all_dummy_agent_actions_cth_astromancer"] = 1, ["wh_main_skill_all_magic_heavens_dummy_harmonic_convergence"] = 1}
+creation["wh3_main_cth_dragon_blooded_shugengan_yang"] = {["wh3_main_skill_cth_magic_yang_dummy_dragons_breath_jade_shield"] = 1}
+creation["wh3_main_cth_dragon_blooded_shugengan_yin"] = {["wh3_main_skill_cth_magic_yin_dummy_cloak_of_jet_storm_of_shadows"] = 1}
+creation["wh3_main_cth_lord_magistrate_yang"] = {["wh3_main_skill_cth_lord_magistrate_self_strategist"] = 1}
+creation["wh3_main_cth_lord_magistrate_yin"] = {["wh3_main_skill_cth_lord_magistrate_self_strategist"] = 1}
+creation["wh3_main_cth_miao_ying"] = {["wh3_main_skill_cth_magic_miao_ying_dummy_earth_blood_storm_of_shadows"] = 1, ["wh3_main_skill_innate_cth_miao_ying"] = 1}
+creation["wh3_main_cth_zhao_ming"] = {["wh3_main_skill_cth_magic_zhao_ming_dummy_plague_of_rust_dragons_breath"] = 1, ["wh3_main_skill_innate_cth_zhao_ming"] = 1}
+creation["wh3_main_dae_belakor"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1, ["wh3_dlc20_skill_authority_und_lord"] = 1, ["wh3_main_skill_innate_dae_belakor"] = 1}
+creation["wh3_main_dae_daemon_prince"] = {["wh3_main_skill_innate_dae_daemon_prince"] = 1}
+creation["wh3_main_ie_nor_burplesmirk_spewpit"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_main_ie_skill_innate_nor_burplesmirk"] = 1, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_main_ie_nor_killgore_slaymaim"] = {["wh2_main_skill_all_dummy_agent_actions_chs_exalted_hero"] = 1, ["wh2_main_skill_all_immortality_hero"] = 1, ["wh3_main_ie_skill_innate_nor_killmaim"] = 1}
+creation["wh3_main_kho_bloodreaper"] = {["wh3_main_skill_all_dummy_agent_actions_kho_bloodreaper"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_main_kho_cult_magus"] = {["wh3_main_skill_all_dummy_agent_actions_kho_cult_magus"] = 1}
+creation["wh3_main_kho_cultist"] = {["wh3_main_skill_all_dummy_agent_actions_kho_cultist"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_main_kho_exalted_bloodthirster"] = {["wh3_dlc26_skill_kho_lord_scaling_movement"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_main_kho_herald_of_khorne"] = {["wh3_dlc26_skill_kho_lord_scaling_movement"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_main_kho_skarbrand"] = {["wh3_dlc20_skill_authority_kho_lord"] = 3, ["wh3_dlc26_skill_kho_lord_scaling_movement"] = 1, ["wh3_main_skill_innate_kho_skarbrand"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1, ["wh3_main_skill_kho_skarbrand_hidden_rage_embodied"] = 1}
+creation["wh3_main_ksl_ataman"] = {["wh3_main_skill_node_ksl_ataman_technical"] = 1, ["wh3_main_skill_node_ksl_ataman_technical_visible"] = 1}
+creation["wh3_main_ksl_boris"] = {["wh3_main_skill_innate_ksl_boris"] = 1}
+creation["wh3_main_ksl_frost_maiden_ice"] = {["wh3_main_skill_all_dummy_agent_actions_ksl_frost_maiden"] = 1, ["wh3_main_skill_ksl_magic_ice_dummy_ice_maidens_kiss"] = 1}
+creation["wh3_main_ksl_frost_maiden_tempest"] = {["wh3_main_skill_all_dummy_agent_actions_ksl_frost_maiden"] = 1, ["wh3_main_skill_ksl_magic_tempest_dummy_hailstorm"] = 1}
+creation["wh3_main_ksl_ice_witch_ice"] = {["wh3_main_skill_ksl_magic_ice_dummy_ice_maidens_kiss_ice_sheet"] = 1}
+creation["wh3_main_ksl_ice_witch_tempest"] = {["wh3_main_skill_ksl_magic_tempest_dummy_hailstorm_gust_of_true_flight"] = 1}
+creation["wh3_main_ksl_katarin"] = {["wh3_main_skill_innate_ksl_katarin"] = 1, ["wh3_main_skill_ksl_magic_ice_dummy_ice_maidens_kiss_ice_sheet"] = 1}
+creation["wh3_main_ksl_kostaltyn"] = {["wh2_main_skill_lzd_skink_priest_arcane_vassal"] = 1, ["wh3_main_skill_innate_ksl_kostaltyn"] = 1}
+creation["wh3_main_ksl_patriarch"] = {["wh3_main_skill_all_dummy_agent_actions_ksl_patriarch"] = 1}
+creation["wh3_main_nur_cult_magus"] = {["wh3_main_skill_all_dummy_agent_actions_nur_cult_magus"] = 1}
+creation["wh3_main_nur_cultist"] = {["wh3_main_skill_all_dummy_agent_actions_nur_cultist"] = 1, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1}
+creation["wh3_main_nur_cultist_plague_ritual"] = {["wh3_main_skill_all_dummy_agent_actions_nur_plague_cultist_ritual"] = 1}
+creation["wh3_main_nur_exalted_great_unclean_one_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1}
+creation["wh3_main_nur_exalted_great_unclean_one_nurgle"] = {["wh3_main_skill_nur_generic_hates_tzeentch"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_main_nur_herald_of_nurgle_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1}
+creation["wh3_main_nur_herald_of_nurgle_nurgle"] = {["wh3_main_skill_nur_generic_hates_tzeentch"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_main_nur_kugath"] = {["wh3_dlc20_skill_authority_nur_lord"] = 3, ["wh3_main_skill_innate_nur_kugath"] = 1, ["wh3_main_skill_nur_generic_hates_dwarfs"] = 1, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence_stream_of_corruption"] = 1}
+creation["wh3_main_nur_plagueridden_death"] = {["wh3_main_skill_all_dummy_agent_actions_nur_plagueridden"] = 1, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh3_main_nur_plagueridden_nurgle"] = {["wh3_main_skill_all_dummy_agent_actions_nur_plagueridden"] = 1, ["wh3_main_skill_nur_generic_hates_tzeentch"] = 1, ["wh3_main_skill_nur_magic_nurgle_dummy_miasma_of_pestilence"] = 1}
+creation["wh3_main_ogr_butcher_beasts"] = {["wh3_main_skill_all_dummy_agent_actions_ogr_butcher"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh3_main_ogr_butcher_great_maw"] = {["wh3_main_skill_all_dummy_agent_actions_ogr_butcher"] = 1, ["wh3_main_skill_ogr_magic_great_maw_dummy_bullgorger"] = 1}
+creation["wh3_main_ogr_firebelly"] = {["wh3_main_skill_all_dummy_agent_actions_ogr_firebelly"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh3_main_ogr_greasus_goldtooth"] = {["wh3_main_skill_innate_ogr_greasus"] = 1}
+creation["wh3_main_ogr_hunter"] = {["wh3_main_skill_all_dummy_agent_actions_ogr_hunter"] = 1}
+creation["wh3_main_ogr_skrag_the_slaughterer"] = {["wh3_main_skill_innate_ogr_skrag"] = 1, ["wh3_main_skill_ogr_magic_great_maw_dummy_bullgorger_braingobbler"] = 1}
+creation["wh3_main_ogr_slaughtermaster_beasts"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1}
+creation["wh3_main_ogr_slaughtermaster_great_maw"] = {["wh3_main_skill_ogr_magic_great_maw_dummy_bullgorger_braingobbler"] = 1}
+creation["wh3_main_ogr_tyrant_camp"] = {["wh3_dlc26_skill_all_immorality_lord_hidden"] = 1, ["wh3_dlc26_skill_ogr_tyrant_camp_hidden_dummy"] = 1}
+creation["wh3_main_pro_kho_bloodthirster"] = {["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_main_pro_kho_cultist"] = {["wh3_main_skill_all_dummy_agent_actions_pro_kho_cultist"] = 1, ["wh3_main_skill_kho_generic_hates_slaanesh"] = 1}
+creation["wh3_main_pro_ksl_frost_maiden_ice"] = {["wh2_main_skill_all_immortality_hero"] = 1, ["wh3_main_pro_skill_all_dummy_agent_actions_ksl_frost_maiden"] = 1, ["wh3_main_skill_ksl_magic_ice_dummy_ice_maidens_kiss_ice_sheet"] = 1}
+creation["wh3_main_pro_ksl_patriarch"] = {["wh2_main_skill_all_immortality_hero"] = 1, ["wh3_main_pro_skill_all_dummy_agent_actions_ksl_patriarch"] = 1}
+creation["wh3_main_pro_ksl_yuri_0"] = {["wh3_main_pro_skill_ksl_unique_yuri_ursuns_roar_1"] = 1}
+creation["wh3_main_pro_tze_cultist"] = {["wh3_main_skill_all_dummy_agent_actions_pro_tze_cultist"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh3_main_sla_alluress_shadow"] = {["wh3_main_skill_all_dummy_agent_actions_sla_alluress"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh3_main_sla_alluress_slaanesh"] = {["wh3_main_skill_all_dummy_agent_actions_sla_alluress"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1, ["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh"] = 1}
+creation["wh3_main_sla_cult_magus"] = {["wh3_main_skill_all_dummy_agent_actions_sla_cult_magus"] = 1}
+creation["wh3_main_sla_cultist"] = {["wh3_main_skill_all_dummy_agent_actions_sla_cultist"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1}
+creation["wh3_main_sla_exalted_keeper_of_secrets_shadow"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1}
+creation["wh3_main_sla_exalted_keeper_of_secrets_slaanesh"] = {["wh3_main_skill_sla_generic_hates_khorne"] = 1, ["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh_acquiescence"] = 1}
+creation["wh3_main_sla_herald_of_slaanesh_shadow"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1}
+creation["wh3_main_sla_herald_of_slaanesh_slaanesh"] = {["wh3_main_skill_sla_generic_hates_khorne"] = 1, ["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh_acquiescence"] = 1}
+creation["wh3_main_sla_nkari"] = {["wh3_dlc20_skill_authority_sla_lord"] = 3, ["wh3_main_skill_innate_sla_nkari"] = 1, ["wh3_main_skill_sla_generic_hates_khorne"] = 1, ["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh_acquiescence"] = 1, ["wh3_main_skill_sla_nkari_self_03"] = 1}
+creation["wh3_main_tze_cult_magus"] = {["wh3_main_skill_all_dummy_agent_actions_tze_cult_magus"] = 1}
+creation["wh3_main_tze_cultist"] = {["wh3_dlc24_skill_all_dummy_agent_actions_tze_cultist"] = 1, ["wh3_main_skill_all_dummy_agent_actions_tze_cultist"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh3_main_tze_exalted_lord_of_change_metal"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1}
+creation["wh3_main_tze_exalted_lord_of_change_tzeentch"] = {["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_pink_fire_of_tzeentch"] = 1}
+creation["wh3_main_tze_herald_of_tzeentch_metal"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1}
+creation["wh3_main_tze_herald_of_tzeentch_tzeentch"] = {["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_pink_fire_of_tzeentch"] = 1}
+creation["wh3_main_tze_iridescent_horror_metal"] = {["wh3_main_skill_all_dummy_agent_actions_tze_iridescent_horror"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1}
+creation["wh3_main_tze_iridescent_horror_tzeentch"] = {["wh3_main_skill_all_dummy_agent_actions_tze_iridescent_horror"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_of_tzeentch"] = 1}
+creation["wh3_main_tze_kairos"] = {["wh3_dlc20_skill_authority_tze_lord"] = 3, ["wh3_main_skill_innate_tze_kairos"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh3_main_skill_tze_kairos_magic_core_1"] = 1}
+creation["wh3_pro11_chs_cha_harald_hammerstorm"] = {["wh3_dlc20_skill_authority_und_hero"] = 1, ["wh3_pro11_skill_all_dummy_agent_actions_chs_harald_hammerstorm"] = 1}
+creation["wh3_pro12_kho_cha_karanak"] = {["wh3_main_skill_kho_generic_hates_slaanesh"] = 1, ["wh3_pro12_skill_all_dummy_agent_actions_kho_karanak"] = 1, ["wh3_pro12_skill_innate_karanak"] = 1, ["wh3_pro12_skill_kho_karanak_unique_01"] = 1}
+creation["wh3_survival_dae_cha_belakor_01"] = {["wh2_main_skill_magic_shadow_enfeebling_foe_lord"] = 1, ["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1, ["wh2_main_skill_magic_shadow_okkams_mindrazor_lord"] = 1, ["wh2_main_skill_magic_shadow_penumbral_pendulum_lord"] = 1, ["wh2_main_skill_magic_shadow_pit_of_shades_lord"] = 1, ["wh2_main_skill_magic_shadow_the_withering_lord"] = 1, ["wh3_main_lord_abilities_the_dark_master"] = 1, ["wh3_main_lord_passive_lord_of_torment"] = 1, ["wh3_main_lord_passive_whispers_in_the_darkness"] = 1, ["wh3_main_skill_innate_dae_belakor"] = 1, ["wh3_main_skill_sla_all_combat_speed"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma"] = 1, ["wh_dlc05_skill_magic_shadow_smoke_and_mirrors"] = 1, ["wh_main_skill_all_all_self_blade_shield"] = 1, ["wh_main_skill_all_all_self_deadly_blade"] = 1, ["wh_main_skill_all_all_self_devastating_charge"] = 1, ["wh_main_skill_all_all_self_hard_to_hit"] = 1, ["wh_main_skill_all_all_self_indomitable"] = 1, ["wh_main_skill_all_all_self_scarred_veteran"] = 1, ["wh_main_skill_all_all_self_thick-skinned"] = 1, ["wh_main_skill_all_all_self_wound-maker"] = 1, ["wh_main_skill_all_magic_all_07_earthing"] = 1, ["wh_main_skill_all_magic_all_08_power_drain"] = 1, ["wh_main_skill_all_magic_all_11_arcane_conduit"] = 1}
+creation["wh_dlc01_chs_kholek_suneater"] = {["wh3_dlc20_skill_authority_und_lord"] = 1, ["wh_main_skill_innate_chs_kholek_suneater"] = 1}
+creation["wh_dlc01_chs_prince_sigvald"] = {["wh3_dlc20_skill_authority_sla_lord"] = 1, ["wh_main_skill_innate_chs_prince_sigvald_the_magnificent"] = 1}
+creation["wh_dlc01_chs_sorcerer_lord_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1, ["wh3_dlc20_skill_authority_und_lord_wizard"] = 1}
+creation["wh_dlc01_chs_sorcerer_lord_fire"] = {["wh2_main_skill_all_magic_fire_dummy_fireball_cascading_fire_cloak"] = 1, ["wh3_dlc20_skill_authority_und_lord_wizard"] = 1}
+creation["wh_dlc01_chs_sorcerer_lord_metal"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh3_dlc20_skill_authority_und_lord_wizard"] = 1}
+creation["wh_dlc01_nor_sorcerer_lord_metal"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1}
+creation["wh_dlc03_bst_bray_shaman_beasts"] = {["wh2_main_skill_all_dummy_agent_actions_bst_bray_shaman"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh_dlc03_bst_bray_shaman_death"] = {["wh2_main_skill_all_dummy_agent_actions_bst_bray_shaman"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh_dlc03_bst_bray_shaman_shadows"] = {["wh2_main_skill_all_dummy_agent_actions_bst_bray_shaman"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh_dlc03_bst_bray_shaman_wild"] = {["wh2_main_skill_all_dummy_agent_actions_bst_bray_shaman"] = 1, ["wh_dlc03_skill_all_magic_wild_dummy_viletide"] = 1}
+creation["wh_dlc03_bst_gorebull"] = {["wh2_main_skill_all_dummy_agent_actions_bst_gorebull"] = 1}
+creation["wh_dlc03_bst_khazrak"] = {["wh_dlc03_skill_innate_bst_khazrak_the_one_eye"] = 1}
+creation["wh_dlc03_bst_malagor"] = {["wh2_main_skill_magic_dark_flock_of_doom_teclis_dummy"] = 2, ["wh_dlc03_skill_innate_bst_malagor"] = 1}
+creation["wh_dlc03_emp_amber_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh_dlc03_emp_boris_todbringer"] = {["wh3_dlc29_skill_emp_lord_unique_boris_hates_beastmen"] = 1}
+creation["wh_dlc04_emp_arch_lector"] = {["wh_main_skill_emp_dignitary_unique_volkmar_hammer_of_sigmar"] = 1}
+creation["wh_dlc04_emp_volkmar"] = {["wh_dlc04_skill_innate_emp_volkmar_the_grim"] = 1, ["wh_main_skill_emp_dignitary_unique_volkmar_hammer_of_sigmar"] = 1}
+creation["wh_dlc04_vmp_helman_ghorst"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1, ["wh3_dlc29_skill_vmp_lord_unique_necromancer_raising_dead_nag"] = 1, ["wh_dlc04_skill_innate_vmp_helman_ghorst"] = 1, ["wh_dlc04_skill_vmp_lord_unique_helman_ghorst_corpse_cart"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_leading_dead"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_raising_dead"] = 1, ["wh_main_skill_vmp_all_unique_master_of_the_dead_helman"] = 1}
+creation["wh_dlc04_vmp_strigoi_ghoul_king"] = {["wh_dlc04_skill_vmp_magic_strigoi_dummy_invocation_of_nehek"] = 1}
+creation["wh_dlc04_vmp_vlad_con_carstein"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1, ["wh_dlc04_skill_innate_vmp_vlad_von_carstein"] = 1}
+creation["wh_dlc04_vmp_vlad_von_carstein_hero"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1, ["wh3_main_skill_all_dummy_agent_actions_vmp_vlad"] = 1, ["wh_dlc04_skill_innate_vmp_vlad_von_carstein"] = 1}
+creation["wh_dlc05_bst_morghur"] = {["wh_dlc03_skill_innate_bst_morghur_shadowgave"] = 1}
+creation["wh_dlc05_emp_grey_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh_dlc05_emp_jade_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1, ["wh_dlc05_skill_magic_life_wizard_awakening_of_the_wood_dummy"] = 1}
+creation["wh_dlc05_vmp_red_duke"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1, ["wh3_dlc29_skill_innate_vmp_red_duke"] = 1, ["wh3_dlc29_skill_vmp_red_duke_unique_2"] = 1}
+creation["wh_dlc05_vmp_vampire_shadow"] = {["wh2_main_skill_all_dummy_agent_actions_vmp_vampire"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh_dlc05_wef_ancient_treeman"] = {["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1}
+creation["wh_dlc05_wef_branchwraith"] = {["wh2_main_skill_all_dummy_agent_actions_wef_branchwraith"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_branchwraith_dummy"] = 1}
+creation["wh_dlc05_wef_durthu"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1, ["wh_dlc05_skill_innate_wef_durthu"] = 1}
+creation["wh_dlc05_wef_orion"] = {["wh_dlc05_skill_innate_wef_orion"] = 1, ["wh_dlc05_skill_wef_orion_unique_hawks_talon"] = 1, ["wh_dlc05_skill_wef_orion_unique_hounds_of_orion"] = 1}
+creation["wh_dlc05_wef_spellsinger_beasts"] = {["wh2_main_skill_all_dummy_agent_actions_wef_spellsinger"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh_dlc05_wef_spellsinger_life"] = {["wh2_main_skill_all_dummy_agent_actions_wef_spellsinger"] = 1, ["wh_dlc05_skill_magic_life_wizard_awakening_of_the_wood_dummy"] = 1}
+creation["wh_dlc05_wef_spellsinger_shadow"] = {["wh2_main_skill_all_dummy_agent_actions_wef_spellsinger"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh_dlc05_wef_waystalker"] = {["wh2_main_skill_all_dummy_agent_actions_wef_waystalker"] = 1}
+creation["wh_dlc06_dwf_belegar"] = {["wh_dlc06_skill_innate_dwf_belegar"] = 1}
+creation["wh_dlc06_dwf_master_engineer_ghost"] = {["wh2_main_skill_all_dummy_agent_actions_dwf_master_engineer"] = 1, ["wh2_main_skill_all_immortality_hero"] = 1}
+creation["wh_dlc06_dwf_runelord"] = {["wh2_dlc17_skill_dwf_runelord_starting_runes_hidden"] = 1}
+creation["wh_dlc06_dwf_runesmith_ghost"] = {["wh2_dlc17_skill_dwf_runesmith_starting_runes_hidden"] = 1, ["wh2_main_skill_all_dummy_agent_actions_dwf_runesmith"] = 1, ["wh2_main_skill_all_immortality_hero"] = 1}
+creation["wh_dlc06_dwf_thane_ghost_1"] = {["wh2_main_skill_all_dummy_agent_actions_dwf_thane"] = 1, ["wh2_main_skill_all_immortality_hero"] = 1}
+creation["wh_dlc06_dwf_thane_ghost_2"] = {["wh2_main_skill_all_dummy_agent_actions_dwf_thane"] = 1, ["wh2_main_skill_all_immortality_hero"] = 1}
+creation["wh_dlc06_grn_night_goblin_warboss"] = {["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1}
+creation["wh_dlc06_grn_skarsnik"] = {["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1, ["wh3_dlc26_skill_grn_skarsnik_unique_scrap"] = 1, ["wh3_dlc26_skill_grn_skarsnik_waaagh_units"] = 1, ["wh_dlc06_skill_innate_grn_skarsnik"] = 1}
+creation["wh_dlc06_grn_wurrzag_da_great_prophet"] = {["wh2_main_skill_grn_magic_big_waaagh_dummy_gaze_of_mork_brain_busta"] = 1, ["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1, ["wh3_dlc26_skill_grn_wurrzag_unique_scrap"] = 1, ["wh3_dlc26_skill_grn_wurrzag_waaagh_units"] = 1, ["wh_dlc06_skill_innate_grn_wurrzag"] = 1}
+creation["wh_dlc07_brt_alberic"] = {["wh2_dlc12_skill_brt_hidden_skill_bretonnian_knights_vow_alberic"] = 1, ["wh_dlc07_skill_brt_alberic_unique_general_barded_warhorse"] = 1, ["wh_dlc07_skill_brt_grail_vow"] = 1, ["wh_dlc07_skill_brt_knight_vow"] = 1, ["wh_dlc07_skill_brt_questing_vow"] = 1, ["wh_main_skill_innate_brt_alberic"] = 1}
+creation["wh_dlc07_brt_damsel_beasts"] = {["wh2_main_skill_all_dummy_agent_actions_brt_damsel"] = 1, ["wh_dlc03_skill_magic_beasts_dummy_wyssans_wildform"] = 1}
+creation["wh_dlc07_brt_damsel_life"] = {["wh2_main_skill_all_dummy_agent_actions_brt_damsel"] = 1, ["wh_dlc05_skill_magic_life_wizard_awakening_of_the_wood_dummy"] = 1}
+creation["wh_dlc07_brt_fay_enchantress"] = {["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1, ["wh_dlc07_skill_brt_grail_vow_unique_fay"] = 1, ["wh_dlc07_skill_brt_innate_fay_enchantress"] = 1, ["wh_dlc07_skill_brt_knight_vow"] = 1, ["wh_dlc07_skill_brt_lord_dummy_fay_guardians"] = 1, ["wh_dlc07_skill_brt_questing_vow"] = 1}
+creation["wh_dlc07_brt_green_knight"] = {["wh2_main_skill_all_dummy_agent_actions_brt_green_knight"] = 1, ["wh_dlc07_skill_agent_cap_increase"] = 1}
+creation["wh_dlc07_brt_prophetess_beasts"] = {["wh2_main_skill_magic_beasts_dummy_wyssans_wildform_flock_of_doom"] = 1, ["wh_dlc07_skill_brt_grail_vow"] = 1, ["wh_dlc07_skill_brt_knight_vow"] = 1, ["wh_dlc07_skill_brt_questing_vow"] = 1}
+creation["wh_dlc07_brt_prophetess_heavens"] = {["wh2_main_skill_all_magic_heavens_dummy_harmonic_convergence_wind_blast"] = 1, ["wh_dlc07_skill_brt_grail_vow"] = 1, ["wh_dlc07_skill_brt_knight_vow"] = 1, ["wh_dlc07_skill_brt_questing_vow"] = 1}
+creation["wh_dlc07_brt_prophetess_life"] = {["wh2_main_skill_magic_life_wizard_awakening_of_the_wood_earth_blood_dummy"] = 1, ["wh_dlc07_skill_brt_grail_vow"] = 1, ["wh_dlc07_skill_brt_knight_vow"] = 1, ["wh_dlc07_skill_brt_questing_vow"] = 1}
+creation["wh_dlc07_chs_chaos_sorcerer_shadow"] = {["wh2_main_skill_all_dummy_agent_actions_chs_sorcerer"] = 1, ["wh3_dlc20_skill_authority_und_hero_wizard"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
+creation["wh_dlc07_chs_sorcerer_lord_shadow"] = {["wh2_main_skill_magic_shadow_mystifying_miasma_enfeebling_foe"] = 1, ["wh3_dlc20_skill_authority_und_lord_wizard"] = 1}
+creation["wh_dlc08_nor_arzik"] = {["wh2_main_skill_all_immortality_lord"] = 1, ["wh3_main_ie_skill_innate_nor_azrik"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1, ["wh3_main_skill_tze_magic_tzeentch_dummy_blue_fire_pink_fire_of_tzeentch"] = 1, ["wh_dlc08_skill_quest_favored_by_the_god"] = 1}
+creation["wh_dlc08_nor_fimir_balefiend_fire"] = {["wh_dlc08_skill_all_dummy_agent_actions_nor_fimir_balefiend"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh_dlc08_nor_fimir_balefiend_shadow"] = {["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1, ["wh_dlc08_skill_all_dummy_agent_actions_nor_fimir_balefiend"] = 1}
+creation["wh_dlc08_nor_kihar"] = {["wh2_main_skill_all_immortality_hero"] = 1, ["wh3_dlc20_skill_all_dummy_agent_actions_chs_sorcerer_msla"] = 1, ["wh3_main_ie_skill_innate_nor_kihar"] = 1, ["wh3_main_skill_sla_magic_slaanesh_dummy_lash_of_slaanesh"] = 1}
+creation["wh_dlc08_nor_shaman_sorcerer_death"] = {["wh_dlc08_skill_all_dummy_agent_actions_nor_shaman_sorcerer"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh_dlc08_nor_shaman_sorcerer_fire"] = {["wh_dlc08_skill_all_dummy_agent_actions_nor_shaman_sorcerer"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh_dlc08_nor_shaman_sorcerer_metal"] = {["wh_dlc08_skill_all_dummy_agent_actions_nor_shaman_sorcerer"] = 1, ["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1}
+creation["wh_dlc08_nor_skin_wolf_werekin"] = {["wh_dlc08_skill_all_dummy_agent_actions_nor_skin_wolf_werekin"] = 1}
+creation["wh_dlc08_nor_throgg"] = {["wh_dlc08_skill_nor_throgg_self_copious_vomit"] = 1}
+creation["wh_dlc08_nor_wulfrik"] = {["wh_dlc08_skill_innate_nor_wulfrik"] = 1, ["wh_dlc08_skill_nor_wulfrik_self_seafang"] = 1}
+creation["wh_main_brt_damsel_heavens"] = {["wh2_main_skill_all_dummy_agent_actions_brt_damsel"] = 1, ["wh_main_skill_all_magic_heavens_dummy_harmonic_convergence"] = 1}
+creation["wh_main_brt_lord"] = {["wh_dlc07_skill_brt_grail_vow"] = 1, ["wh_dlc07_skill_brt_knight_vow"] = 1, ["wh_dlc07_skill_brt_questing_vow"] = 1, ["wh_main_skill_brt_lord_unique_general_barded_warhorse"] = 1}
+creation["wh_main_brt_louen_leoncouer"] = {["wh2_dlc12_skill_brt_hidden_skill_all_bretonnian_vows_king_louen"] = 1, ["wh_dlc07_skill_brt_grail_vow"] = 1, ["wh_dlc07_skill_brt_knight_vow"] = 1, ["wh_dlc07_skill_brt_questing_vow"] = 1, ["wh_main_skill_brt_lord_unique_louen_barded_warhorse"] = 1, ["wh_main_skill_innate_brt_louen_leoncouer"] = 1}
+creation["wh_main_brt_paladin"] = {["wh2_main_skill_all_dummy_agent_actions_brt_paladin"] = 1, ["wh_main_skill_brt_champion_unique_paladin_barded_warhorse"] = 1}
+creation["wh_main_chs_archaon"] = {["wh3_dlc20_skill_authority_und_lord"] = 2, ["wh3_dlc20_skill_magic_searing_doom_spirit_leech"] = 1, ["wh_main_skill_innate_chs_archaon_the_everchosen"] = 1}
+creation["wh_main_chs_chaos_sorcerer_death"] = {["wh2_main_skill_all_dummy_agent_actions_chs_sorcerer"] = 1, ["wh3_dlc20_skill_authority_und_hero_wizard"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh_main_chs_chaos_sorcerer_fire"] = {["wh2_main_skill_all_dummy_agent_actions_chs_sorcerer"] = 1, ["wh3_dlc20_skill_authority_und_hero_wizard"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh_main_chs_chaos_sorcerer_metal"] = {["wh2_main_skill_all_dummy_agent_actions_chs_sorcerer"] = 1, ["wh3_dlc20_skill_authority_und_hero_wizard"] = 1, ["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1}
+creation["wh_main_chs_exalted_hero"] = {["wh2_main_skill_all_dummy_agent_actions_chs_exalted_hero"] = 1, ["wh3_dlc20_skill_authority_und_hero"] = 1}
+creation["wh_main_chs_lord"] = {["wh3_dlc20_skill_authority_und_lord"] = 1}
+creation["wh_main_chs_lord_of_change"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh3_dlc24_skill_innate_chs_sarthorael_the_everwatcher"] = 1, ["wh3_main_skill_tze_generic_hates_nurgle"] = 1}
+creation["wh_main_dwf_master_engineer"] = {["wh2_main_skill_all_dummy_agent_actions_dwf_master_engineer"] = 1}
+creation["wh_main_dwf_runesmith"] = {["wh2_dlc17_skill_dwf_runesmith_starting_runes_hidden"] = 1, ["wh2_main_skill_all_dummy_agent_actions_dwf_runesmith"] = 1}
+creation["wh_main_dwf_thane"] = {["wh2_main_skill_all_dummy_agent_actions_dwf_thane"] = 1}
+creation["wh_main_dwf_thorgrim_grudgebearer"] = {["wh_main_skill_innate_dwf_thorgrim_grudgebearer"] = 1}
+creation["wh_main_dwf_ungrim_ironfist"] = {["wh_dlc08_skill_ability_dummy_deathblow"] = 1, ["wh_main_skill_innate_dwf_ungrim_ironfist"] = 1}
+creation["wh_main_emp_balthasar_gelt"] = {["wh2_main_skill_all_magic_metal_dummy_searing_doom_plague_of_rust"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1, ["wh_main_skill_innate_emp_balthasar_gelt"] = 1}
+creation["wh_main_emp_bright_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh_main_emp_captain"] = {["wh2_main_skill_all_dummy_agent_actions_emp_captain"] = 1}
+creation["wh_main_emp_celestial_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1, ["wh_main_skill_all_magic_heavens_dummy_harmonic_convergence"] = 1}
+creation["wh_main_emp_karl_franz"] = {["wh_main_skill_innate_emp_karl_franz"] = 1}
+creation["wh_main_emp_light_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh3_dlc25_skill_node_emp_wizard_unique_arcane_essays"] = 1, ["wh_main_skill_all_magic_light_dummy_shems_burning_gaze"] = 1}
+creation["wh_main_emp_warrior_priest"] = {["wh2_main_skill_all_dummy_agent_actions_emp_warrior_priest"] = 1, ["wh_main_skill_emp_dignitary_unique_warrior_priest_hammer_of_sigmar"] = 1}
+creation["wh_main_emp_witch_hunter"] = {["wh2_main_skill_all_dummy_agent_actions_emp_witch_hunter"] = 1}
+creation["wh_main_grn_azhag_the_slaughterer"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1, ["wh3_dlc26_skill_grn_azhag_unique_scrap"] = 1, ["wh3_dlc26_skill_grn_azhag_waaagh_units"] = 1, ["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1, ["wh_main_skill_innate_grn_azhag_the_slaughterer"] = 1}
+creation["wh_main_grn_goblin_big_boss"] = {["wh2_main_skill_all_dummy_agent_actions_grn_goblin_big_boss"] = 1}
+creation["wh_main_grn_goblin_great_shaman"] = {["wh2_main_skill_grn_magic_little_waaagh_dummy_sneaky_stabbin_vindicative_glare"] = 1, ["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1}
+creation["wh_main_grn_grimgor_ironhide"] = {["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1, ["wh3_dlc26_skill_grn_grimgor_unique_scrap"] = 1, ["wh3_dlc26_skill_grn_grimgor_waaagh_units"] = 1, ["wh_main_skill_innate_grn_grimgor_ironhide"] = 1}
+creation["wh_main_grn_night_goblin_shaman"] = {["wh2_main_skill_all_dummy_agent_actions_grn_shaman"] = 1, ["wh_main_skill_grn_magic_little_waaagh_dummy_sneaky_stabbin"] = 1}
+creation["wh_main_grn_orc_shaman"] = {["wh2_main_skill_all_dummy_agent_actions_grn_shaman"] = 1, ["wh_main_skill_grn_magic_big_waaagh_dummy_gaze_of_mork"] = 1}
+creation["wh_main_grn_orc_warboss"] = {["wh3_dlc26_skill_grn_da_plan_tactic_slots"] = 1}
+creation["wh_main_nor_chaos_sorcerer_metal"] = {["wh2_main_skill_all_dummy_agent_actions_chs_sorcerer"] = 1, ["wh_main_skill_all_magic_metal_dummy_searing_doom"] = 1}
+creation["wh_main_nor_marauder_chieftain"] = {["wh_dlc08_skill_nor_chieftain_enable_rage"] = 1}
+creation["wh_main_teb_bright_wizard"] = {["wh2_main_skill_all_dummy_agent_actions_emp_battle_wizard"] = 1, ["wh_main_skill_all_magic_fire_dummy_fireball"] = 1}
+creation["wh_main_teb_captain"] = {["wh2_main_skill_all_dummy_agent_actions_emp_captain"] = 1}
+creation["wh_main_vmp_banshee"] = {["wh2_main_skill_all_dummy_agent_actions_vmp_banshee"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_banshee"] = 1}
+creation["wh_main_vmp_heinrich_kemmler"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1, ["wh3_dlc29_skill_vmp_lord_unique_necromancer_raising_dead_nag"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_leading_dead"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_raising_dead"] = 1, ["wh_main_skill_innate_vmp_heinrich_kemmler"] = 1, ["wh_main_skill_vmp_all_unique_master_of_the_dead"] = 1}
+creation["wh_main_vmp_lord"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1}
+creation["wh_main_vmp_mannfred_von_carstein"] = {["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1, ["wh_main_skill_innate_vmp_mannfred_von_carstein"] = 1, ["wh_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek"] = 1}
+creation["wh_main_vmp_master_necromancer"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1, ["wh3_dlc29_skill_vmp_lord_unique_necromancer_raising_dead_nag"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_leading_dead"] = 1, ["wh_dlc08_skill_vmp_lord_unique_necromancer_raising_dead"] = 1, ["wh_main_skill_vmp_all_unique_master_of_the_dead"] = 1}
+creation["wh_main_vmp_necromancer"] = {["wh2_main_skill_all_dummy_agent_actions_vmp_necromancer"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_necromancer"] = 1, ["wh_main_skill_vmp_all_unique_master_of_the_dead"] = 1, ["wh_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek"] = 1}
+creation["wh_main_vmp_vampire_death"] = {["wh2_main_skill_all_dummy_agent_actions_vmp_vampire"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_vmp_dignitary"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
+creation["wh_main_vmp_wight_king"] = {["wh2_main_skill_all_dummy_agent_actions_vmp_wight_king"] = 1}
+creation["wh_pro01_dwf_grombrindal"] = {["wh_pro01_skill_innate_dwf_grombrindal"] = 1}
+creation["wh_pro02_vmp_isabella_von_carstein"] = {["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1, ["wh_pro02_skill_innate_vmp_isabella"] = 1}
+creation["wh_pro02_vmp_isabella_von_carstein_hero"] = {["wh2_main_skill_all_immortality_hero"] = 1, ["wh2_main_skill_vmp_magic_vampires_dummy_invocation_of_nehek_danse_macabre"] = 1, ["wh3_main_skill_all_dummy_agent_actions_vmp_isabella"] = 1, ["wh_pro02_skill_innate_vmp_isabella"] = 1}
 for _, k in ipairs({
   "w3_dlc29_skill_tmb_dignitary_unique_tomb_herald_skeletal_steed",
   "wh2_dlc04_skill_vmp_lord_unique_helman_ghorst_battle_1",

@@ -52,7 +52,8 @@ function faction:subculture() return "wh_main_sc_vmp_vampire_counts" end
 -- A Neferata-like rank 24 lord. Free: auto-unlocked mounts / Army of Renown / uniques, the innate
 -- trait, a creation-point skill, a script-granted skill, a hidden row, a modded top-row skill.
 -- Bought: dark_pact (top row), battle_1, campaign_2, faction_locked (auto only for another
--- faction), modded_row (modded, not top row). zombie_dragon was lost to the old version.
+-- faction), modded_row (modded, not top row), other_lords_spell (free only for another subtype).
+-- zombie_dragon is missing (auto-unlock the engine never granted): the mod must leave it alone.
 SKILL_DATA = {
   auto = {
     hellsteed = { {1, 9, "", "", ""} },
@@ -62,7 +63,7 @@ SKILL_DATA = {
     unique_1 = { {1, 11, "", "", ""}, {1, 11, "", "wh_main_sc_vmp_vampire_counts", ""} },
     faction_locked = { {1, 2, "wh_main_vmp_schwartzhafen", "", ""} },
   },
-  creation = { creation_skill = 1 },
+  creation = { wh_main_emp_lord = { creation_skill = 1 }, other_lord = { other_lords_spell = 1 } },
   vanilla = {},
   scripted = { immortality = true },
 }
@@ -83,6 +84,7 @@ skills = {
   { key = "unspent", level = 0, indent = 2, bg = false },
   { key = "modded_top", level = 1, indent = 0, bg = false },
   { key = "modded_row", level = 2, indent = 2, bg = false },
+  { key = "other_lords_spell", level = 1, indent = 3, bg = false },
 }
 for _, s in ipairs(skills) do
   if not s.key:find("^modded") then SKILL_DATA.vanilla[s.key] = true end
@@ -253,10 +255,18 @@ def main() -> int:
         check(lua.eval("cleared") is True, "pending skill choices cleared")
         removed = dict(lua.eval("removed").items())
         check(
-            removed == {"dark_pact": 1, "battle_1": 3, "campaign_2": 2, "faction_locked": 1, "modded_row": 2},
+            removed
+            == {
+                "dark_pact": 1,
+                "battle_1": 3,
+                "campaign_2": 2,
+                "faction_locked": 1,
+                "modded_row": 2,
+                "other_lords_spell": 1,
+            },
             f"only purchased levels removed (got {removed})",
         )
-        check(lua.eval("points") == 3 + 9, "9 points refunded")
+        check(lua.eval("points") == 3 + 10, "10 points refunded")
         for key, lvl in [
             ("hellsteed", 1),
             ("army_of_renown", 2),
@@ -267,16 +277,17 @@ def main() -> int:
             ("hidden_row", 1),
             ("modded_top", 1),
             ("mentor", 0),
+            ("zombie_dragon", 0),
         ]:
             check(lua.eval(f"level('{key}')") == lvl, f"{key} kept at level {lvl}")
         added = dict(lua.eval("added").items())
-        check(added == {"zombie_dragon": 1}, f"missing auto-unlock zombie_dragon re-unlocked (got {added})")
+        check(added == {}, f"nothing added (got {added})")
         check(lua.eval("money()") == 4000, "1000 gold charged")
         check(lua.eval("used()") is True, "used flag saved")
         check(lua.eval("closed_panel") == "character_details_panel", "panel closed after respec")
         lua.execute("run_callbacks()")
         check(
-            any("after respec 42: 12 points (expected 12)" in line for line in g.mock_log.values()),
+            any("after respec 42: 13 points (expected 13)" in line for line in g.mock_log.values()),
             "debug check logs points after the respec",
         )
 
@@ -294,7 +305,6 @@ def main() -> int:
         check(lua.eval("find_button()").state == "active", "still active after use when unlimited")
         lua.execute("click('one_click_respec_button'); click('button_tick')")
         check(lua.eval("level('battle_1')") == 0 and lua.eval("money()") == 5000, "two free respecs")
-        check(lua.eval("added").zombie_dragon == 1, "auto-unlock re-added only once")
 
         print("button state:")
         lua = fresh(script)
@@ -302,18 +312,11 @@ def main() -> int:
         check(lua.eval("find_button()").state == "inactive", "inactive when too poor")
         lua = fresh(script)
         lua.execute(
-            "for _, s in ipairs(skills) do if s.key:find('^dark_pact') or s.key:find('^battle')"
-            " or s.key:find('^campaign') or s.key:find('^faction') or s.key == 'modded_row' then s.level = 0 end end;"
-            " find_skill_level = nil; skills[2].level = 1; open_panel()"
+            "for _, s in ipairs(skills) do if s.key == 'dark_pact' or s.key:find('^battle')"
+            " or s.key:find('^campaign') or s.key:find('^faction') or s.key == 'modded_row'"
+            " or s.key == 'other_lords_spell' then s.level = 0 end end; open_panel()"
         )
-        check(lua.eval("find_button()").state == "inactive", "inactive with nothing to refund or restore")
-        lua = fresh(script)
-        lua.execute(
-            "for _, s in ipairs(skills) do if s.key:find('^dark_pact') or s.key:find('^battle')"
-            " or s.key:find('^campaign') or s.key:find('^faction') or s.key == 'modded_row' then s.level = 0 end end;"
-            " open_panel()"
-        )
-        check(lua.eval("find_button()").state == "active", "active when only a lost auto-unlock needs restoring")
+        check(lua.eval("find_button()").state == "inactive", "inactive with nothing to refund")
 
         print("generated skill data loads:")
         lua = luajit21.LuaRuntime()
