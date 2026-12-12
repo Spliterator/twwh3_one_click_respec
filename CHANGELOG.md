@@ -12,6 +12,11 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-12
+
+### Added
+- The mod's page in the Mod Configuration Tool shows its version ("Current Version").
+
 ## [0.1.0] - 2026-12-07
 
 ### Added

@@ -6,6 +6,14 @@ end
 local mod = get_mct():register_mod("one_click_respec")
 mod:set_title("One Click Respec")
 mod:set_author("Kevin")
+
+-- Shown as "Current Version" on the mod's MCT page. tools/deploy.py stamps @VERSION@ from
+-- pyproject.toml; MCT also wants a number, so that's major*10000 + minor*100 + patch.
+local version = "@VERSION@"
+local major, minor, patch = version:match("^(%d+)%.(%d+)%.(%d+)")
+if mod.set_version then
+    mod:set_version(major and (major * 10000 + minor * 100 + patch) or 0, version)
+end
 mod:set_description(
     "Adds a button to the character skills panel that refunds every spent skill point. "
         .. "Unlike the game's own reset, the character is not wounded."
