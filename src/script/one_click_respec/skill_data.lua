@@ -792,14 +792,14 @@ auto["wh_pro02_skill_vmp_lord_unique_isabella_hellsteed"] = {{1, 9}}
 creation["wh2_dlc09_skv_tretch_craventail"] = {["wh2_dlc09_skill_innate_skv_tretch_craventail"] = 1}
 creation["wh2_dlc09_tmb_arkhan"] = {["wh2_dlc09_skill_innate_tmb_arkhan"] = 1, ["wh2_dlc09_skill_tmb_arkhan_hidden"] = 1, ["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
 creation["wh2_dlc09_tmb_khalida"] = {["wh2_dlc09_skill_innate_tmb_khalida"] = 1, ["wh2_dlc09_skill_tmb_khalida_hidden"] = 1}
-creation["wh2_dlc09_tmb_khatep"] = {["wh2_dlc09_skill_innate_tmb_khatep"] = 1, ["wh2_dlc09_skill_tmb_khatep_hidden"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1}
+creation["wh2_dlc09_tmb_khatep"] = {["wh2_dlc09_skill_innate_tmb_khatep"] = 1, ["wh2_dlc09_skill_tmb_khatep_hidden"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_neru"] = 1}
 creation["wh2_dlc09_tmb_liche_priest_death"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1, ["wh_main_skill_all_magic_death_dummy_spirit_leech"] = 1}
 creation["wh2_dlc09_tmb_liche_priest_light"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1, ["wh_main_skill_all_magic_light_dummy_shems_burning_gaze"] = 1}
-creation["wh2_dlc09_tmb_liche_priest_nehekhara"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1}
+creation["wh2_dlc09_tmb_liche_priest_nehekhara"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_neru"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1}
 creation["wh2_dlc09_tmb_liche_priest_shadow"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1, ["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
 creation["wh2_dlc09_tmb_necrotect"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_necrotect"] = 1}
 creation["wh2_dlc09_tmb_necrotect_ritual"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_necrotect_ritual"] = 1}
-creation["wh2_dlc09_tmb_settra"] = {["wh2_dlc09_skill_innate_tmb_settra"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1, ["wh2_dlc09_skill_tmb_settra_hidden"] = 1}
+creation["wh2_dlc09_tmb_settra"] = {["wh2_dlc09_skill_innate_tmb_settra"] = 1, ["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_neru"] = 1, ["wh2_dlc09_skill_tmb_settra_hidden"] = 1}
 creation["wh2_dlc09_tmb_tomb_king"] = {["wh2_dlc09_skill_tmb_hidden_king_title"] = 1}
 creation["wh2_dlc09_tmb_tomb_king_alkhazzar_ii"] = {["wh2_dlc09_skill_innate_tmb_dynasty_alkhazzar_ii"] = 1, ["wh2_dlc09_skill_tmb_dummy_immortality"] = 1}
 creation["wh2_dlc09_tmb_tomb_king_lahmizzash"] = {["wh2_dlc09_skill_innate_tmb_dynasty_lahmizzash"] = 1, ["wh2_dlc09_skill_tmb_dummy_immortality"] = 1}
@@ -1118,7 +1118,7 @@ creation["wh3_dlc29_skv_verminlord_warbringer"] = {["wh3_dlc29_skill_magic_vermi
 creation["wh3_dlc29_skv_verminlord_warpseer"] = {["wh3_dlc29_skill_magic_verminlord_warpseer_dummy"] = 1}
 creation["wh3_dlc29_tmb_liche_high_priest_death"] = {["wh2_main_skill_all_magic_death_dummy_spirit_leech_aspect_of_the_dreadknight"] = 1}
 creation["wh3_dlc29_tmb_liche_high_priest_light"] = {["wh_main_skill_all_magic_light_dummy_shems_burning_gaze"] = 1}
-creation["wh3_dlc29_tmb_liche_high_priest_nehekhara"] = {["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades"] = 1}
+creation["wh3_dlc29_tmb_liche_high_priest_nehekhara"] = {["wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_neru"] = 1}
 creation["wh3_dlc29_tmb_liche_high_priest_shadow"] = {["wh_dlc05_skill_magic_shadow_mystifying_miasma_dummy"] = 1}
 creation["wh3_dlc29_tmb_liche_high_priest_undeath"] = {["wh3_dlc29_skill_undeath_magic_lord_dummy"] = 1}
 creation["wh3_dlc29_tmb_liche_priest_undeath"] = {["wh2_dlc09_skill_all_dummy_agent_actions_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_all_dummy_agent_actions_nag_tmb_liche_priest"] = 1, ["wh3_dlc29_skill_nag_magic_undeath_dummy_morkharn_breath_of_darkness"] = 1}
@@ -1468,7 +1468,7 @@ for _, k in ipairs({
   "wh2_dlc09_skill_tmb_nehekhara_lore_6_usekhps_incantation_of_desiccation_lord",
   "wh2_dlc09_skill_tmb_nehekhara_lore_7_sakhmets_incantation_of_the_skullstorm",
   "wh2_dlc09_skill_tmb_nehekhara_lore_7_sakhmets_incantation_of_the_skullstorm_lord",
-  "wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades",
+  "wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_neru",
   "wh2_dlc09_skill_tmb_personal_10",
   "wh2_dlc09_skill_tmb_personal_10_arkhan",
   "wh2_dlc09_skill_tmb_personal_5",
@@ -1761,6 +1761,7 @@ for _, k in ipairs({
   "wh2_dlc11_skill_cst_lokhir_unique_5",
   "wh2_dlc11_skill_cst_lord_crime_0",
   "wh2_dlc11_skill_cst_lord_crime_1",
+  "wh2_dlc11_skill_cst_lord_crime_1_nag",
   "wh2_dlc11_skill_cst_lord_crime_2",
   "wh2_dlc11_skill_cst_lord_crime_2_sword",
   "wh2_dlc11_skill_cst_lord_crime_3",
@@ -6058,6 +6059,7 @@ for _, k in ipairs({
   "wh3_main_skill_ksl_ataman_support_orthodoxy_capstone",
   "wh3_main_skill_ksl_ataman_support_orthodoxy_middle",
   "wh3_main_skill_ksl_ataman_support_orthodoxy_start",
+  "wh3_main_skill_ksl_ataman_unique_1",
   "wh3_main_skill_ksl_ataman_unique_2",
   "wh3_main_skill_ksl_ataman_unique_3",
   "wh3_main_skill_ksl_ataman_unique_topline_1",
@@ -7236,6 +7238,7 @@ for _, k in ipairs({
   "wh_main_skill_innate_all_easily_distracted",
   "wh_main_skill_innate_all_easily_trapped",
   "wh_main_skill_innate_all_honourable",
+  "wh_main_skill_innate_all_intelligent",
   "wh_main_skill_innate_all_maimed_arm",
   "wh_main_skill_innate_all_maimed_leg",
   "wh_main_skill_innate_all_melancholic",

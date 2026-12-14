@@ -37,7 +37,10 @@ TABLES = [
     "character_skill_node_set_items_tables",
 ]
 SCRIPT_PACKS = ["data_script.pack", "data.pack"]
-GRANT_CALL = re.compile(r"(add_skill|character_details_add_skill_point|force_add_skill)\s*\(")
+GRANT_CALL = re.compile(
+    r"(add_skill|character_details_add_skill_point|force_add_skill"
+    r"|character_details_pick_random_background_skill)\s*\("
+)
 # Karak Eight Peaks gives its starting heroes ordinary purchasable skills; don't protect those.
 GRANT_SCRIPT_EXCLUDE = {"wh_dlc06_karak_eight_peaks.lua"}
 

@@ -131,7 +131,7 @@ local skill_data = load_skill_data()
     or { auto = {}, creation = {}, vanilla = {}, scripted = {}, missing = true }
 
 -- The level the engine has raised this skill to for free by the character's current rank
--- (rows are {level, rank}: "on reaching rank, upgrade the skill to level").
+-- (rows are {level, rank}; the game's table counts ranks from 0, so 17 means "on reaching rank 18").
 local function auto_levels(character, key)
     local rows = skill_data.auto[key]
     if not rows then
@@ -139,7 +139,7 @@ local function auto_levels(character, key)
     end
     local rank, best = character:rank(), 0
     for _, row in ipairs(rows) do
-        if row[2] <= rank and row[1] > best then
+        if row[2] < rank and row[1] > best then
             best = row[1]
         end
     end

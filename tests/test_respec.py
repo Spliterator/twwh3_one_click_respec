@@ -191,19 +191,20 @@ def test_real_characters_get_back_one_point_per_rank_gained(subtype, rank, point
         assert levels(lua)[key] == before[key], f"{key} comes with a rank, so it stays"
 
 
-COUNTS_FROM_0 = pytest.mark.xfail(
-    strict=True,
-    reason="BUG: skill_data's ranks count from 0, so a level is counted as free one rank too early",
-)
-
-
-@pytest.mark.parametrize("rank", [10, pytest.param(17, marks=COUNTS_FROM_0)])
+@pytest.mark.parametrize("rank", [10, 17])
 def test_a_level_is_not_free_before_the_rank_that_grants_it(rank):
     # recorded_skills.txt: the Red Duke at rank 17 does not have his zombie dragon, and the game's table
     # says 17 for it. (The RPFM schema notes the same: "Counts from 0".) So at rank 17 it isn't free.
     lua = start(f"rank = {rank}; set_level('zombie_dragon', 1)")
     respec(lua)
     assert levels(lua)["zombie_dragon"] == 0
+
+
+def test_a_level_is_free_from_the_rank_that_grants_it():
+    # Table value 17, counted from 0, is rank 18 in the game.
+    lua = start("rank = 18; set_level('zombie_dragon', 1)")
+    respec(lua)
+    assert levels(lua)["zombie_dragon"] == 1
 
 
 # Other files -----------------------------------------------------------------
@@ -215,6 +216,14 @@ def test_generated_skill_data_has_the_skills_that_were_once_lost():
     assert sorted(tuple(row.values()) for row in renown.values()) == [(1, 9), (2, 19), (3, 29)]
     assert data.scripted["wh2_main_skill_all_immortality_lord"]
     assert data.vanilla["wh_main_skill_vmp_lord_battle_dark_pact"]
+
+
+def test_random_innate_traits_are_protected():
+    # wh3_campaign_innate_trait_reset.lua gives vampire lords these. The patch of 2026-12-08 changed the call
+    # it uses, and the generator silently stopped finding them.
+    data = testing.run_file(testing.new_lua(), SRC / "one_click_respec" / "skill_data.lua")
+    assert data.scripted["wh2_main_skill_innate_all_cunning"]
+    assert data.scripted["wh3_dlc29_skill_innate_vmp_gravebinder"]
 
 
 def test_settings_page_offers_the_settings_the_mod_reads_with_the_same_defaults():

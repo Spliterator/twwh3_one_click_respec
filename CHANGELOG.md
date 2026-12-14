@@ -12,6 +12,12 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-14
+
+### Fixed
+- A level that comes free with a rank (mounts, Army of Renown) was already treated as free one rank too early.
+- Skill data updated for the game patch of 2026-12-08.
+
 ## [0.2.0] - 2026-12-13
 
 ### Changed
