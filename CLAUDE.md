@@ -7,13 +7,15 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 - `src/` is the pack contents. `script/campaign/mod/one_click_respec.lua` is the mod;
   `script/mct/settings/one_click_respec.lua` is the MCT page (groovy_mct). Keep the option keys in step
   with `DEFAULTS` in the mod script.
-- `tools/deploy.py` builds `dist/one_click_respec.pack` (stamps `@VERSION@` from pyproject.toml) and
+- `tools/wh3.py deploy` builds `dist/one_click_respec.pack` (stamps `@VERSION@` from pyproject.toml) and
   copies it plus `assets/one_click_respec.png` to `H:\SteamLibrary\steamapps\common\Total War WARHAMMER III\data`.
   `--build-only` skips the copy. It never edits launcher settings; the user enables the mod there.
-- `tools/mock_test.py` runs the script under LuaJIT (lupa) against a mocked game. Run it after changes.
-- `tools/packls.py` lists and extracts game packs (handles zstd-compressed entries), for reading
+- `python -m pytest` runs the script under LuaJIT (lupa) against a mocked game, and against skill lists
+  recorded in-game (`tests/recorded_skills.txt`). Run it after changes.
+- `tools/wh3.py list` and `extract` look inside game packs, for reading
   vanilla scripts and UI layouts (`data_script.pack`/`data.pack` for Lua, `ui3.pack` for twui.xml).
-- Python: 3.13, packages (zstandard, lupa, pillow).
+- `tools/wh3.py` runs the tools all WH3 mods share, in `../twwh3_tools`.
+- Python: 3.13, packages (zstandard, lupa, pillow, pytest).
 
 ## How it works / findings (game build of 2026-11-03)
 - Vanilla now has its own "Reset all skill points" button (`reset_buttons_holder > button_stats_reset_all`,
@@ -38,7 +40,7 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
   Never touched: background skills, indent >= 7, skills vanilla campaign scripts grant (`scripted`),
   and modded (non-vanilla) skills on indent 0.
 - `tools/gen_skill_data.py` regenerates skill_data.lua from db.pack + vanilla scripts using the RPFM
-  schema (`reference/schema_wh3.ron`, auto-downloaded). `tools/dbtable.py` decodes db tables.
+  schema (`reference/schema_wh3.ron`, auto-downloaded). The shared tools decode the db tables.
   Rerun it after patches. Karak Eight Peaks' script is excluded (it grants normal purchasable skills).
 - Don't re-add "missing" skills: `cm:add_skill(..., true, true)` on Queen Bee/Grave Ward silently did
   nothing (they were never free anyway).

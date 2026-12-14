@@ -1,10 +1,10 @@
 # Changelog
 
 Release steps:
-1. Run `tools/mock_test.py`; test in-game (see CLAUDE.md) when the PC is free.
+1. Run `python -m pytest`; test in-game (see CLAUDE.md) when the PC is free.
    After a game patch that changes skill trees, rerun `tools/gen_skill_data.py` first.
 2. Bump `version` in `pyproject.toml`; move the Unreleased notes under `## [X.Y.Z] - YYYY-MM-DD`.
-3. `tools/deploy.py` (builds `dist/one_click_respec.pack` and copies it to the game's `data` folder).
+3. `tools/wh3.py deploy` with the game closed (builds `dist/one_click_respec.pack` and copies it to the game's `data` folder).
 4. Commit as `<summary> (X.Y.Z)` and tag: `git tag -a vX.Y.Z -m "vX.Y.Z"`.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project

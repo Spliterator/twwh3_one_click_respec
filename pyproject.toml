@@ -3,5 +3,14 @@ name = "twwh3-one-click-respec"
 version = "0.2.0"
 description = "Total War: Warhammer III mod: one-click skill respec without the wound penalty"
 requires-python = ">=3.13"
-# tools only (the mod itself is Lua): pack reading/building and the mock test
-dependencies = ["zstandard", "lupa"]
+# tools only (the mod itself is Lua): the shared twwh3_tools, the skill data generator and the tests
+dependencies = ["zstandard", "lupa", "pillow"]
+
+# for `tools/wh3.py deploy`, from the shared twwh3_tools
+[tool.twwh3]
+pack = "one_click_respec.pack"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# LuaJIT uses Windows exceptions internally; faulthandler would print a scary trace for each one
+addopts = "-p no:faulthandler"

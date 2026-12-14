@@ -24,17 +24,12 @@ import argparse
 import os
 import re
 import sys
-import urllib.request
 from typing import Any
 
-from dbtable import load_schema_fields, read_table
-from packls import decompress, read_index
+from wh3 import ROOT, dbtable, deploy, pack
 
-ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SCHEMA = os.path.join(ROOT, "reference", "schema_wh3.ron")
-SCHEMA_URL = "https://raw.githubusercontent.com/Frodo45127/rpfm-schemas/master/schema_wh3.ron"
 OUT = os.path.join(ROOT, "src", "script", "one_click_respec", "skill_data.lua")
-DEFAULT_GAME_DIR = r"H:\SteamLibrary\steamapps\common\Total War WARHAMMER III"
 TABLES = [
     "character_skills_to_level_reached_criterias_tables",
     "character_skill_nodes_tables",
@@ -47,36 +42,22 @@ GRANT_CALL = re.compile(r"(add_skill|character_details_add_skill_point|force_add
 GRANT_SCRIPT_EXCLUDE = {"wh_dlc06_karak_eight_peaks.lua"}
 
 
-def read_db_tables(pack_path: str, schema_text: str) -> dict[str, list[dict[str, Any]]]:
-    out: dict[str, list[dict[str, Any]]] = {t: [] for t in TABLES}
-    with open(pack_path, "rb") as f:
-        for name, off, size, comp in read_index(f):
-            parts = name.split("\\")
-            if len(parts) != 3 or parts[0] != "db" or parts[1] not in out:
-                continue
-            f.seek(off)
-            raw = f.read(size)
-            data = decompress(raw) if comp else raw
-            out[parts[1]] += read_table(data, load_schema_fields(schema_text, parts[1]))
-    return out
-
-
 def scripted_skills(data_dir: str, vanilla: set[str]) -> set[str]:
     """Skill keys quoted in vanilla campaign scripts that grant skills."""
     found: set[str] = set()
-    for pack in SCRIPT_PACKS:
-        with open(os.path.join(data_dir, pack), "rb") as f:
-            for name, off, size, comp in read_index(f):
-                base = name.split("\\")[-1]
-                if not name.startswith("script\\campaign") or not name.endswith(".lua"):
-                    continue
-                if base in GRANT_SCRIPT_EXCLUDE:
-                    continue
-                f.seek(off)
-                raw = f.read(size)
-                text = (decompress(raw) if comp else raw).decode("utf-8", "replace")
-                if GRANT_CALL.search(text):
-                    found |= set(re.findall(r'"([a-z0-9_]+)"', text)) & vanilla
+
+    def may_grant(name: str) -> bool:
+        return (
+            name.startswith("script\\campaign")
+            and name.endswith(".lua")
+            and name.split("\\")[-1] not in GRANT_SCRIPT_EXCLUDE
+        )
+
+    for pack_name in SCRIPT_PACKS:
+        for _, data in pack.read_files(os.path.join(data_dir, pack_name), may_grant):
+            text = data.decode("utf-8", "replace")
+            if GRANT_CALL.search(text):
+                found |= set(re.findall(r'"([a-z0-9_]+)"', text)) & vanilla
     return found
 
 
@@ -86,17 +67,10 @@ def lua_str(s: str) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--game-dir", default=os.environ.get("TWWH3_DIR", DEFAULT_GAME_DIR))
+    ap.add_argument("--game-dir", default=deploy.DEFAULT_GAME_DIR)
     args = ap.parse_args()
 
-    if not os.path.exists(SCHEMA):
-        os.makedirs(os.path.dirname(SCHEMA), exist_ok=True)
-        print("downloading", SCHEMA_URL)
-        urllib.request.urlretrieve(SCHEMA_URL, SCHEMA)
-    with open(SCHEMA, encoding="utf-8") as f:
-        schema_text = f.read()
-
-    tables = read_db_tables(os.path.join(args.game_dir, "data", "db.pack"), schema_text)
+    tables = dbtable.read_game_tables(args.game_dir, SCHEMA, TABLES)
 
     auto: dict[str, list[tuple[int, int]]] = {}
     for row in tables["character_skills_to_level_reached_criterias_tables"]:

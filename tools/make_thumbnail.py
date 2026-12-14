@@ -6,23 +6,11 @@ usage: make_thumbnail.py
 import math
 import os
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
+from wh3 import ROOT, thumbnail
 
-ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 OUT = os.path.join(ROOT, "assets", "one_click_respec.png")
-S = 4  # supersample
-W = 256 * S
-GOLD = (222, 178, 92)
-GOLD_DARK = (110, 76, 30)
-
-
-def font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
-    for name in ("georgiab.ttf", "timesbd.ttf", "arialbd.ttf"):
-        try:
-            return ImageFont.truetype(name, size)
-        except OSError:
-            continue
-    return ImageFont.load_default()
+S, W, GOLD, GOLD_DARK = thumbnail.S, thumbnail.W, thumbnail.GOLD, thumbnail.GOLD_DARK
 
 
 def arrow_arc(
@@ -50,19 +38,15 @@ def main() -> None:
             (W / 2 - r, W * 0.42 - r, W / 2 + r, W * 0.42 + r),
             fill=(24 + c, 12 + c // 4, 10 + c // 5),
         )
-    d.rounded_rectangle(
-        (6 * S, 6 * S, W - 6 * S, W - 6 * S), radius=24 * S, outline=GOLD_DARK, width=6 * S
-    )
+    thumbnail.border(d)
     cx, cy, r = W / 2, W * 0.40, 62 * S
     arrow_arc(d, cx, cy, r, 200, 340)
     arrow_arc(d, cx, cy, r, 20, 160)
-    f = font(64 * S)
+    f = thumbnail.font(64 * S)
     d.text((cx, cy), "1", font=f, fill=GOLD, anchor="mm")
-    f2 = font(30 * S)
+    f2 = thumbnail.font(30 * S)
     d.text((cx, W * 0.80), "RESPEC", font=f2, fill=GOLD, anchor="mm")
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    img.resize((256, 256), Image.Resampling.LANCZOS).save(OUT)
-    print("wrote", OUT)
+    thumbnail.save(img, OUT)
 
 
 if __name__ == "__main__":
