@@ -7,7 +7,7 @@
 --   * Skill commands are queued, so the skill list still shows the old levels right after: seen in-game.
 --   * The vanilla reset button can make itself visible again: read in its layout. Adopt keeps it hidden:
 --     confirmed in-game 2026-12-13.
---   * ClearAllSkillChoices drops unconfirmed choices: assumed, vanilla's undo button uses it.
+--   * ClearAllSkillChoices drops unconfirmed choices: assumed.
 
 out = function(s) table.insert(mock_log, s) end
 mock_log = {}
