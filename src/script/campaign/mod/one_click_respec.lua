@@ -3,6 +3,7 @@
 -- Adds a button next to the skill points counter in the character details panel. Clicking it
 -- (and confirming) refunds every skill point the character has spent. Unlike the game's own
 -- "Reset all skill points" button, the character is NOT wounded and it works on any lord or hero.
+-- The game's own button is hidden, so it can't be clicked by mistake.
 -- A cost and a once-per-character limit can be switched on in MCT.
 --
 -- How the reset works:
@@ -24,6 +25,7 @@ local MOD_KEY = "one_click_respec"
 local VERSION = "@VERSION@"
 local LOG_PATH = "one_click_respec_log.txt"
 local BUTTON_ID = "one_click_respec_button"
+local HIDDEN_ID = "one_click_respec_hidden"
 local DIALOG_ID = "one_click_respec_confirm"
 local TRIGGER_PREFIX = "one_click_respec:"
 local USED_PREFIX = "one_click_respec_used_"
@@ -298,7 +300,7 @@ local function get_or_create_button()
     button = UIComponent(holder:CreateComponent(BUTTON_ID, "ui/templates/round_small_button"))
     button:SetImagePath(ICON)
 
-    -- Sit just left of the vanilla "reset all" button (or of the reset holder if it's hidden).
+    -- Sit just left of the vanilla "reset all" button's spot (hide_vanilla_button removes it later).
     local anchor = find_uicomponent(holder, "reset_buttons_holder", "button_stats_reset_all")
         or find_uicomponent(holder, "reset_buttons_holder")
     if anchor then
@@ -309,6 +311,22 @@ local function get_or_create_button()
     end
     log("created respec button")
     return button
+end
+
+-- Hides the game's "Reset all skill points" button, which wounds the character. Its layout has a
+-- ContextVisibilitySetter that can undo SetVisible(false), so move it into an invisible parent
+-- instead. Not destroyed, in case the engine still refers to it.
+local function hide_vanilla_button()
+    local holder = find_uicomponent(core:get_ui_root(), "character_details_panel", "skill_pts_holder", "skill_pts")
+    local vanilla = holder and find_uicomponent(holder, "reset_buttons_holder", "button_stats_reset_all")
+    if not vanilla then
+        return -- already moved, or not in this panel
+    end
+    local hidden = find_uicomponent(holder, HIDDEN_ID)
+        or UIComponent(holder:CreateComponent(HIDDEN_ID, "ui/campaign ui/script_dummy"))
+    hidden:SetVisible(false)
+    hidden:Adopt(vanilla:Address())
+    log("hid the vanilla reset button")
 end
 
 local function state_and_tooltip(character)
@@ -345,6 +363,7 @@ local function refresh_button()
     if not button then
         return
     end
+    hide_vanilla_button()
     local character = panel_character()
     if not character then
         button:SetVisible(false)

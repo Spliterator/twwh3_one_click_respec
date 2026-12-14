@@ -12,6 +12,12 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-13
+
+### Changed
+- The game's own "Reset all skill points" button, which wounds the character for 3 turns, is now
+  hidden. The button that undoes unconfirmed skill choices is still there.
+
 ## [0.1.1] - 2026-12-12
 
 ### Added

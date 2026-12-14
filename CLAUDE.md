@@ -19,6 +19,9 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 - Vanilla now has its own "Reset all skill points" button (`reset_buttons_holder > button_stats_reset_all`,
   CCO `ResetAllSkills`), which wounds the character for 3 turns and is blocked for irreplaceable lords.
   The script call `cm:force_reset_skills(char_str)` is a separate engine function.
+- That vanilla button is hidden by `Adopt`ing it into an invisible `script_dummy`: its layout has a
+  `ContextVisibilitySetter` (`IsGovernor == false`) that can undo `SetVisible(false)`. Leave its
+  sibling `button_stats_reset` (undo unconfirmed choices) alone.
 - The engine's `force_reset_skills` wipes rank auto-unlocks (mounts, Army of Renown...) and never
   re-grants them; skill commands are also queued, so `has_skill` right after still sees old state.
   v0.1.0's first build used it and broke free unlocks (and inflated points). Don't go back to it.

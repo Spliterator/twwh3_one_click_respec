@@ -16,7 +16,7 @@ if mod.set_version then
 end
 mod:set_description(
     "Adds a button to the character skills panel that refunds every spent skill point. "
-        .. "Unlike the game's own reset, the character is not wounded."
+        .. "Unlike the game's own reset, the character is not wounded. The game's own reset button is hidden."
 )
 
 local cost = mod:add_new_option("cost", "slider")

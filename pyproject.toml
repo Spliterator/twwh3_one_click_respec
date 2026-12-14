@@ -1,6 +1,6 @@
 [project]
 name = "twwh3-one-click-respec"
-version = "0.1.1"
+version = "0.2.0"
 description = "Total War: Warhammer III mod: one-click skill respec without the wound penalty"
 requires-python = ">=3.13"
 # tools only (the mod itself is Lua): pack reading/building and the mock test

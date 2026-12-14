@@ -168,6 +168,12 @@ function Uic:PropagatePriority() end
 function Uic:LockPriority() end
 function Uic:UnLockPriority() end
 function Uic:Destroy() for i, k in ipairs(self.parent.kids) do if k == self then table.remove(self.parent.kids, i) end end end
+function Uic:Address() return self end
+function Uic:Adopt(kid)
+  for i, k in ipairs(kid.parent.kids) do if k == kid then table.remove(kid.parent.kids, i) end end
+  kid.parent = self
+  table.insert(self.kids, kid)
+end
 function Uic:GetContextObjectId(t) return self.ctx end
 UIComponent = function(u) return u end
 local ui_root = new("root")
@@ -176,7 +182,8 @@ local ccp = new("character_context_parent", cdp); ccp.ctx = "42"
 local holder = new("skill_pts_holder", ccp)
 local sp = new("skill_pts", holder)
 local rbh = new("reset_buttons_holder", sp)
-local van = new("button_stats_reset_all", rbh); van.x, van.y = 500, 300
+undo_button = new("button_stats_reset", rbh)
+local van = new("button_stats_reset_all", rbh); vanilla_button = van; van.x, van.y = 500, 300
 function core:get_ui_root() return ui_root end
 function find_uicomponent(start, ...)
   local cur = start
@@ -190,6 +197,7 @@ function find_uicomponent(start, ...)
   return cur
 end
 function find_button() return find_uicomponent(ui_root, "one_click_respec_button") end
+function shown(u) while u do if not u.visible then return false end u = u.parent end return true end
 function dialog_open() return find_uicomponent(ui_root, "one_click_respec_confirm") ~= nil end
 
 CampaignUI = {}
@@ -239,6 +247,16 @@ def main() -> int:
         check(b is not None, "button created in skill_pts")
         check(b.state == "active", "button active with points spent")
         check(b.x == 500 - 38 - 6, "button placed left of vanilla reset button")
+        check(not lua.eval("shown(vanilla_button)"), "vanilla reset button hidden")
+        check(lua.eval("shown(undo_button)"), "vanilla undo button still shown")
+        # The layout's ContextVisibilitySetter can switch the button back on at any time.
+        lua.execute("vanilla_button:SetVisible(true)")
+        check(not lua.eval("shown(vanilla_button)"), "stays hidden when the engine re-shows it")
+        lua.execute("open_panel()")
+        check(
+            not lua.eval("shown(vanilla_button)") and lua.eval("shown(find_button())"),
+            "still hidden, own button still shown, after a second refresh",
+        )
         lua.execute("click('one_click_respec_button')")
         check(lua.eval("dialog_open()"), "confirm dialog shown")
         lua.execute("click('button_cancel')")
