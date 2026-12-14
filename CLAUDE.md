@@ -3,6 +3,9 @@
 Recreation of DrunkFlamingo's abandoned "One Button Respec" (Workshop 2789896451, crashes since the
 Nov 2026 patch). Written from scratch: the original repo has no license, so don't copy code from it.
 
+Engine findings that hold for any mod are in `../twwh3_tools/skill/twwh3-modding/references/`
+(`engine-findings.md`, `live-testing.md`); only what is about this mod is here.
+
 ## Layout
 - `src/` is the pack contents. `script/campaign/mod/one_click_respec.lua` is the mod;
   `script/mct/settings/one_click_respec.lua` is the MCT page (groovy_mct). Keep the option keys in step
@@ -21,11 +24,11 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 - Vanilla now has its own "Reset all skill points" button (`reset_buttons_holder > button_stats_reset_all`,
   CCO `ResetAllSkills`), which wounds the character for 3 turns and is blocked for irreplaceable lords.
   The script call `cm:force_reset_skills(char_str)` is a separate engine function.
-- That vanilla button is hidden by `Adopt`ing it into an invisible `script_dummy`: its layout has a
-  `ContextVisibilitySetter` (`IsGovernor == false`) that can undo `SetVisible(false)`. Leave its
+- That vanilla button is hidden by `Adopt`ing it into an invisible `script_dummy`, because of the
+  `ContextVisibilitySetter` (`IsGovernor == false`) in its layout. Leave its
   sibling `button_stats_reset` (undo unconfirmed choices) alone.
 - The engine's `force_reset_skills` wipes rank auto-unlocks (mounts, Army of Renown...) and never
-  re-grants them; skill commands are also queued, so `has_skill` right after still sees old state.
+  re-grants them.
   v0.1.0's first build used it and broke free unlocks (and inflated points). Don't go back to it.
 - Now: snapshot `CcoCampaignCharacter.SkillList` (Key/Level/Indent/IsBackgroundSkill), compute free
   levels per skill from `src/script/one_click_respec/skill_data.lua`, remove only purchased levels with
@@ -44,8 +47,7 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
   Rerun it after patches. Karak Eight Peaks' script is excluded (it grants normal purchasable skills).
 - Don't re-add "missing" skills: `cm:add_skill(..., true, true)` on Queen Bee/Grave Ward silently did
   nothing (they were never free anyway).
-- Confirmation uses the vanilla `ui/common ui/dialogue_box` pattern; the action goes through
-  `CampaignUI.TriggerCampaignScriptEvent` -> `UITrigger` (MP safe). The used flag is a saved value
+- The used flag is a saved value
   `one_click_respec_used_<cqi>`.
 
 ## In-game status
