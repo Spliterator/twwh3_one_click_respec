@@ -50,3 +50,5 @@ Nov 2026 patch). Written from scratch: the original repo has no license, so don'
 Verified 2026-12-07 on Neferata (rank 24): 23 points refunded, expected 23, mounts / A Thousand Threads /
 Army of Renown / Blood Harvest kept. Not yet tried: a modded lord, heroes, multiplayer. The debug log
 (MCT "Debug log" -> `one_click_respec_log.txt`) prints refunded vs expected points.
+
+v0.2.0 (vanilla reset button hidden): user confirmed working in-game 2026-12-13.
