@@ -11,7 +11,7 @@ Engine findings that hold for any mod are in `../twwh3_tools/skill/twwh3-modding
   `script/mct/settings/one_click_respec.lua` is the MCT page (groovy_mct). Keep the option keys in step
   with `DEFAULTS` in the mod script.
 - `tools/wh3.py deploy` builds `dist/one_click_respec.pack` (stamps `@VERSION@` from pyproject.toml) and
-  copies it plus `assets/one_click_respec.png` to `H:\SteamLibrary\steamapps\common\Total War WARHAMMER III\data`.
+  copies it plus `assets/one_click_respec.png` to the game's `data` folder (`TWWH3_DIR` or `--game-dir` sets the game folder).
   `--build-only` skips the copy. It never edits launcher settings; the user enables the mod there.
 - `python -m pytest` runs the script under LuaJIT (lupa) against a mocked game, and against skill lists
   recorded in-game (`tests/recorded_skills.txt`). Run it after changes.
