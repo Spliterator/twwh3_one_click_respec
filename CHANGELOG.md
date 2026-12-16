@@ -12,6 +12,9 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- MIT license and a README with build and install steps.
+
 ## [0.2.1] - 2026-12-14
 
 ### Fixed
